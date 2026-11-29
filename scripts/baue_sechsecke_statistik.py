@@ -99,12 +99,71 @@ if all(sd.month not in bekannt[d] and (sd.month == 1 or max(bekannt[d], default=
 else:
     print('Hinweis: Monat aus Tagesstand nicht ableitbar (Lücke in den Monatsdaten) – übersprungen')
 
+# ---- Power-BI-Tagesdaten (data/tage): Alter, Fortbewegung, Geschlecht, Motiv ab 2019 komplett, dazu Aufschlüsselung je Weg ----
+TAGE = f'{STAT}/tage'
+TAGE_NAMEN = {
+ 'fortbewegung': {'A Pie': 'Pie', 'A Caballo': 'Caballo', 'Bicicleta': 'Bicicleta', 'Silla de Ruedas': 'Silla de ruedas', 'Vela': 'Vela'},
+ 'alter': {'Menor de 18': '<18', 'Entre 18 y 45': '18-45', 'Entre 46 y 65': '46-65', 'Mayor a 65': '>65'},
+ 'geschlecht': {'Hombre': 'Hombre', 'Mujer': 'Mujer'},
+ 'motiv': {'No Religioso': 'No religioso', 'Religioso': 'Religioso', 'Otros': 'Otros'},
+}
+TAGE_DATEI = {'fortbewegung': 'medio', 'alter': 'edad', 'geschlecht': 'sexo', 'motiv': 'motivo'}
+def tage_name(d, n):
+    return TAGE_NAMEN[d].get(n.strip())
+wegdim = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(int))))
+if os.path.isdir(TAGE):
+    for d, kurz in TAGE_DATEI.items():
+        jahre_neu = collections.defaultdict(lambda: collections.defaultdict(int))
+        monate_neu = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(int)))
+        for y in range(2019, 2100):
+            pf = f'{TAGE}/tage_{kurz}_{y}.csv'
+            if not os.path.exists(pf): continue
+            for r in csv.DictReader(open(pf, encoding='utf-8'), delimiter=';'):
+                n = tage_name(d, r[kurz])
+                if not n: continue
+                dt = datetime.date.fromisoformat(r['datum'])
+                v = int(r['pilger'])
+                jahre_neu[dt.year][n] += v
+                monate_neu[dt.year][dt.month][n] += v
+        if jahre_neu:
+            for y in list(jahre[d]):
+                if y >= 2019: del jahre[d][y]
+            for y in list(monate[d]):
+                if y >= 2019: del monate[d][y]
+            for y, l in jahre_neu.items(): jahre[d][y] = l
+            for y, ms in monate_neu.items():
+                for m, l in ms.items(): monate[d][y][m] = l
+            if d == 'fortbewegung' or d == 'alter' or d == 'geschlecht':
+                pass
+    # je Weg (Jahreswerte)
+    for d, kurz in TAGE_DATEI.items():
+        for y in range(2019, 2100):
+            pf = f'{TAGE}/jahr_camino_{kurz}_{y}.csv'
+            if not os.path.exists(pf): continue
+            for r in csv.DictReader(open(pf, encoding='utf-8'), delimiter=';'):
+                n = tage_name(d, r[kurz])
+                if not n: continue
+                wegdim[canon('weg', r['camino'])][d][y][n] += int(r['pilger'])
+    for y in range(2019, 2100):
+        pf = f'{TAGE}/jahr_startort_camino_{y}.csv'
+        if not os.path.exists(pf): continue
+        for r in csv.DictReader(open(pf, encoding='utf-8'), delimiter=';'):
+            n = canon('startort', r['startort'])
+            if n in DROP: continue
+            wegdim[canon('weg', r['camino'])]['startort'][y][n] += int(r['pilger'])
+    for w in wegdim:  # Startorte je Weg und Jahr auf die häufigsten 15 begrenzen
+        for y in list(wegdim[w]['startort']):
+            top = sorted(wegdim[w]['startort'][y].items(), key=lambda t: -t[1])[:15]
+            wegdim[w]['startort'][y] = dict(top)
+
 namen = {}
 for d in DIMS:
     s = set()
     for y in jahre[d].values(): s |= set(y)
     for y in monate[d].values():
         for m in y.values(): s |= set(m)
+    for w in wegdim:
+        for y, l in wegdim[w].get(d, {}).items(): s |= set(l)
     namen[d] = sorted(s)
 idx = {d: {n: i for i, n in enumerate(namen[d])} for d in DIMS}
 
@@ -160,9 +219,16 @@ if TEIL:  # laufendes Jahr: Kennzahlen aus dem neuesten Tagesstand (Spanier = Su
     if g and sp: kz_jahr[str(TEIL['jahr'])] = dict(g=g, s=sp, a=g - sp)
 letzter = {}
 for y, ms in monate['weg'].items(): letzter[str(y)] = max(ms)
+WD = {w: {d: {str(y): sorted([[idx[d][n], v] for n, v in l.items() if v], key=lambda t: -t[1]) for y, l in sorted(ds[d].items())} for d in ds} for w, ds in wegdim.items()}
+NEUTR = {'<18': {'de': 'unter 18', 'en': 'under 18', 'es': 'Menores de 18', 'fr': 'Moins de 18 ans', 'gl': 'Menores de 18', 'hu': '18 év alatt'},
+         '18-45': {'de': '18 bis 45', 'en': '18 to 45', 'es': 'De 18 a 45', 'fr': 'De 18 à 45 ans', 'gl': 'De 18 a 45', 'hu': '18–45 év'},
+         '46-65': {'de': '46 bis 65', 'en': '46 to 65', 'es': 'De 46 a 65', 'fr': 'De 46 à 65 ans', 'gl': 'De 46 a 65', 'hu': '46–65 év'}}
+for lg in LANGS:
+    for k, v in NEUTR.items():
+        if k in namen['alter']: tr.setdefault(lg, {}).setdefault('alter', {}).setdefault(k, v[lg])
 res = dict(format='statistik-1', stand=stand, laufend=max(gesamt_jahr), jahre=sorted(gesamt_jahr),
            letzter_monat=letzter, gesamt_jahr={str(k): v for k, v in gesamt_jahr.items()}, gesamt_monat=gesamt_monat,
-           heilig=[2004, 2010, 2021, 2022, 2027, 2032], kz_jahr=kz_jahr, kz_monat=kz_monat, tage=tage, teil=TEIL, namen=namen, jahr=J, monat=M, tr=tr, sprache_land=sprache_land)
+           heilig=[2004, 2010, 2021, 2022, 2027, 2032], kz_jahr=kz_jahr, kz_monat=kz_monat, tage=tage, teil=TEIL, namen=namen, jahr=J, monat=M, wegdim=WD, tr=tr, sprache_land=sprache_land)
 json.dump(res, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 import os
 print('geschrieben', OUT, os.path.getsize(OUT) // 1024, 'KB')
