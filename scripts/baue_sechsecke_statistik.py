@@ -234,3 +234,33 @@ import os
 print('geschrieben', OUT, os.path.getsize(OUT) // 1024, 'KB')
 for d in DIMS: print(d, len(namen[d]), 'Jahre', sorted(jahre[d])[:1], sorted(jahre[d])[-1:], 'Monate' , sorted(monate[d])[:1] if monate[d] else '-')
 print('gesamt', {k: v for k, v in list(gesamt_jahr.items())[::4]}, 'letzter Monat', letzter)
+
+# ---- Tagesdateien für die Ansicht „Tag für Tag“: <Ausgabeordner>/tage-json/tage-<jahr>.json ----
+def baue_tagesdateien():
+    if not os.path.isdir(TAGE): return
+    zielordner = os.path.join(os.path.dirname(os.path.abspath(OUT)), 'tage-json')
+    os.makedirs(zielordner, exist_ok=True)
+    DIMK = {'w': ('camino', None), 'f': ('medio', 'fortbewegung'), 'a': ('edad', 'alter'), 's': ('sexo', 'geschlecht'), 'm': ('motivo', 'motiv')}
+    for y in range(2019, 2100):
+        pg = f'{TAGE}/tage_gesamt_{y}.csv'
+        if not os.path.exists(pg): continue
+        gesamt_t = {r['datum']: int(r['pilger']) for r in csv.DictReader(open(pg, encoding='utf-8'), delimiter=';')}
+        if not gesamt_t: continue
+        a = datetime.date.fromisoformat(min(gesamt_t)); a = datetime.date(y, 1, 1)
+        e = datetime.date.fromisoformat(max(gesamt_t))
+        tage_l = []; k = a
+        while k <= e: tage_l.append(k.isoformat()); k += datetime.timedelta(days=1)
+        ix = {t: i for i, t in enumerate(tage_l)}
+        out = {'j': y, 'd': tage_l, 'g': [gesamt_t.get(t, 0) for t in tage_l]}
+        for key, (kurz, dim) in DIMK.items():
+            pf = f'{TAGE}/tage_camino_{y}.csv' if key == 'w' else f'{TAGE}/tage_{kurz}_{y}.csv'
+            if not os.path.exists(pf): continue
+            reihen = {}
+            for r in csv.DictReader(open(pf, encoding='utf-8'), delimiter=';'):
+                n = canon('weg', r['camino']) if key == 'w' else tage_name(dim, r[kurz])
+                if not n or r['datum'] not in ix: continue
+                reihen.setdefault(n, [0] * len(tage_l))[ix[r['datum']]] += int(r['pilger'])
+            out[key] = reihen
+        json.dump(out, open(os.path.join(zielordner, f'tage-{y}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        print('Tagesdatei', y, len(tage_l), 'Tage')
+baue_tagesdateien()
