@@ -1,4 +1,22 @@
-K0,Parámetro Leyenda Gráfico.Parámetro Leyenda Gráfico
-'camino_nom_mod'[camino (grupos)],Camino
-'pais_mapa'[nacional-extranjero],Nacional/Extranjero
-'sexo_ext'[Genero],Genero
+autonomia.titulo,Medidas.Total Peregrinos Visualización Autonomía
+Andalucia,50376L
+Madrid,39051L
+Comunidad Valenciana,26341L
+Cataluña,20985L
+Castilla La Mancha,13402L
+Galicia,12350L
+Canarias,11077L
+Castilla León,9448L
+Murcia,7739L
+Extremadura,6796L
+País Vasco,4915L
+Aragon,4161L
+Baleares,3872L
+Asturias,3009L
+Cantabria,1455L
+Navarra,1358L
+La Rioja,854L
+Sin autonomía,618L
+Residentes Extranjero,416L
+Ceuta,324L
+Melilla,264L

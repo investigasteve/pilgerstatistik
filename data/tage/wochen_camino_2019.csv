@@ -1,0 +1,515 @@
+isojahr;kw;camino;pilger
+2019;1;Camino Francés;167
+2019;1;Camino Inglés;19
+2019;1;Camino Portugués;97
+2019;1;Camino Portugués por la Costa;14
+2019;1;Camino Primitivo;13
+2019;1;Camino de Invierno;4
+2019;1;Camino del Norte;17
+2019;1;Muxía - Finisterre;6
+2019;1;Vía de la Plata;7
+2019;2;Camino Francés;191
+2019;2;Camino Inglés;19
+2019;2;Camino Portugués;97
+2019;2;Camino Portugués por la Costa;20
+2019;2;Camino Primitivo;12
+2019;2;Camino de Invierno;3
+2019;2;Camino del Norte;6
+2019;2;Muxía - Finisterre;2
+2019;2;Vía de la Plata;15
+2019;3;Camino Francés;214
+2019;3;Camino Inglés;19
+2019;3;Camino Portugués;86
+2019;3;Camino Portugués por la Costa;5
+2019;3;Camino Primitivo;8
+2019;3;Camino de Invierno;3
+2019;3;Camino del Norte;20
+2019;3;Otros Caminos;1
+2019;3;Vía de la Plata;7
+2019;4;Camino Francés;190
+2019;4;Camino Inglés;18
+2019;4;Camino Portugués;74
+2019;4;Camino Portugués por la Costa;2
+2019;4;Camino Primitivo;21
+2019;4;Camino de Invierno;2
+2019;4;Camino del Norte;22
+2019;4;Muxía - Finisterre;1
+2019;4;Vía de la Plata;19
+2019;5;Camino Francés;271
+2019;5;Camino Inglés;23
+2019;5;Camino Portugués;81
+2019;5;Camino Portugués por la Costa;6
+2019;5;Camino Primitivo;35
+2019;5;Camino de Invierno;3
+2019;5;Camino del Norte;9
+2019;5;Vía de la Plata;7
+2019;6;Camino Francés;336
+2019;6;Camino Inglés;27
+2019;6;Camino Portugués;99
+2019;6;Camino Portugués por la Costa;6
+2019;6;Camino Primitivo;14
+2019;6;Camino de Invierno;2
+2019;6;Camino del Norte;17
+2019;6;Vía de la Plata;15
+2019;7;Camino Francés;221
+2019;7;Camino Inglés;20
+2019;7;Camino Portugués;112
+2019;7;Camino Portugués por la Costa;20
+2019;7;Camino Primitivo;13
+2019;7;Camino de Invierno;3
+2019;7;Camino del Norte;12
+2019;7;Muxía - Finisterre;3
+2019;7;Vía de la Plata;11
+2019;8;Camino Francés;316
+2019;8;Camino Inglés;18
+2019;8;Camino Portugués;155
+2019;8;Camino Portugués por la Costa;35
+2019;8;Camino Primitivo;22
+2019;8;Camino de Invierno;1
+2019;8;Camino del Norte;17
+2019;8;Vía de la Plata;19
+2019;9;Camino Francés;345
+2019;9;Camino Inglés;36
+2019;9;Camino Portugués;139
+2019;9;Camino Portugués por la Costa;28
+2019;9;Camino Primitivo;24
+2019;9;Camino de Invierno;8
+2019;9;Camino del Norte;12
+2019;9;Muxía - Finisterre;4
+2019;9;Vía de la Plata;26
+2019;10;Camino Francés;680
+2019;10;Camino Inglés;83
+2019;10;Camino Portugués;425
+2019;10;Camino Portugués por la Costa;59
+2019;10;Camino Primitivo;27
+2019;10;Camino de Invierno;3
+2019;10;Camino del Norte;13
+2019;10;Muxía - Finisterre;4
+2019;10;Vía de la Plata;121
+2019;11;Camino Francés;572
+2019;11;Camino Inglés;70
+2019;11;Camino Portugués;500
+2019;11;Camino Portugués por la Costa;67
+2019;11;Camino Primitivo;77
+2019;11;Camino de Invierno;7
+2019;11;Camino del Norte;57
+2019;11;Muxía - Finisterre;1
+2019;11;Otros Caminos;3
+2019;11;Vía de la Plata;30
+2019;12;Camino Francés;951
+2019;12;Camino Inglés;91
+2019;12;Camino Portugués;534
+2019;12;Camino Portugués por la Costa;133
+2019;12;Camino Primitivo;39
+2019;12;Camino de Invierno;7
+2019;12;Camino del Norte;33
+2019;12;Muxía - Finisterre;2
+2019;12;Otros Caminos;2
+2019;12;Vía de la Plata;70
+2019;13;Camino Francés;1395
+2019;13;Camino Inglés;126
+2019;13;Camino Portugués;608
+2019;13;Camino Portugués por la Costa;186
+2019;13;Camino Primitivo;64
+2019;13;Camino de Invierno;12
+2019;13;Camino del Norte;55
+2019;13;Muxía - Finisterre;13
+2019;13;Otros Caminos;11
+2019;13;Vía de la Plata;95
+2019;14;Camino Francés;1316
+2019;14;Camino Inglés;120
+2019;14;Camino Portugués;606
+2019;14;Camino Portugués por la Costa;282
+2019;14;Camino Primitivo;82
+2019;14;Camino de Invierno;6
+2019;14;Camino del Norte;74
+2019;14;Muxía - Finisterre;6
+2019;14;Otros Caminos;1
+2019;14;Vía de la Plata;117
+2019;15;Camino Francés;3472
+2019;15;Camino Inglés;136
+2019;15;Camino Portugués;1418
+2019;15;Camino Portugués por la Costa;290
+2019;15;Camino Primitivo;206
+2019;15;Camino de Invierno;15
+2019;15;Camino del Norte;128
+2019;15;Muxía - Finisterre;10
+2019;15;Otros Caminos;5
+2019;15;Vía de la Plata;142
+2019;16;Camino Francés;6567
+2019;16;Camino Inglés;527
+2019;16;Camino Portugués;2580
+2019;16;Camino Portugués por la Costa;632
+2019;16;Camino Primitivo;342
+2019;16;Camino de Invierno;41
+2019;16;Camino del Norte;346
+2019;16;Muxía - Finisterre;30
+2019;16;Otros Caminos;20
+2019;16;Vía de la Plata;308
+2019;17;Camino Francés;4327
+2019;17;Camino Inglés;517
+2019;17;Camino Portugués;2595
+2019;17;Camino Portugués por la Costa;545
+2019;17;Camino Primitivo;520
+2019;17;Camino de Invierno;34
+2019;17;Camino del Norte;290
+2019;17;Muxía - Finisterre;11
+2019;17;Otros Caminos;12
+2019;17;Vía de la Plata;345
+2019;18;Camino Francés;6419
+2019;18;Camino Inglés;554
+2019;18;Camino Portugués;2751
+2019;18;Camino Portugués por la Costa;728
+2019;18;Camino Primitivo;483
+2019;18;Camino de Invierno;21
+2019;18;Camino del Norte;395
+2019;18;Muxía - Finisterre;31
+2019;18;Otros Caminos;14
+2019;18;Vía de la Plata;329
+2019;19;Camino Francés;4903
+2019;19;Camino Inglés;274
+2019;19;Camino Portugués;2313
+2019;19;Camino Portugués por la Costa;558
+2019;19;Camino Primitivo;385
+2019;19;Camino de Invierno;86
+2019;19;Camino del Norte;352
+2019;19;Muxía - Finisterre;12
+2019;19;Otros Caminos;110
+2019;19;Vía de la Plata;261
+2019;20;Camino Francés;5291
+2019;20;Camino Inglés;380
+2019;20;Camino Portugués;1948
+2019;20;Camino Portugués por la Costa;708
+2019;20;Camino Primitivo;362
+2019;20;Camino de Invierno;19
+2019;20;Camino del Norte;460
+2019;20;Muxía - Finisterre;28
+2019;20;Otros Caminos;18
+2019;20;Vía de la Plata;318
+2019;21;Camino Francés;6075
+2019;21;Camino Inglés;341
+2019;21;Camino Portugués;2410
+2019;21;Camino Portugués por la Costa;624
+2019;21;Camino Primitivo;501
+2019;21;Camino de Invierno;81
+2019;21;Camino del Norte;455
+2019;21;Muxía - Finisterre;12
+2019;21;Otros Caminos;14
+2019;21;Vía de la Plata;336
+2019;22;Camino Francés;6256
+2019;22;Camino Inglés;463
+2019;22;Camino Portugués;2314
+2019;22;Camino Portugués por la Costa;665
+2019;22;Camino Primitivo;379
+2019;22;Camino de Invierno;8
+2019;22;Camino del Norte;557
+2019;22;Muxía - Finisterre;41
+2019;22;Otros Caminos;12
+2019;22;Vía de la Plata;510
+2019;23;Camino Francés;6243
+2019;23;Camino Inglés;392
+2019;23;Camino Portugués;2124
+2019;23;Camino Portugués por la Costa;612
+2019;23;Camino Primitivo;544
+2019;23;Camino de Invierno;11
+2019;23;Camino del Norte;570
+2019;23;Muxía - Finisterre;43
+2019;23;Otros Caminos;16
+2019;23;Vía de la Plata;286
+2019;24;Camino Francés;6331
+2019;24;Camino Inglés;343
+2019;24;Camino Portugués;2236
+2019;24;Camino Portugués por la Costa;866
+2019;24;Camino Primitivo;490
+2019;24;Camino de Invierno;22
+2019;24;Camino del Norte;634
+2019;24;Muxía - Finisterre;91
+2019;24;Otros Caminos;21
+2019;24;Vía de la Plata;310
+2019;25;Camino Francés;6566
+2019;25;Camino Inglés;509
+2019;25;Camino Portugués;2258
+2019;25;Camino Portugués por la Costa;799
+2019;25;Camino Primitivo;637
+2019;25;Camino de Invierno;20
+2019;25;Camino del Norte;699
+2019;25;Muxía - Finisterre;62
+2019;25;Otros Caminos;22
+2019;25;Vía de la Plata;340
+2019;26;Camino Francés;7087
+2019;26;Camino Inglés;550
+2019;26;Camino Portugués;1957
+2019;26;Camino Portugués por la Costa;684
+2019;26;Camino Primitivo;424
+2019;26;Camino de Invierno;32
+2019;26;Camino del Norte;714
+2019;26;Muxía - Finisterre;24
+2019;26;Otros Caminos;35
+2019;26;Vía de la Plata;263
+2019;27;Camino Francés;6862
+2019;27;Camino Inglés;682
+2019;27;Camino Portugués;1955
+2019;27;Camino Portugués por la Costa;493
+2019;27;Camino Primitivo;488
+2019;27;Camino de Invierno;12
+2019;27;Camino del Norte;737
+2019;27;Muxía - Finisterre;115
+2019;27;Otros Caminos;9
+2019;27;Vía de la Plata;413
+2019;28;Camino Francés;6620
+2019;28;Camino Inglés;681
+2019;28;Camino Portugués;2401
+2019;28;Camino Portugués por la Costa;644
+2019;28;Camino Primitivo;640
+2019;28;Camino de Invierno;123
+2019;28;Camino del Norte;883
+2019;28;Muxía - Finisterre;43
+2019;28;Otros Caminos;11
+2019;28;Vía de la Plata;608
+2019;29;Camino Francés;5401
+2019;29;Camino Inglés;530
+2019;29;Camino Portugués;2133
+2019;29;Camino Portugués por la Costa;626
+2019;29;Camino Primitivo;510
+2019;29;Camino de Invierno;36
+2019;29;Camino del Norte;1166
+2019;29;Muxía - Finisterre;39
+2019;29;Otros Caminos;35
+2019;29;Vía de la Plata;187
+2019;30;Camino Francés;6590
+2019;30;Camino Inglés;721
+2019;30;Camino Portugués;2978
+2019;30;Camino Portugués por la Costa;996
+2019;30;Camino Primitivo;743
+2019;30;Camino de Invierno;38
+2019;30;Camino del Norte;1115
+2019;30;Muxía - Finisterre;343
+2019;30;Otros Caminos;9
+2019;30;Vía de la Plata;297
+2019;31;Camino Francés;5827
+2019;31;Camino Inglés;528
+2019;31;Camino Portugués;2419
+2019;31;Camino Portugués por la Costa;624
+2019;31;Camino Primitivo;512
+2019;31;Camino de Invierno;16
+2019;31;Camino del Norte;927
+2019;31;Muxía - Finisterre;54
+2019;31;Otros Caminos;13
+2019;31;Vía de la Plata;274
+2019;32;Camino Francés;8506
+2019;32;Camino Inglés;1187
+2019;32;Camino Portugués;3061
+2019;32;Camino Portugués por la Costa;948
+2019;32;Camino Primitivo;725
+2019;32;Camino de Invierno;33
+2019;32;Camino del Norte;955
+2019;32;Muxía - Finisterre;54
+2019;32;Otros Caminos;20
+2019;32;Vía de la Plata;269
+2019;33;Camino Francés;7641
+2019;33;Camino Inglés;711
+2019;33;Camino Portugués;2935
+2019;33;Camino Portugués por la Costa;835
+2019;33;Camino Primitivo;883
+2019;33;Camino de Invierno;18
+2019;33;Camino del Norte;1044
+2019;33;Muxía - Finisterre;85
+2019;33;Otros Caminos;14
+2019;33;Vía de la Plata;270
+2019;34;Camino Francés;7669
+2019;34;Camino Inglés;828
+2019;34;Camino Portugués;2983
+2019;34;Camino Portugués por la Costa;1012
+2019;34;Camino Primitivo;860
+2019;34;Camino de Invierno;18
+2019;34;Camino del Norte;848
+2019;34;Muxía - Finisterre;78
+2019;34;Otros Caminos;23
+2019;34;Vía de la Plata;298
+2019;35;Camino Francés;6401
+2019;35;Camino Inglés;622
+2019;35;Camino Portugués;2555
+2019;35;Camino Portugués por la Costa;873
+2019;35;Camino Primitivo;847
+2019;35;Camino de Invierno;30
+2019;35;Camino del Norte;859
+2019;35;Muxía - Finisterre;78
+2019;35;Otros Caminos;11
+2019;35;Vía de la Plata;277
+2019;36;Camino Francés;5555
+2019;36;Camino Inglés;542
+2019;36;Camino Portugués;2088
+2019;36;Camino Portugués por la Costa;781
+2019;36;Camino Primitivo;424
+2019;36;Camino de Invierno;18
+2019;36;Camino del Norte;506
+2019;36;Muxía - Finisterre;17
+2019;36;Otros Caminos;11
+2019;36;Vía de la Plata;181
+2019;37;Camino Francés;5767
+2019;37;Camino Inglés;505
+2019;37;Camino Portugués;2381
+2019;37;Camino Portugués por la Costa;851
+2019;37;Camino Primitivo;566
+2019;37;Camino de Invierno;15
+2019;37;Camino del Norte;521
+2019;37;Muxía - Finisterre;43
+2019;37;Otros Caminos;6
+2019;37;Vía de la Plata;209
+2019;38;Camino Francés;5839
+2019;38;Camino Inglés;379
+2019;38;Camino Portugués;2065
+2019;38;Camino Portugués por la Costa;972
+2019;38;Camino Primitivo;487
+2019;38;Camino de Invierno;20
+2019;38;Camino del Norte;559
+2019;38;Muxía - Finisterre;33
+2019;38;Otros Caminos;4
+2019;38;Vía de la Plata;144
+2019;39;Camino Francés;6482
+2019;39;Camino Inglés;467
+2019;39;Camino Portugués;2169
+2019;39;Camino Portugués por la Costa;1021
+2019;39;Camino Primitivo;507
+2019;39;Camino de Invierno;22
+2019;39;Camino del Norte;555
+2019;39;Muxía - Finisterre;12
+2019;39;Otros Caminos;10
+2019;39;Vía de la Plata;183
+2019;40;Camino Francés;5765
+2019;40;Camino Inglés;361
+2019;40;Camino Portugués;2128
+2019;40;Camino Portugués por la Costa;757
+2019;40;Camino Primitivo;412
+2019;40;Camino de Invierno;16
+2019;40;Camino del Norte;486
+2019;40;Muxía - Finisterre;11
+2019;40;Otros Caminos;67
+2019;40;Vía de la Plata;281
+2019;41;Camino Francés;5533
+2019;41;Camino Inglés;309
+2019;41;Camino Portugués;2300
+2019;41;Camino Portugués por la Costa;656
+2019;41;Camino Primitivo;266
+2019;41;Camino de Invierno;25
+2019;41;Camino del Norte;447
+2019;41;Muxía - Finisterre;42
+2019;41;Otros Caminos;10
+2019;41;Vía de la Plata;171
+2019;42;Camino Francés;4543
+2019;42;Camino Inglés;276
+2019;42;Camino Portugués;1562
+2019;42;Camino Portugués por la Costa;527
+2019;42;Camino Primitivo;379
+2019;42;Camino de Invierno;20
+2019;42;Camino del Norte;401
+2019;42;Muxía - Finisterre;8
+2019;42;Otros Caminos;56
+2019;42;Vía de la Plata;200
+2019;43;Camino Francés;4143
+2019;43;Camino Inglés;222
+2019;43;Camino Portugués;1198
+2019;43;Camino Portugués por la Costa;459
+2019;43;Camino Primitivo;252
+2019;43;Camino de Invierno;23
+2019;43;Camino del Norte;330
+2019;43;Muxía - Finisterre;9
+2019;43;Otros Caminos;19
+2019;43;Vía de la Plata;153
+2019;44;Camino Francés;2616
+2019;44;Camino Inglés;167
+2019;44;Camino Portugués;988
+2019;44;Camino Portugués por la Costa;211
+2019;44;Camino Primitivo;129
+2019;44;Camino de Invierno;16
+2019;44;Camino del Norte;248
+2019;44;Muxía - Finisterre;9
+2019;44;Otros Caminos;15
+2019;44;Vía de la Plata;146
+2019;45;Camino Francés;1475
+2019;45;Camino Inglés;87
+2019;45;Camino Portugués;411
+2019;45;Camino Portugués por la Costa;84
+2019;45;Camino Primitivo;158
+2019;45;Camino de Invierno;12
+2019;45;Camino del Norte;139
+2019;45;Muxía - Finisterre;5
+2019;45;Otros Caminos;8
+2019;45;Vía de la Plata;84
+2019;46;Camino Francés;1057
+2019;46;Camino Inglés;51
+2019;46;Camino Portugués;301
+2019;46;Camino Portugués por la Costa;116
+2019;46;Camino Primitivo;54
+2019;46;Camino de Invierno;33
+2019;46;Camino del Norte;108
+2019;46;Muxía - Finisterre;6
+2019;46;Otros Caminos;2
+2019;46;Vía de la Plata;43
+2019;47;Camino Francés;893
+2019;47;Camino Inglés;70
+2019;47;Camino Portugués;228
+2019;47;Camino Portugués por la Costa;39
+2019;47;Camino Primitivo;52
+2019;47;Camino de Invierno;12
+2019;47;Camino del Norte;47
+2019;47;Muxía - Finisterre;3
+2019;47;Otros Caminos;3
+2019;47;Vía de la Plata;55
+2019;48;Camino Francés;559
+2019;48;Camino Inglés;47
+2019;48;Camino Portugués;152
+2019;48;Camino Portugués por la Costa;47
+2019;48;Camino Primitivo;15
+2019;48;Camino de Invierno;4
+2019;48;Camino del Norte;65
+2019;48;Muxía - Finisterre;1
+2019;48;Otros Caminos;3
+2019;48;Vía de la Plata;41
+2019;49;Camino Francés;493
+2019;49;Camino Inglés;37
+2019;49;Camino Portugués;143
+2019;49;Camino Portugués por la Costa;42
+2019;49;Camino Primitivo;26
+2019;49;Camino de Invierno;8
+2019;49;Camino del Norte;36
+2019;49;Muxía - Finisterre;22
+2019;49;Otros Caminos;7
+2019;49;Vía de la Plata;52
+2019;50;Camino Francés;331
+2019;50;Camino Inglés;23
+2019;50;Camino Portugués;81
+2019;50;Camino Portugués por la Costa;35
+2019;50;Camino Primitivo;16
+2019;50;Camino de Invierno;4
+2019;50;Camino del Norte;39
+2019;50;Muxía - Finisterre;1
+2019;50;Otros Caminos;5
+2019;50;Vía de la Plata;22
+2019;51;Camino Francés;240
+2019;51;Camino Inglés;18
+2019;51;Camino Portugués;54
+2019;51;Camino Portugués por la Costa;20
+2019;51;Camino Primitivo;12
+2019;51;Camino de Invierno;1
+2019;51;Camino del Norte;16
+2019;51;Otros Caminos;4
+2019;51;Vía de la Plata;8
+2019;52;Camino Francés;228
+2019;52;Camino Inglés;27
+2019;52;Camino Portugués;97
+2019;52;Camino Portugués por la Costa;30
+2019;52;Camino Primitivo;14
+2019;52;Camino de Invierno;1
+2019;52;Camino del Norte;11
+2019;52;Otros Caminos;1
+2019;52;Vía de la Plata;19
+2020;1;Camino Francés;190
+2020;1;Camino Inglés;28
+2020;1;Camino Portugués;72
+2020;1;Camino Portugués por la Costa;18
+2020;1;Camino Primitivo;14
+2020;1;Camino de Invierno;7
+2020;1;Camino del Norte;9
+2020;1;Otros Caminos;1
+2020;1;Vía de la Plata;6

@@ -1,0 +1,442 @@
+isojahr;kw;camino;pilger
+2020;53;Camino Francés;2
+2020;53;Camino Inglés;1
+2020;53;Camino Portugués;2
+2020;53;Camino Portugués por la Costa;1
+2021;1;Camino Francés;8
+2021;1;Camino Inglés;2
+2021;1;Camino Portugués;6
+2021;1;Camino Portugués por la Costa;1
+2021;1;Camino Primitivo;1
+2021;1;Camino del Norte;2
+2021;2;Camino Francés;4
+2021;2;Camino Inglés;2
+2021;2;Camino Portugués;4
+2021;2;Camino Primitivo;2
+2021;2;Camino del Norte;1
+2021;2;Vía de la Plata;1
+2021;3;Camino Francés;2
+2021;3;Camino Portugués;3
+2021;3;Vía de la Plata;2
+2021;4;Camino Francés;4
+2021;4;Vía de la Plata;1
+2021;5;Camino Francés;1
+2021;5;Camino Portugués;3
+2021;5;Camino Primitivo;2
+2021;7;Camino Francés;1
+2021;8;Camino Francés;4
+2021;9;Camino Francés;6
+2021;9;Camino Inglés;2
+2021;10;Camino Francés;7
+2021;10;Camino Inglés;10
+2021;10;Camino Portugués;5
+2021;10;Camino Primitivo;1
+2021;10;Vía de la Plata;3
+2021;11;Camino Francés;8
+2021;11;Camino Inglés;6
+2021;11;Camino Portugués;2
+2021;11;Camino de Invierno;2
+2021;12;Camino Francés;23
+2021;12;Camino Inglés;10
+2021;12;Camino Portugués;4
+2021;12;Camino Portugués por la Costa;3
+2021;12;Camino Primitivo;7
+2021;12;Camino de Invierno;1
+2021;12;Otros Caminos;1
+2021;12;Vía de la Plata;2
+2021;13;Camino Francés;135
+2021;13;Camino Inglés;38
+2021;13;Camino Portugués;135
+2021;13;Camino Portugués por la Costa;21
+2021;13;Camino Primitivo;42
+2021;13;Camino de Invierno;1
+2021;13;Camino del Norte;10
+2021;13;Muxía - Finisterre;3
+2021;13;Otros Caminos;2
+2021;13;Vía de la Plata;26
+2021;14;Camino Francés;47
+2021;14;Camino Inglés;24
+2021;14;Camino Portugués;26
+2021;14;Camino Portugués por la Costa;15
+2021;14;Camino Primitivo;3
+2021;14;Camino de Invierno;2
+2021;14;Camino del Norte;4
+2021;14;Muxía - Finisterre;3
+2021;14;Otros Caminos;3
+2021;14;Vía de la Plata;8
+2021;15;Camino Francés;33
+2021;15;Camino Portugués;14
+2021;15;Camino Portugués por la Costa;3
+2021;15;Camino Primitivo;5
+2021;15;Camino de Invierno;3
+2021;15;Camino del Norte;3
+2021;15;Otros Caminos;5
+2021;15;Vía de la Plata;24
+2021;16;Camino Francés;43
+2021;16;Camino Inglés;10
+2021;16;Camino Portugués;19
+2021;16;Camino Portugués por la Costa;5
+2021;16;Camino Primitivo;10
+2021;16;Camino de Invierno;4
+2021;16;Camino del Norte;6
+2021;16;Otros Caminos;1
+2021;16;Vía de la Plata;5
+2021;17;Camino Francés;38
+2021;17;Camino Inglés;9
+2021;17;Camino Portugués;7
+2021;17;Camino Portugués por la Costa;4
+2021;17;Camino Primitivo;4
+2021;17;Camino de Invierno;1
+2021;17;Camino del Norte;5
+2021;17;Muxía - Finisterre;9
+2021;17;Otros Caminos;1
+2021;17;Vía de la Plata;5
+2021;18;Camino Francés;60
+2021;18;Camino Inglés;29
+2021;18;Camino Portugués;62
+2021;18;Camino Portugués por la Costa;14
+2021;18;Camino Primitivo;18
+2021;18;Camino del Norte;2
+2021;18;Otros Caminos;3
+2021;18;Vía de la Plata;6
+2021;19;Camino Francés;143
+2021;19;Camino Inglés;58
+2021;19;Camino Portugués;121
+2021;19;Camino Portugués por la Costa;33
+2021;19;Camino Primitivo;37
+2021;19;Camino del Norte;34
+2021;19;Muxía - Finisterre;3
+2021;19;Otros Caminos;9
+2021;19;Vía de la Plata;8
+2021;20;Camino Francés;373
+2021;20;Camino Inglés;91
+2021;20;Camino Portugués;186
+2021;20;Camino Portugués por la Costa;62
+2021;20;Camino Primitivo;96
+2021;20;Camino de Invierno;4
+2021;20;Camino del Norte;63
+2021;20;Muxía - Finisterre;1
+2021;20;Otros Caminos;6
+2021;20;Vía de la Plata;58
+2021;21;Camino Francés;519
+2021;21;Camino Inglés;163
+2021;21;Camino Portugués;408
+2021;21;Camino Portugués por la Costa;71
+2021;21;Camino Primitivo;117
+2021;21;Camino de Invierno;13
+2021;21;Camino del Norte;55
+2021;21;Muxía - Finisterre;11
+2021;21;Otros Caminos;26
+2021;21;Vía de la Plata;88
+2021;22;Camino Francés;554
+2021;22;Camino Inglés;115
+2021;22;Camino Portugués;559
+2021;22;Camino Portugués por la Costa;115
+2021;22;Camino Primitivo;89
+2021;22;Camino de Invierno;14
+2021;22;Camino del Norte;117
+2021;22;Muxía - Finisterre;8
+2021;22;Otros Caminos;57
+2021;22;Vía de la Plata;42
+2021;23;Camino Francés;691
+2021;23;Camino Inglés;152
+2021;23;Camino Portugués;791
+2021;23;Camino Portugués por la Costa;175
+2021;23;Camino Primitivo;169
+2021;23;Camino de Invierno;19
+2021;23;Camino del Norte;132
+2021;23;Muxía - Finisterre;14
+2021;23;Otros Caminos;35
+2021;23;Vía de la Plata;64
+2021;24;Camino Francés;947
+2021;24;Camino Inglés;149
+2021;24;Camino Portugués;764
+2021;24;Camino Portugués por la Costa;107
+2021;24;Camino Primitivo;205
+2021;24;Camino de Invierno;19
+2021;24;Camino del Norte;162
+2021;24;Muxía - Finisterre;12
+2021;24;Otros Caminos;53
+2021;24;Vía de la Plata;106
+2021;25;Camino Francés;1187
+2021;25;Camino Inglés;219
+2021;25;Camino Portugués;755
+2021;25;Camino Portugués por la Costa;138
+2021;25;Camino Primitivo;203
+2021;25;Camino de Invierno;24
+2021;25;Camino del Norte;236
+2021;25;Muxía - Finisterre;19
+2021;25;Otros Caminos;69
+2021;25;Vía de la Plata;192
+2021;26;Camino Francés;1427
+2021;26;Camino Inglés;263
+2021;26;Camino Portugués;882
+2021;26;Camino Portugués por la Costa;124
+2021;26;Camino Primitivo;242
+2021;26;Camino de Invierno;9
+2021;26;Camino del Norte;281
+2021;26;Muxía - Finisterre;10
+2021;26;Otros Caminos;53
+2021;26;Vía de la Plata;113
+2021;27;Camino Francés;1747
+2021;27;Camino Inglés;446
+2021;27;Camino Portugués;1090
+2021;27;Camino Portugués por la Costa;267
+2021;27;Camino Primitivo;447
+2021;27;Camino de Invierno;21
+2021;27;Camino del Norte;357
+2021;27;Muxía - Finisterre;51
+2021;27;Otros Caminos;50
+2021;27;Vía de la Plata;106
+2021;28;Camino Francés;1875
+2021;28;Camino Inglés;334
+2021;28;Camino Portugués;1272
+2021;28;Camino Portugués por la Costa;257
+2021;28;Camino Primitivo;489
+2021;28;Camino de Invierno;35
+2021;28;Camino del Norte;452
+2021;28;Muxía - Finisterre;19
+2021;28;Otros Caminos;65
+2021;28;Vía de la Plata;134
+2021;29;Camino Francés;2405
+2021;29;Camino Inglés;634
+2021;29;Camino Portugués;1510
+2021;29;Camino Portugués por la Costa;337
+2021;29;Camino Primitivo;571
+2021;29;Camino de Invierno;49
+2021;29;Camino del Norte;547
+2021;29;Muxía - Finisterre;141
+2021;29;Otros Caminos;82
+2021;29;Vía de la Plata;212
+2021;30;Camino Francés;2290
+2021;30;Camino Inglés;642
+2021;30;Camino Portugués;1625
+2021;30;Camino Portugués por la Costa;544
+2021;30;Camino Primitivo;540
+2021;30;Camino de Invierno;25
+2021;30;Camino del Norte;658
+2021;30;Muxía - Finisterre;102
+2021;30;Otros Caminos;38
+2021;30;Vía de la Plata;163
+2021;31;Camino Francés;1744
+2021;31;Camino Inglés;776
+2021;31;Camino Portugués;1428
+2021;31;Camino Portugués por la Costa;347
+2021;31;Camino Primitivo;469
+2021;31;Camino de Invierno;41
+2021;31;Camino del Norte;514
+2021;31;Muxía - Finisterre;23
+2021;31;Otros Caminos;228
+2021;31;Vía de la Plata;118
+2021;32;Camino Francés;2403
+2021;32;Camino Inglés;714
+2021;32;Camino Portugués;1789
+2021;32;Camino Portugués por la Costa;431
+2021;32;Camino Primitivo;671
+2021;32;Camino de Invierno;31
+2021;32;Camino del Norte;601
+2021;32;Muxía - Finisterre;24
+2021;32;Otros Caminos;38
+2021;32;Vía de la Plata;228
+2021;33;Camino Francés;2493
+2021;33;Camino Inglés;653
+2021;33;Camino Portugués;1941
+2021;33;Camino Portugués por la Costa;502
+2021;33;Camino Primitivo;667
+2021;33;Camino de Invierno;26
+2021;33;Camino del Norte;653
+2021;33;Muxía - Finisterre;40
+2021;33;Otros Caminos;94
+2021;33;Vía de la Plata;191
+2021;34;Camino Francés;2561
+2021;34;Camino Inglés;735
+2021;34;Camino Portugués;1917
+2021;34;Camino Portugués por la Costa;423
+2021;34;Camino Primitivo;608
+2021;34;Camino de Invierno;45
+2021;34;Camino del Norte;635
+2021;34;Muxía - Finisterre;12
+2021;34;Otros Caminos;63
+2021;34;Vía de la Plata;143
+2021;35;Camino Francés;2232
+2021;35;Camino Inglés;392
+2021;35;Camino Portugués;1441
+2021;35;Camino Portugués por la Costa;355
+2021;35;Camino Primitivo;466
+2021;35;Camino de Invierno;24
+2021;35;Camino del Norte;466
+2021;35;Muxía - Finisterre;6
+2021;35;Otros Caminos;259
+2021;35;Vía de la Plata;100
+2021;36;Camino Francés;2389
+2021;36;Camino Inglés;606
+2021;36;Camino Portugués;1868
+2021;36;Camino Portugués por la Costa;415
+2021;36;Camino Primitivo;490
+2021;36;Camino de Invierno;50
+2021;36;Camino del Norte;488
+2021;36;Muxía - Finisterre;32
+2021;36;Otros Caminos;107
+2021;36;Vía de la Plata;147
+2021;37;Camino Francés;2547
+2021;37;Camino Inglés;469
+2021;37;Camino Portugués;1770
+2021;37;Camino Portugués por la Costa;449
+2021;37;Camino Primitivo;498
+2021;37;Camino de Invierno;32
+2021;37;Camino del Norte;456
+2021;37;Muxía - Finisterre;29
+2021;37;Otros Caminos;56
+2021;37;Vía de la Plata;122
+2021;38;Camino Francés;2844
+2021;38;Camino Inglés;514
+2021;38;Camino Portugués;1873
+2021;38;Camino Portugués por la Costa;346
+2021;38;Camino Primitivo;548
+2021;38;Camino de Invierno;69
+2021;38;Camino del Norte;402
+2021;38;Muxía - Finisterre;17
+2021;38;Otros Caminos;83
+2021;38;Vía de la Plata;149
+2021;39;Camino Francés;2968
+2021;39;Camino Inglés;424
+2021;39;Camino Portugués;1775
+2021;39;Camino Portugués por la Costa;390
+2021;39;Camino Primitivo;491
+2021;39;Camino de Invierno;39
+2021;39;Camino del Norte;470
+2021;39;Muxía - Finisterre;60
+2021;39;Otros Caminos;122
+2021;39;Vía de la Plata;246
+2021;40;Camino Francés;2552
+2021;40;Camino Inglés;440
+2021;40;Camino Portugués;1870
+2021;40;Camino Portugués por la Costa;471
+2021;40;Camino Primitivo;333
+2021;40;Camino de Invierno;33
+2021;40;Camino del Norte;344
+2021;40;Muxía - Finisterre;23
+2021;40;Otros Caminos;79
+2021;40;Vía de la Plata;191
+2021;41;Camino Francés;2791
+2021;41;Camino Inglés;431
+2021;41;Camino Portugués;1743
+2021;41;Camino Portugués por la Costa;352
+2021;41;Camino Primitivo;513
+2021;41;Camino de Invierno;48
+2021;41;Camino del Norte;372
+2021;41;Muxía - Finisterre;29
+2021;41;Otros Caminos;158
+2021;41;Vía de la Plata;288
+2021;42;Camino Francés;2029
+2021;42;Camino Inglés;320
+2021;42;Camino Portugués;1183
+2021;42;Camino Portugués por la Costa;270
+2021;42;Camino Primitivo;346
+2021;42;Camino de Invierno;31
+2021;42;Camino del Norte;312
+2021;42;Muxía - Finisterre;39
+2021;42;Otros Caminos;49
+2021;42;Vía de la Plata;141
+2021;43;Camino Francés;1955
+2021;43;Camino Inglés;221
+2021;43;Camino Portugués;956
+2021;43;Camino Portugués por la Costa;236
+2021;43;Camino Primitivo;212
+2021;43;Camino de Invierno;71
+2021;43;Camino del Norte;210
+2021;43;Muxía - Finisterre;17
+2021;43;Otros Caminos;53
+2021;43;Vía de la Plata;124
+2021;44;Camino Francés;1295
+2021;44;Camino Inglés;242
+2021;44;Camino Portugués;538
+2021;44;Camino Portugués por la Costa;156
+2021;44;Camino Primitivo;110
+2021;44;Camino de Invierno;51
+2021;44;Camino del Norte;157
+2021;44;Muxía - Finisterre;17
+2021;44;Otros Caminos;34
+2021;44;Vía de la Plata;84
+2021;45;Camino Francés;844
+2021;45;Camino Inglés;130
+2021;45;Camino Portugués;468
+2021;45;Camino Portugués por la Costa;66
+2021;45;Camino Primitivo;96
+2021;45;Camino de Invierno;19
+2021;45;Camino del Norte;106
+2021;45;Muxía - Finisterre;11
+2021;45;Otros Caminos;29
+2021;45;Vía de la Plata;87
+2021;46;Camino Francés;530
+2021;46;Camino Inglés;233
+2021;46;Camino Portugués;454
+2021;46;Camino Portugués por la Costa;208
+2021;46;Camino Primitivo;84
+2021;46;Camino de Invierno;17
+2021;46;Camino de Muros - Noia;1
+2021;46;Camino del Norte;73
+2021;46;Muxía - Finisterre;2
+2021;46;Otros Caminos;29
+2021;46;Vía de la Plata;63
+2021;47;Camino Francés;442
+2021;47;Camino Inglés;77
+2021;47;Camino Portugués;296
+2021;47;Camino Portugués por la Costa;43
+2021;47;Camino Primitivo;129
+2021;47;Camino de Geira - Arrieros;1
+2021;47;Camino de Invierno;14
+2021;47;Camino del Norte;43
+2021;47;Muxía - Finisterre;9
+2021;47;Otros Caminos;38
+2021;47;Vía de la Plata;60
+2021;48;Camino Francés;282
+2021;48;Camino Inglés;16
+2021;48;Camino Portugués;166
+2021;48;Camino Portugués por la Costa;32
+2021;48;Camino Primitivo;16
+2021;48;Camino de Invierno;4
+2021;48;Camino del Norte;19
+2021;48;Muxía - Finisterre;1
+2021;48;Otros Caminos;16
+2021;48;Vía de la Plata;30
+2021;49;Camino Francés;367
+2021;49;Camino Inglés;89
+2021;49;Camino Portugués;213
+2021;49;Camino Portugués por la Costa;42
+2021;49;Camino Primitivo;52
+2021;49;Camino de Invierno;26
+2021;49;Camino del Norte;107
+2021;49;Muxía - Finisterre;8
+2021;49;Otros Caminos;17
+2021;49;Vía de la Plata;61
+2021;50;Camino Francés;193
+2021;50;Camino Inglés;24
+2021;50;Camino Portugués;105
+2021;50;Camino Portugués por la Costa;11
+2021;50;Camino Primitivo;28
+2021;50;Camino de Invierno;7
+2021;50;Camino del Norte;15
+2021;50;Muxía - Finisterre;1
+2021;50;Otros Caminos;7
+2021;50;Vía de la Plata;14
+2021;51;Camino Francés;127
+2021;51;Camino Inglés;22
+2021;51;Camino Portugués;80
+2021;51;Camino Portugués por la Costa;44
+2021;51;Camino Primitivo;9
+2021;51;Camino de Invierno;1
+2021;51;Camino del Norte;9
+2021;51;Otros Caminos;4
+2021;51;Vía de la Plata;25
+2021;52;Camino Francés;123
+2021;52;Camino Inglés;43
+2021;52;Camino Portugués;119
+2021;52;Camino Portugués por la Costa;56
+2021;52;Camino Primitivo;7
+2021;52;Camino de Invierno;7
+2021;52;Camino de Muros - Noia;2
+2021;52;Camino del Norte;15
+2021;52;Muxía - Finisterre;2
+2021;52;Otros Caminos;3
+2021;52;Vía de la Plata;65

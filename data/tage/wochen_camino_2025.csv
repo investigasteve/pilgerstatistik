@@ -1,0 +1,908 @@
+isojahr;kw;camino;pilger
+2025;1;Camino Francés;165
+2025;1;Camino Inglés;42
+2025;1;Camino Portugués;69
+2025;1;Camino Portugués por la Costa;87
+2025;1;Camino Primitivo;48
+2025;1;Camino de Geira - Arrieros;1
+2025;1;Camino de Invierno;18
+2025;1;Camino del Norte;1
+2025;1;Muxía - Finisterre;3
+2025;1;Otros Caminos;1
+2025;1;Vía de la Plata;17
+2025;2;Camino Francés;249
+2025;2;Camino Inglés;34
+2025;2;Camino Olvidado;1
+2025;2;Camino Portugués;90
+2025;2;Camino Portugués por la Costa;110
+2025;2;Camino Primitivo;25
+2025;2;Camino de Invierno;6
+2025;2;Camino del Norte;24
+2025;2;Muxía - Finisterre;2
+2025;2;Otros Caminos;4
+2025;2;Vía de la Plata;9
+2025;3;Camino Francés;347
+2025;3;Camino Inglés;33
+2025;3;Camino Portugués;138
+2025;3;Camino Portugués por la Costa;93
+2025;3;Camino Primitivo;30
+2025;3;Camino de Geira - Arrieros;9
+2025;3;Camino de Invierno;10
+2025;3;Camino del Norte;9
+2025;3;Muxía - Finisterre;2
+2025;3;Otros Caminos;5
+2025;3;Vía de la Plata;12
+2025;4;Camino Francés;345
+2025;4;Camino Inglés;19
+2025;4;Camino Portugués;110
+2025;4;Camino Portugués por la Costa;88
+2025;4;Camino Primitivo;32
+2025;4;Camino de Invierno;13
+2025;4;Camino del Norte;13
+2025;4;Otros Caminos;4
+2025;4;Vía de la Plata;17
+2025;5;Camino Francés;424
+2025;5;Camino Inglés;44
+2025;5;Camino Portugués;119
+2025;5;Camino Portugués por la Costa;94
+2025;5;Camino Primitivo;42
+2025;5;Camino de Invierno;14
+2025;5;Camino del Norte;12
+2025;5;Otros Caminos;4
+2025;5;Vía de la Plata;15
+2025;6;Camino Francés;404
+2025;6;Camino Inglés;57
+2025;6;Camino Portugués;177
+2025;6;Camino Portugués por la Costa;90
+2025;6;Camino Primitivo;23
+2025;6;Camino de Invierno;10
+2025;6;Camino del Norte;27
+2025;6;Muxía - Finisterre;2
+2025;6;Otros Caminos;1
+2025;6;Vía de la Plata;17
+2025;7;Camino Francés;331
+2025;7;Camino Inglés;58
+2025;7;Camino Portugués;191
+2025;7;Camino Portugués por la Costa;100
+2025;7;Camino Primitivo;50
+2025;7;Camino de Geira - Arrieros;2
+2025;7;Camino de Invierno;12
+2025;7;Camino del Norte;14
+2025;7;Muxía - Finisterre;2
+2025;7;Otros Caminos;2
+2025;7;Vía de la Plata;11
+2025;8;Camino Francés;443
+2025;8;Camino Inglés;45
+2025;8;Camino Portugués;277
+2025;8;Camino Portugués por la Costa;120
+2025;8;Camino Primitivo;50
+2025;8;Camino de Invierno;7
+2025;8;Camino de Lluc;1
+2025;8;Camino de Muros - Noia;5
+2025;8;Camino del Norte;17
+2025;8;Muxía - Finisterre;2
+2025;8;Otros Caminos;10
+2025;8;Vía de la Plata;15
+2025;9;Camino Francés;575
+2025;9;Camino Inglés;82
+2025;9;Camino Portugués;155
+2025;9;Camino Portugués por la Costa;191
+2025;9;Camino Primitivo;41
+2025;9;Camino de Invierno;12
+2025;9;Camino de Lluc;1
+2025;9;Camino del Norte;25
+2025;9;Muxía - Finisterre;1
+2025;9;Otros Caminos;5
+2025;9;Vía de la Plata;33
+2025;10;Camino Francés;1052
+2025;10;Camino Inglés;183
+2025;10;Camino Portugués;557
+2025;10;Camino Portugués por la Costa;347
+2025;10;Camino Primitivo;82
+2025;10;Camino de Geira - Arrieros;1
+2025;10;Camino de Invierno;17
+2025;10;Camino de San Salvador;1
+2025;10;Camino del Norte;50
+2025;10;Muxía - Finisterre;14
+2025;10;Otros Caminos;8
+2025;10;Vía de la Plata;91
+2025;11;Camino Francés;1294
+2025;11;Camino Inglés;187
+2025;11;Camino Olvidado;1
+2025;11;Camino Portugués;432
+2025;11;Camino Portugués por la Costa;399
+2025;11;Camino Primitivo;94
+2025;11;Camino de Geira - Arrieros;4
+2025;11;Camino de Invierno;31
+2025;11;Camino de Lluc;1
+2025;11;Camino de San Rosendo;21
+2025;11;Camino del Norte;28
+2025;11;Muxía - Finisterre;7
+2025;11;Otros Caminos;7
+2025;11;Vía de la Plata;45
+2025;12;Camino Francés;1459
+2025;12;Camino Inglés;163
+2025;12;Camino Portugués;730
+2025;12;Camino Portugués por la Costa;538
+2025;12;Camino Primitivo;122
+2025;12;Camino de Geira - Arrieros;2
+2025;12;Camino de Invierno;9
+2025;12;Camino de San Salvador;1
+2025;12;Camino del Norte;44
+2025;12;Muxía - Finisterre;6
+2025;12;Otros Caminos;11
+2025;12;Vía de la Plata;60
+2025;13;Camino Francés;2604
+2025;13;Camino Inglés;262
+2025;13;Camino Portugués;1085
+2025;13;Camino Portugués por la Costa;726
+2025;13;Camino Primitivo;169
+2025;13;Camino de Geira - Arrieros;9
+2025;13;Camino de Invierno;27
+2025;13;Camino de San Salvador;3
+2025;13;Camino del Norte;112
+2025;13;Muxía - Finisterre;11
+2025;13;O Vello Camino de Santiago (Betanzos-Santiago);1
+2025;13;Otros Caminos;17
+2025;13;Vía de la Plata;103
+2025;14;Camino Francés;3135
+2025;14;Camino Inglés;250
+2025;14;Camino Portugués;1047
+2025;14;Camino Portugués por la Costa;880
+2025;14;Camino Primitivo;166
+2025;14;Camino de Geira - Arrieros;1
+2025;14;Camino de Invierno;33
+2025;14;Camino de San Salvador;1
+2025;14;Camino de Tenerife Norte;1
+2025;14;Camino del Barbanza;3
+2025;14;Camino del Mar;1
+2025;14;Camino del Norte;117
+2025;14;Muxía - Finisterre;65
+2025;14;O Vello Camino de Santiago (A Coruña-Santiago);2
+2025;14;Otros Caminos;27
+2025;14;Vía de la Plata;92
+2025;15;Camino Francés;5202
+2025;15;Camino Inglés;609
+2025;15;Camino Levante;1
+2025;15;Camino Olvidado;19
+2025;15;Camino Portugués;1894
+2025;15;Camino Portugués por la Costa;1455
+2025;15;Camino Primitivo;344
+2025;15;Camino de Geira - Arrieros;9
+2025;15;Camino de Invierno;38
+2025;15;Camino de San Salvador;4
+2025;15;Camino de Tenerife Norte;3
+2025;15;Camino del Mar;3
+2025;15;Camino del Norte;172
+2025;15;Muxía - Finisterre;16
+2025;15;Otros Caminos;29
+2025;15;Vía de la Plata;180
+2025;16;Camino Francés;8390
+2025;16;Camino Inglés;1176
+2025;16;Camino Olvidado;2
+2025;16;Camino Portugués;3937
+2025;16;Camino Portugués por la Costa;2983
+2025;16;Camino Primitivo;949
+2025;16;Camino de Geira - Arrieros;20
+2025;16;Camino de Invierno;66
+2025;16;Camino de Muros - Noia;107
+2025;16;Camino de San Rosendo;1
+2025;16;Camino de San Salvador;8
+2025;16;Camino de Tenerife Norte;2
+2025;16;Camino de Tenerife Sur;1
+2025;16;Camino del Barbanza;2
+2025;16;Camino del Mar;4
+2025;16;Camino del Norte;374
+2025;16;Miñoto Ribeiro;5
+2025;16;Muxía - Finisterre;86
+2025;16;O Vello Camino de Santiago (A Coruña-Santiago);1
+2025;16;Otros Caminos;89
+2025;16;Vía de la Plata;395
+2025;17;Camino Francés;6680
+2025;17;Camino Inglés;856
+2025;17;Camino Olvidado;5
+2025;17;Camino Portugués;3360
+2025;17;Camino Portugués por la Costa;2516
+2025;17;Camino Primitivo;737
+2025;17;Camino de Geira - Arrieros;9
+2025;17;Camino de Invierno;45
+2025;17;Camino de Lluc;3
+2025;17;Camino de Muros - Noia;1
+2025;17;Camino de San Salvador;3
+2025;17;Camino de Tenerife Norte;1
+2025;17;Camino del Mar;3
+2025;17;Camino del Norte;389
+2025;17;Muxía - Finisterre;86
+2025;17;O Vello Camino de Santiago (A Coruña-Santiago);5
+2025;17;Otros Caminos;37
+2025;17;Vía de la Plata;247
+2025;18;Camino Francés;8055
+2025;18;Camino Inglés;1155
+2025;18;Camino Olvidado;2
+2025;18;Camino Portugués;3962
+2025;18;Camino Portugués por la Costa;3345
+2025;18;Camino Primitivo;812
+2025;18;Camino de Geira - Arrieros;92
+2025;18;Camino de Invierno;90
+2025;18;Camino de Lluc;2
+2025;18;Camino de Muros - Noia;10
+2025;18;Camino de San Salvador;3
+2025;18;Camino del Barbanza;5
+2025;18;Camino del Mar;5
+2025;18;Camino del Norte;544
+2025;18;Miñoto Ribeiro;11
+2025;18;Muxía - Finisterre;94
+2025;18;O Vello Camino de Santiago (A Coruña-Santiago);6
+2025;18;O Vello Camino de Santiago (Betanzos-Santiago);1
+2025;18;Otros Caminos;83
+2025;18;Vía Céltica;2
+2025;18;Vía de la Plata;415
+2025;19;Camino Francés;7019
+2025;19;Camino Inglés;799
+2025;19;Camino Olvidado;6
+2025;19;Camino Portugués;3022
+2025;19;Camino Portugués por la Costa;3294
+2025;19;Camino Primitivo;719
+2025;19;Camino de Geira - Arrieros;90
+2025;19;Camino de Invierno;122
+2025;19;Camino de Las Américas;2
+2025;19;Camino de San Salvador;3
+2025;19;Camino de Tenerife Norte;1
+2025;19;Camino del Barbanza;2
+2025;19;Camino del Mar;2
+2025;19;Camino del Norte;483
+2025;19;Muxía - Finisterre;86
+2025;19;O Vello Camino de Santiago (A Coruña-Santiago);12
+2025;19;Otros Caminos;53
+2025;19;Vía de la Plata;276
+2025;20;Camino Francés;7111
+2025;20;Camino Inglés;775
+2025;20;Camino Olvidado;5
+2025;20;Camino Portugués;2937
+2025;20;Camino Portugués por la Costa;3225
+2025;20;Camino Primitivo;722
+2025;20;Camino de Geira - Arrieros;31
+2025;20;Camino de Invierno;118
+2025;20;Camino de Muros - Noia;2
+2025;20;Camino de San Salvador;6
+2025;20;Camino de Tenerife Norte;2
+2025;20;Camino del Barbanza;8
+2025;20;Camino del Mar;9
+2025;20;Camino del Norte;469
+2025;20;Muxía - Finisterre;104
+2025;20;O Vello Camino de Santiago (A Coruña-Santiago);1
+2025;20;Otros Caminos;81
+2025;20;Vía de la Plata;351
+2025;21;Camino Francés;8179
+2025;21;Camino Inglés;755
+2025;21;Camino Levante;4
+2025;21;Camino Olvidado;6
+2025;21;Camino Portugués;3247
+2025;21;Camino Portugués por la Costa;3498
+2025;21;Camino Primitivo;848
+2025;21;Camino Sureste - Alicante;4
+2025;21;Camino de Geira - Arrieros;9
+2025;21;Camino de Invierno;105
+2025;21;Camino de Muros - Noia;9
+2025;21;Camino de San Salvador;4
+2025;21;Camino de Tenerife Norte;3
+2025;21;Camino del Barbanza;16
+2025;21;Camino del Mar;32
+2025;21;Camino del Norte;553
+2025;21;Muxía - Finisterre;34
+2025;21;O Vello Camino de Santiago (A Coruña-Santiago);3
+2025;21;O Vello Camino de Santiago (Betanzos-Santiago);3
+2025;21;Otros Caminos;35
+2025;21;Vía de la Plata;296
+2025;22;Camino Francés;8216
+2025;22;Camino Inglés;1005
+2025;22;Camino Levante;6
+2025;22;Camino Olvidado;11
+2025;22;Camino Portugués;3456
+2025;22;Camino Portugués por la Costa;3179
+2025;22;Camino Primitivo;949
+2025;22;Camino Sureste - Alicante;7
+2025;22;Camino de Geira - Arrieros;32
+2025;22;Camino de Invierno;102
+2025;22;Camino de Las Américas;2
+2025;22;Camino de San Salvador;3
+2025;22;Camino de Tenerife Sur;1
+2025;22;Camino del Barbanza;49
+2025;22;Camino del Norte;740
+2025;22;Muxía - Finisterre;113
+2025;22;O Vello Camino de Santiago (A Coruña-Santiago);2
+2025;22;O Vello Camino de Santiago (Betanzos-Santiago);1
+2025;22;Otros Caminos;39
+2025;22;Vía de la Plata;357
+2025;23;Camino Francés;7687
+2025;23;Camino Inglés;886
+2025;23;Camino Levante;12
+2025;23;Camino Olvidado;9
+2025;23;Camino Portugués;2631
+2025;23;Camino Portugués por la Costa;3113
+2025;23;Camino Primitivo;764
+2025;23;Camino Sureste - Alicante;1
+2025;23;Camino de Geira - Arrieros;33
+2025;23;Camino de Invierno;128
+2025;23;Camino de Muros - Noia;72
+2025;23;Camino de San Rosendo;1
+2025;23;Camino de San Salvador;2
+2025;23;Camino de Tenerife Norte;10
+2025;23;Camino del Barbanza;3
+2025;23;Camino del Mar;6
+2025;23;Camino del Norte;759
+2025;23;Muxía - Finisterre;87
+2025;23;O Vello Camino de Santiago (A Coruña-Santiago);11
+2025;23;Otros Caminos;40
+2025;23;Vía de la Plata;310
+2025;24;Camino Francés;7752
+2025;24;Camino Inglés;956
+2025;24;Camino Levante;12
+2025;24;Camino Olvidado;10
+2025;24;Camino Portugués;3151
+2025;24;Camino Portugués por la Costa;3008
+2025;24;Camino Primitivo;927
+2025;24;Camino Sureste - Alicante;3
+2025;24;Camino de Geira - Arrieros;41
+2025;24;Camino de Invierno;92
+2025;24;Camino de Muros - Noia;6
+2025;24;Camino de San Rosendo;1
+2025;24;Camino de San Salvador;7
+2025;24;Camino de Tenerife Norte;4
+2025;24;Camino del Barbanza;36
+2025;24;Camino del Mar;8
+2025;24;Camino del Norte;850
+2025;24;Miñoto Ribeiro;2
+2025;24;Muxía - Finisterre;54
+2025;24;O Vello Camino de Santiago (A Coruña-Santiago);1
+2025;24;Otros Caminos;84
+2025;24;Vía de la Plata;409
+2025;25;Camino Francés;9132
+2025;25;Camino Inglés;964
+2025;25;Camino Levante;7
+2025;25;Camino Olvidado;9
+2025;25;Camino Portugués;3282
+2025;25;Camino Portugués por la Costa;2930
+2025;25;Camino Primitivo;972
+2025;25;Camino Sureste - Alicante;3
+2025;25;Camino de Geira - Arrieros;29
+2025;25;Camino de Invierno;82
+2025;25;Camino de Muros - Noia;5
+2025;25;Camino de San Salvador;2
+2025;25;Camino de Tenerife Norte;1
+2025;25;Camino del Barbanza;67
+2025;25;Camino del Mar;10
+2025;25;Camino del Norte;722
+2025;25;Muxía - Finisterre;77
+2025;25;O Vello Camino de Santiago (A Coruña-Santiago);4
+2025;25;Otros Caminos;63
+2025;25;Vía Céltica;1
+2025;25;Vía de la Plata;238
+2025;26;Camino Francés;8749
+2025;26;Camino Inglés;909
+2025;26;Camino Levante;2
+2025;26;Camino Mozárabe;6
+2025;26;Camino Olvidado;8
+2025;26;Camino Portugués;3013
+2025;26;Camino Portugués por la Costa;2549
+2025;26;Camino Primitivo;793
+2025;26;Camino Sureste - Alicante;5
+2025;26;Camino de Geira - Arrieros;57
+2025;26;Camino de Invierno;56
+2025;26;Camino de Lluc;1
+2025;26;Camino de Muros - Noia;4
+2025;26;Camino de San Salvador;2
+2025;26;Camino del Barbanza;12
+2025;26;Camino del Mar;6
+2025;26;Camino del Norte;824
+2025;26;Muxía - Finisterre;66
+2025;26;O Vello Camino de Santiago (A Coruña-Santiago);2
+2025;26;Otros Caminos;40
+2025;26;Vía de la Plata;299
+2025;27;Camino Francés;6821
+2025;27;Camino Inglés;1114
+2025;27;Camino Levante;6
+2025;27;Camino Mozárabe;7
+2025;27;Camino Olvidado;5
+2025;27;Camino Portugués;2643
+2025;27;Camino Portugués por la Costa;1917
+2025;27;Camino Primitivo;861
+2025;27;Camino Sureste - Alicante;5
+2025;27;Camino de Geira - Arrieros;13
+2025;27;Camino de Invierno;49
+2025;27;Camino de Muros - Noia;113
+2025;27;Camino de Tenerife Norte;2
+2025;27;Camino del Barbanza;89
+2025;27;Camino del Mar;10
+2025;27;Camino del Norte;970
+2025;27;Muxía - Finisterre;41
+2025;27;O Vello Camino de Santiago (A Coruña-Santiago);6
+2025;27;Otros Caminos;41
+2025;27;Vía de la Plata;307
+2025;28;Camino Francés;7642
+2025;28;Camino Inglés;974
+2025;28;Camino Levante;1
+2025;28;Camino Mozárabe;1
+2025;28;Camino Olvidado;2
+2025;28;Camino Portugués;2704
+2025;28;Camino Portugués por la Costa;2291
+2025;28;Camino Primitivo;970
+2025;28;Camino Sureste - Alicante;1
+2025;28;Camino de Geira - Arrieros;10
+2025;28;Camino de Invierno;282
+2025;28;Camino de Muros - Noia;10
+2025;28;Camino de San Salvador;3
+2025;28;Camino de Tenerife Norte;2
+2025;28;Camino del Barbanza;117
+2025;28;Camino del Mar;1
+2025;28;Camino del Norte;673
+2025;28;Muxía - Finisterre;53
+2025;28;Otros Caminos;93
+2025;28;Vía de la Plata;479
+2025;29;Camino Francés;5270
+2025;29;Camino Inglés;763
+2025;29;Camino Mozárabe;4
+2025;29;Camino Olvidado;4
+2025;29;Camino Portugués;2680
+2025;29;Camino Portugués por la Costa;1952
+2025;29;Camino Primitivo;873
+2025;29;Camino Sureste - Alicante;2
+2025;29;Camino de Geira - Arrieros;10
+2025;29;Camino de Invierno;37
+2025;29;Camino de Muros - Noia;72
+2025;29;Camino de San Salvador;13
+2025;29;Camino de Tenerife Norte;4
+2025;29;Camino del Barbanza;37
+2025;29;Camino del Mar;3
+2025;29;Camino del Norte;1033
+2025;29;Miñoto Ribeiro;1
+2025;29;Muxía - Finisterre;182
+2025;29;O Vello Camino de Santiago (A Coruña-Santiago);4
+2025;29;Otros Caminos;33
+2025;29;Vía de la Plata;217
+2025;30;Camino Francés;7205
+2025;30;Camino Inglés;1080
+2025;30;Camino Levante;10
+2025;30;Camino Mozárabe;6
+2025;30;Camino Olvidado;6
+2025;30;Camino Portugués;3713
+2025;30;Camino Portugués por la Costa;2473
+2025;30;Camino Primitivo;1085
+2025;30;Camino Sureste - Alicante;1
+2025;30;Camino de Geira - Arrieros;7
+2025;30;Camino de Invierno;105
+2025;30;Camino de Las Américas;1
+2025;30;Camino de Muros - Noia;40
+2025;30;Camino de San Salvador;3
+2025;30;Camino de Tenerife Norte;2
+2025;30;Camino del Barbanza;8
+2025;30;Camino del Mar;1
+2025;30;Camino del Norte;762
+2025;30;Muxía - Finisterre;77
+2025;30;O Vello Camino de Santiago (A Coruña-Santiago);4
+2025;30;O Vello Camino de Santiago (Betanzos-Santiago);1
+2025;30;Otros Caminos;45
+2025;30;Vía de la Plata;219
+2025;31;Camino Francés;5680
+2025;31;Camino Inglés;916
+2025;31;Camino Levante;4
+2025;31;Camino Mozárabe;1
+2025;31;Camino Olvidado;1
+2025;31;Camino Portugués;2252
+2025;31;Camino Portugués por la Costa;2129
+2025;31;Camino Primitivo;850
+2025;31;Camino de Geira - Arrieros;8
+2025;31;Camino de Invierno;28
+2025;31;Camino de Muros - Noia;4
+2025;31;Camino de San Salvador;4
+2025;31;Camino del Barbanza;5
+2025;31;Camino del Mar;3
+2025;31;Camino del Norte;1084
+2025;31;Desconocido;1
+2025;31;Muxía - Finisterre;138
+2025;31;O Vello Camino de Santiago (A Coruña-Santiago);4
+2025;31;Otros Caminos;51
+2025;31;Vía de la Plata;302
+2025;32;Camino Francés;8138
+2025;32;Camino Inglés;1298
+2025;32;Camino Levante;10
+2025;32;Camino Mozárabe;7
+2025;32;Camino Olvidado;4
+2025;32;Camino Portugués;3453
+2025;32;Camino Portugués por la Costa;2359
+2025;32;Camino Primitivo;1231
+2025;32;Camino Sureste - Alicante;4
+2025;32;Camino de Geira - Arrieros;10
+2025;32;Camino de Invierno;48
+2025;32;Camino de Las Américas;1
+2025;32;Camino de Muros - Noia;11
+2025;32;Camino de San Salvador;5
+2025;32;Camino de Tenerife Norte;2
+2025;32;Camino del Barbanza;82
+2025;32;Camino del Mar;4
+2025;32;Camino del Norte;840
+2025;32;Miñoto Ribeiro;2
+2025;32;Muxía - Finisterre;98
+2025;32;Otros Caminos;51
+2025;32;Vía de la Plata;321
+2025;33;Camino Francés;8139
+2025;33;Camino Inglés;1026
+2025;33;Camino Levante;3
+2025;33;Camino Mozárabe;4
+2025;33;Camino Olvidado;2
+2025;33;Camino Portugués;3192
+2025;33;Camino Portugués por la Costa;2510
+2025;33;Camino Primitivo;1177
+2025;33;Camino de Geira - Arrieros;15
+2025;33;Camino de Invierno;83
+2025;33;Camino de Muros - Noia;8
+2025;33;Camino de San Salvador;5
+2025;33;Camino de Tenerife Norte;10
+2025;33;Camino de Tenerife Sur;2
+2025;33;Camino del Barbanza;9
+2025;33;Camino del Mar;13
+2025;33;Camino del Norte;967
+2025;33;Muxía - Finisterre;52
+2025;33;O Vello Camino de Santiago (A Coruña-Santiago);1
+2025;33;Otros Caminos;104
+2025;33;Vía de la Plata;211
+2025;34;Camino Francés;8359
+2025;34;Camino Inglés;1271
+2025;34;Camino Levante;3
+2025;34;Camino Mozárabe;9
+2025;34;Camino Olvidado;10
+2025;34;Camino Portugués;3584
+2025;34;Camino Portugués por la Costa;2621
+2025;34;Camino Primitivo;1344
+2025;34;Camino Sureste - Alicante;5
+2025;34;Camino de Geira - Arrieros;19
+2025;34;Camino de Invierno;48
+2025;34;Camino de Muros - Noia;14
+2025;34;Camino de San Salvador;8
+2025;34;Camino de Tenerife Norte;2
+2025;34;Camino del Barbanza;25
+2025;34;Camino del Mar;7
+2025;34;Camino del Norte;871
+2025;34;Muxía - Finisterre;67
+2025;34;O Vello Camino de Santiago (A Coruña-Santiago);1
+2025;34;Otros Caminos;36
+2025;34;Vía de la Plata;165
+2025;35;Camino Francés;7308
+2025;35;Camino Inglés;1098
+2025;35;Camino Levante;1
+2025;35;Camino Mozárabe;3
+2025;35;Camino Olvidado;4
+2025;35;Camino Portugués;3425
+2025;35;Camino Portugués por la Costa;2826
+2025;35;Camino Primitivo;1073
+2025;35;Camino de Geira - Arrieros;11
+2025;35;Camino de Invierno;35
+2025;35;Camino de Lluc;5
+2025;35;Camino de Muros - Noia;10
+2025;35;Camino de San Salvador;8
+2025;35;Camino del Norte;882
+2025;35;Muxía - Finisterre;167
+2025;35;O Vello Camino de Santiago (A Coruña-Santiago);3
+2025;35;Otros Caminos;43
+2025;35;Vía Céltica;1
+2025;35;Vía de la Plata;285
+2025;36;Camino Francés;7782
+2025;36;Camino Inglés;1143
+2025;36;Camino Levante;1
+2025;36;Camino Mozárabe;5
+2025;36;Camino Olvidado;1
+2025;36;Camino Portugués;3553
+2025;36;Camino Portugués por la Costa;2825
+2025;36;Camino Primitivo;964
+2025;36;Camino Sureste - Alicante;2
+2025;36;Camino de Geira - Arrieros;14
+2025;36;Camino de Invierno;39
+2025;36;Camino de Lluc;1
+2025;36;Camino de Muros - Noia;11
+2025;36;Camino de San Salvador;1
+2025;36;Camino de Tenerife Norte;1
+2025;36;Camino del Barbanza;91
+2025;36;Camino del Mar;3
+2025;36;Camino del Norte;636
+2025;36;Muxía - Finisterre;49
+2025;36;O Vello Camino de Santiago (A Coruña-Santiago);6
+2025;36;Otros Caminos;49
+2025;36;Vía de la Plata;217
+2025;37;Camino Francés;8191
+2025;37;Camino Inglés;1301
+2025;37;Camino Levante;5
+2025;37;Camino Mozárabe;6
+2025;37;Camino Olvidado;8
+2025;37;Camino Portugués;3752
+2025;37;Camino Portugués por la Costa;3522
+2025;37;Camino Primitivo;913
+2025;37;Camino de Geira - Arrieros;10
+2025;37;Camino de Invierno;33
+2025;37;Camino de Muros - Noia;8
+2025;37;Camino de San Salvador;1
+2025;37;Camino de Tenerife Norte;2
+2025;37;Camino del Barbanza;14
+2025;37;Camino del Mar;5
+2025;37;Camino del Norte;624
+2025;37;Muxía - Finisterre;32
+2025;37;O Vello Camino de Santiago (A Coruña-Santiago);10
+2025;37;Otros Caminos;40
+2025;37;Vía de la Plata;184
+2025;38;Camino Francés;8100
+2025;38;Camino Inglés;1003
+2025;38;Camino Levante;4
+2025;38;Camino Mozárabe;5
+2025;38;Camino Portugués;3713
+2025;38;Camino Portugués por la Costa;4219
+2025;38;Camino Primitivo;1103
+2025;38;Camino Sureste - Alicante;2
+2025;38;Camino de Geira - Arrieros;5
+2025;38;Camino de Invierno;62
+2025;38;Camino de Muros - Noia;8
+2025;38;Camino de San Salvador;7
+2025;38;Camino de Tenerife Norte;3
+2025;38;Camino del Barbanza;4
+2025;38;Camino del Mar;3
+2025;38;Camino del Norte;653
+2025;38;Muxía - Finisterre;83
+2025;38;O Vello Camino de Santiago (A Coruña-Santiago);2
+2025;38;Otros Caminos;49
+2025;38;Vía de la Plata;192
+2025;39;Camino Francés;9654
+2025;39;Camino Inglés;1177
+2025;39;Camino Levante;5
+2025;39;Camino Mozárabe;6
+2025;39;Camino Portugués;3823
+2025;39;Camino Portugués por la Costa;4298
+2025;39;Camino Primitivo;1061
+2025;39;Camino Sureste - Alicante;5
+2025;39;Camino de Geira - Arrieros;17
+2025;39;Camino de Invierno;157
+2025;39;Camino de Las Américas;1
+2025;39;Camino de Muros - Noia;8
+2025;39;Camino de San Salvador;7
+2025;39;Camino de Tenerife Norte;2
+2025;39;Camino del Barbanza;5
+2025;39;Camino del Mar;24
+2025;39;Camino del Norte;988
+2025;39;Miñoto Ribeiro;2
+2025;39;Muxía - Finisterre;65
+2025;39;O Vello Camino de Santiago (A Coruña-Santiago);9
+2025;39;O Vello Camino de Santiago (Betanzos-Santiago);1
+2025;39;Otros Caminos;43
+2025;39;Vía de la Plata;220
+2025;40;Camino Francés;8381
+2025;40;Camino Inglés;763
+2025;40;Camino Levante;6
+2025;40;Camino Mozárabe;7
+2025;40;Camino Olvidado;3
+2025;40;Camino Portugués;3516
+2025;40;Camino Portugués por la Costa;4169
+2025;40;Camino Primitivo;894
+2025;40;Camino de Geira - Arrieros;22
+2025;40;Camino de Invierno;68
+2025;40;Camino de Las Américas;1
+2025;40;Camino de Muros - Noia;1
+2025;40;Camino de San Salvador;4
+2025;40;Camino de Tenerife Norte;2
+2025;40;Camino del Barbanza;10
+2025;40;Camino del Mar;7
+2025;40;Camino del Norte;769
+2025;40;Muxía - Finisterre;58
+2025;40;O Vello Camino de Santiago (A Coruña-Santiago);17
+2025;40;Otros Caminos;32
+2025;40;Vía de la Plata;225
+2025;41;Camino Francés;8677
+2025;41;Camino Inglés;759
+2025;41;Camino Levante;10
+2025;41;Camino Mozárabe;10
+2025;41;Camino Olvidado;6
+2025;41;Camino Portugués;3442
+2025;41;Camino Portugués por la Costa;3234
+2025;41;Camino Primitivo;958
+2025;41;Camino Sureste - Alicante;1
+2025;41;Camino de Geira - Arrieros;19
+2025;41;Camino de Invierno;59
+2025;41;Camino de Muros - Noia;4
+2025;41;Camino de San Salvador;2
+2025;41;Camino de Tenerife Norte;5
+2025;41;Camino del Barbanza;13
+2025;41;Camino del Mar;2
+2025;41;Camino del Norte;632
+2025;41;Miñoto Ribeiro;4
+2025;41;Muxía - Finisterre;48
+2025;41;O Vello Camino de Santiago (A Coruña-Santiago);14
+2025;41;O Vello Camino de Santiago (Betanzos-Santiago);1
+2025;41;Otros Caminos;36
+2025;41;Vía de la Plata;212
+2025;42;;3
+2025;42;Camino Francés;6646
+2025;42;Camino Inglés;760
+2025;42;Camino Levante;5
+2025;42;Camino Mozárabe;8
+2025;42;Camino Olvidado;8
+2025;42;Camino Portugués;2554
+2025;42;Camino Portugués por la Costa;2507
+2025;42;Camino Primitivo;670
+2025;42;Camino de Geira - Arrieros;21
+2025;42;Camino de Invierno;61
+2025;42;Camino de Muros - Noia;5
+2025;42;Camino de San Salvador;4
+2025;42;Camino de Tenerife Norte;2
+2025;42;Camino del Barbanza;4
+2025;42;Camino del Mar;1
+2025;42;Camino del Norte;555
+2025;42;Miñoto Ribeiro;2
+2025;42;Muxía - Finisterre;35
+2025;42;O Vello Camino de Santiago (A Coruña-Santiago);8
+2025;42;O Vello Camino de Santiago (Betanzos-Santiago);1
+2025;42;Otros Caminos;40
+2025;42;Vía Céltica;6
+2025;42;Vía de la Plata;202
+2025;43;;1
+2025;43;Camino Francés;5622
+2025;43;Camino Inglés;450
+2025;43;Camino Levante;4
+2025;43;Camino Mozárabe;6
+2025;43;Camino Olvidado;4
+2025;43;Camino Portugués;2061
+2025;43;Camino Portugués por la Costa;1896
+2025;43;Camino Primitivo;469
+2025;43;Camino Sureste - Alicante;2
+2025;43;Camino de Geira - Arrieros;20
+2025;43;Camino de Invierno;53
+2025;43;Camino de Muros - Noia;8
+2025;43;Camino de San Salvador;1
+2025;43;Camino de Tenerife Norte;3
+2025;43;Camino del Barbanza;1
+2025;43;Camino del Norte;422
+2025;43;Muxía - Finisterre;62
+2025;43;O Vello Camino de Santiago (A Coruña-Santiago);3
+2025;43;Otros Caminos;29
+2025;43;Vía Céltica;2
+2025;43;Vía de la Plata;146
+2025;44;Camino Francés;3187
+2025;44;Camino Inglés;293
+2025;44;Camino Levante;4
+2025;44;Camino Mozárabe;3
+2025;44;Camino Olvidado;3
+2025;44;Camino Portugués;1150
+2025;44;Camino Portugués por la Costa;1154
+2025;44;Camino Primitivo;293
+2025;44;Camino de Geira - Arrieros;6
+2025;44;Camino de Invierno;42
+2025;44;Camino de Las Américas;2
+2025;44;Camino de Muros - Noia;4
+2025;44;Camino de Tenerife Norte;2
+2025;44;Camino del Barbanza;35
+2025;44;Camino del Mar;2
+2025;44;Camino del Norte;222
+2025;44;Muxía - Finisterre;23
+2025;44;O Vello Camino de Santiago (A Coruña-Santiago);1
+2025;44;Otros Caminos;11
+2025;44;Vía de la Plata;119
+2025;45;Camino Francés;1639
+2025;45;Camino Inglés;159
+2025;45;Camino Mozárabe;4
+2025;45;Camino Olvidado;1
+2025;45;Camino Portugués;743
+2025;45;Camino Portugués por la Costa;476
+2025;45;Camino Primitivo;161
+2025;45;Camino Sureste - Alicante;1
+2025;45;Camino de Geira - Arrieros;6
+2025;45;Camino de Invierno;34
+2025;45;Camino de Las Américas;1
+2025;45;Camino de Muros - Noia;3
+2025;45;Camino de San Salvador;2
+2025;45;Camino del Norte;203
+2025;45;Muxía - Finisterre;12
+2025;45;Otros Caminos;10
+2025;45;Vía de la Plata;80
+2025;46;Camino Francés;1438
+2025;46;Camino Inglés;131
+2025;46;Camino Mozárabe;3
+2025;46;Camino Olvidado;2
+2025;46;Camino Portugués;417
+2025;46;Camino Portugués por la Costa;367
+2025;46;Camino Primitivo;115
+2025;46;Camino Sureste - Alicante;1
+2025;46;Camino de Geira - Arrieros;1
+2025;46;Camino de Invierno;25
+2025;46;Camino de San Salvador;4
+2025;46;Camino del Mar;1
+2025;46;Camino del Norte;98
+2025;46;Muxía - Finisterre;3
+2025;46;O Vello Camino de Santiago (A Coruña-Santiago);1
+2025;46;Otros Caminos;11
+2025;46;Vía de la Plata;67
+2025;47;Camino Francés;1058
+2025;47;Camino Inglés;122
+2025;47;Camino Levante;4
+2025;47;Camino Mozárabe;5
+2025;47;Camino Portugués;342
+2025;47;Camino Portugués por la Costa;219
+2025;47;Camino Primitivo;110
+2025;47;Camino de Invierno;69
+2025;47;Camino del Norte;86
+2025;47;Muxía - Finisterre;8
+2025;47;Otros Caminos;13
+2025;47;Vía de la Plata;31
+2025;48;Camino Francés;587
+2025;48;Camino Inglés;73
+2025;48;Camino Mozárabe;2
+2025;48;Camino Portugués;342
+2025;48;Camino Portugués por la Costa;131
+2025;48;Camino Primitivo;49
+2025;48;Camino Sureste - Alicante;8
+2025;48;Camino de Invierno;21
+2025;48;Camino de Muros - Noia;1
+2025;48;Camino del Norte;39
+2025;48;Muxía - Finisterre;2
+2025;48;Otros Caminos;10
+2025;48;Vía de la Plata;23
+2025;49;Camino Francés;440
+2025;49;Camino Inglés;42
+2025;49;Camino Mozárabe;1
+2025;49;Camino Portugués;150
+2025;49;Camino Portugués por la Costa;97
+2025;49;Camino Primitivo;38
+2025;49;Camino Sureste - Alicante;3
+2025;49;Camino de Geira - Arrieros;5
+2025;49;Camino de Invierno;17
+2025;49;Camino del Norte;36
+2025;49;Muxía - Finisterre;2
+2025;49;Otros Caminos;5
+2025;49;Vía de la Plata;22
+2025;50;Camino Francés;326
+2025;50;Camino Inglés;59
+2025;50;Camino Mozárabe;1
+2025;50;Camino Portugués;148
+2025;50;Camino Portugués por la Costa;102
+2025;50;Camino Primitivo;35
+2025;50;Camino Sureste - Alicante;1
+2025;50;Camino de Geira - Arrieros;1
+2025;50;Camino de Invierno;8
+2025;50;Camino de Muros - Noia;6
+2025;50;Camino del Norte;29
+2025;50;Muxía - Finisterre;2
+2025;50;Otros Caminos;5
+2025;50;Vía de la Plata;33
+2025;51;Camino Francés;203
+2025;51;Camino Inglés;37
+2025;51;Camino Mozárabe;2
+2025;51;Camino Portugués;104
+2025;51;Camino Portugués por la Costa;121
+2025;51;Camino Primitivo;23
+2025;51;Camino Sureste - Alicante;2
+2025;51;Camino de Geira - Arrieros;26
+2025;51;Camino de Invierno;7
+2025;51;Camino de Muros - Noia;2
+2025;51;Camino del Norte;22
+2025;51;Muxía - Finisterre;2
+2025;51;O Vello Camino de Santiago (A Coruña-Santiago);1
+2025;51;Otros Caminos;1
+2025;51;Vía de la Plata;16
+2025;52;Camino Francés;210
+2025;52;Camino Inglés;35
+2025;52;Camino Levante;1
+2025;52;Camino Olvidado;1
+2025;52;Camino Portugués;124
+2025;52;Camino Portugués por la Costa;67
+2025;52;Camino Primitivo;23
+2025;52;Camino de Invierno;12
+2025;52;Camino del Norte;5
+2025;52;Otros Caminos;6
+2025;52;Vía de la Plata;8
+2026;1;Camino Francés;293
+2026;1;Camino Inglés;49
+2026;1;Camino Portugués;154
+2026;1;Camino Portugués por la Costa;63
+2026;1;Camino Primitivo;13
+2026;1;Camino de Invierno;13
+2026;1;Camino del Barbanza;3
+2026;1;Camino del Norte;8
+2026;1;Miñoto Ribeiro;1
+2026;1;O Vello Camino de Santiago (A Coruña-Santiago);1
+2026;1;Otros Caminos;9
+2026;1;Vía Céltica;1
+2026;1;Vía de la Plata;20

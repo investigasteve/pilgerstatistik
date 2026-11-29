@@ -1,0 +1,766 @@
+isojahr;kw;camino;pilger
+2023;1;Camino Francés;233
+2023;1;Camino Inglés;29
+2023;1;Camino Olvidado;1
+2023;1;Camino Portugués;139
+2023;1;Camino Portugués por la Costa;45
+2023;1;Camino Primitivo;11
+2023;1;Camino de Invierno;11
+2023;1;Camino de Muros - Noia;3
+2023;1;Camino del Norte;15
+2023;1;Otros Caminos;1
+2023;1;Vía de la Plata;14
+2023;2;Camino Francés;241
+2023;2;Camino Inglés;20
+2023;2;Camino Olvidado;1
+2023;2;Camino Portugués;106
+2023;2;Camino Portugués por la Costa;24
+2023;2;Camino Primitivo;19
+2023;2;Camino de Geira - Arrieros;1
+2023;2;Camino de Invierno;3
+2023;2;Camino del Barbanza;3
+2023;2;Camino del Norte;8
+2023;2;Muxía - Finisterre;3
+2023;2;Otros Caminos;3
+2023;2;Vía de la Plata;6
+2023;3;Camino Francés;254
+2023;3;Camino Inglés;27
+2023;3;Camino Portugués;135
+2023;3;Camino Portugués por la Costa;49
+2023;3;Camino Primitivo;12
+2023;3;Camino de Geira - Arrieros;2
+2023;3;Camino de Invierno;5
+2023;3;Camino del Barbanza;2
+2023;3;Camino del Norte;10
+2023;3;Otros Caminos;2
+2023;3;Vía de la Plata;6
+2023;4;Camino Francés;247
+2023;4;Camino Inglés;35
+2023;4;Camino Portugués;113
+2023;4;Camino Portugués por la Costa;38
+2023;4;Camino Primitivo;14
+2023;4;Camino de Invierno;7
+2023;4;Camino del Mar;1
+2023;4;Camino del Norte;10
+2023;4;Muxía - Finisterre;1
+2023;4;Otros Caminos;7
+2023;4;Vía de la Plata;8
+2023;5;Camino Francés;207
+2023;5;Camino Inglés;20
+2023;5;Camino Olvidado;1
+2023;5;Camino Portugués;146
+2023;5;Camino Portugués por la Costa;43
+2023;5;Camino Primitivo;19
+2023;5;Camino de Invierno;8
+2023;5;Camino de Muros - Noia;1
+2023;5;Camino del Barbanza;3
+2023;5;Camino del Norte;22
+2023;5;Muxía - Finisterre;1
+2023;5;Otros Caminos;2
+2023;5;Vía de la Plata;17
+2023;6;Camino Francés;278
+2023;6;Camino Inglés;45
+2023;6;Camino Portugués;104
+2023;6;Camino Portugués por la Costa;42
+2023;6;Camino Primitivo;20
+2023;6;Camino de Invierno;9
+2023;6;Camino del Norte;12
+2023;6;Muxía - Finisterre;5
+2023;6;Otros Caminos;2
+2023;6;Vía de la Plata;12
+2023;7;Camino Francés;206
+2023;7;Camino Inglés;27
+2023;7;Camino Portugués;185
+2023;7;Camino Portugués por la Costa;64
+2023;7;Camino Primitivo;16
+2023;7;Camino de Geira - Arrieros;5
+2023;7;Camino de Invierno;2
+2023;7;Camino del Norte;30
+2023;7;Muxía - Finisterre;1
+2023;7;Otros Caminos;7
+2023;7;Vía de la Plata;38
+2023;8;Camino Francés;588
+2023;8;Camino Inglés;49
+2023;8;Camino Portugués;277
+2023;8;Camino Portugués por la Costa;80
+2023;8;Camino Primitivo;32
+2023;8;Camino de Invierno;3
+2023;8;Camino del Norte;50
+2023;8;Muxía - Finisterre;6
+2023;8;Otros Caminos;5
+2023;8;Vía de la Plata;37
+2023;9;Camino Francés;511
+2023;9;Camino Inglés;42
+2023;9;Camino Portugués;259
+2023;9;Camino Portugués por la Costa;89
+2023;9;Camino Primitivo;20
+2023;9;Camino de Invierno;6
+2023;9;Camino de Muros - Noia;4
+2023;9;Camino de San Salvador;1
+2023;9;Camino del Norte;15
+2023;9;Muxía - Finisterre;4
+2023;9;Otros Caminos;4
+2023;9;Vía de la Plata;21
+2023;10;Camino Francés;763
+2023;10;Camino Inglés;83
+2023;10;Camino Portugués;306
+2023;10;Camino Portugués por la Costa;143
+2023;10;Camino Primitivo;73
+2023;10;Camino de Geira - Arrieros;13
+2023;10;Camino de Invierno;10
+2023;10;Camino de Muros - Noia;1
+2023;10;Camino del Barbanza;2
+2023;10;Camino del Norte;64
+2023;10;Muxía - Finisterre;1
+2023;10;Otros Caminos;4
+2023;10;Vía de la Plata;62
+2023;11;Camino Francés;1007
+2023;11;Camino Inglés;86
+2023;11;Camino Olvidado;1
+2023;11;Camino Portugués;479
+2023;11;Camino Portugués por la Costa;201
+2023;11;Camino Primitivo;78
+2023;11;Camino de Invierno;5
+2023;11;Camino de Muros - Noia;1
+2023;11;Camino del Norte;61
+2023;11;Muxía - Finisterre;4
+2023;11;Otros Caminos;10
+2023;11;Vía de la Plata;22
+2023;12;Camino Francés;1656
+2023;12;Camino Inglés;195
+2023;12;Camino Portugués;696
+2023;12;Camino Portugués por la Costa;365
+2023;12;Camino Primitivo;93
+2023;12;Camino de Geira - Arrieros;3
+2023;12;Camino de Invierno;12
+2023;12;Camino de Muros - Noia;8
+2023;12;Camino del Barbanza;2
+2023;12;Camino del Mar;1
+2023;12;Camino del Norte;53
+2023;12;Miñoto Ribeiro;4
+2023;12;Muxía - Finisterre;6
+2023;12;Otros Caminos;9
+2023;12;Vía de la Plata;151
+2023;13;Camino Francés;3298
+2023;13;Camino Inglés;201
+2023;13;Camino Olvidado;1
+2023;13;Camino Portugués;1120
+2023;13;Camino Portugués por la Costa;282
+2023;13;Camino Primitivo;153
+2023;13;Camino de Geira - Arrieros;2
+2023;13;Camino de Invierno;11
+2023;13;Camino del Mar;1
+2023;13;Camino del Norte;83
+2023;13;Miñoto Ribeiro;1
+2023;13;Muxía - Finisterre;13
+2023;13;Otros Caminos;9
+2023;13;Vía de la Plata;118
+2023;14;Camino Francés;6712
+2023;14;Camino Inglés;785
+2023;14;Camino Portugués;2810
+2023;14;Camino Portugués por la Costa;976
+2023;14;Camino Primitivo;498
+2023;14;Camino de Geira - Arrieros;12
+2023;14;Camino de Invierno;20
+2023;14;Camino de Muros - Noia;4
+2023;14;Camino del Barbanza;33
+2023;14;Camino del Mar;2
+2023;14;Camino del Norte;330
+2023;14;Miñoto Ribeiro;1
+2023;14;Muxía - Finisterre;32
+2023;14;Otros Caminos;46
+2023;14;Vía de la Plata;357
+2023;15;Camino Francés;4473
+2023;15;Camino Inglés;467
+2023;15;Camino Olvidado;1
+2023;15;Camino Portugués;2381
+2023;15;Camino Portugués por la Costa;772
+2023;15;Camino Primitivo;346
+2023;15;Camino de Geira - Arrieros;12
+2023;15;Camino de Invierno;24
+2023;15;Camino del Mar;1
+2023;15;Camino del Norte;335
+2023;15;Muxía - Finisterre;53
+2023;15;Otros Caminos;23
+2023;15;Vía de la Plata;136
+2023;16;Camino Francés;3325
+2023;16;Camino Inglés;364
+2023;16;Camino Olvidado;1
+2023;16;Camino Portugués;1569
+2023;16;Camino Portugués por la Costa;589
+2023;16;Camino Primitivo;219
+2023;16;Camino de Geira - Arrieros;1
+2023;16;Camino de Invierno;18
+2023;16;Camino del Norte;250
+2023;16;Muxía - Finisterre;13
+2023;16;Otros Caminos;24
+2023;16;Vía de la Plata;128
+2023;17;Camino Francés;4901
+2023;17;Camino Inglés;557
+2023;17;Camino Portugués;3496
+2023;17;Camino Portugués por la Costa;1319
+2023;17;Camino Primitivo;423
+2023;17;Camino de Geira - Arrieros;32
+2023;17;Camino de Invierno;76
+2023;17;Camino de San Salvador;3
+2023;17;Camino del Barbanza;51
+2023;17;Camino del Mar;4
+2023;17;Camino del Norte;315
+2023;17;Desconocido;2
+2023;17;Muxía - Finisterre;16
+2023;17;Otros Caminos;45
+2023;17;Vía de la Plata;266
+2023;18;Camino Francés;6567
+2023;18;Camino Inglés;683
+2023;18;Camino Olvidado;7
+2023;18;Camino Portugués;3581
+2023;18;Camino Portugués por la Costa;1656
+2023;18;Camino Primitivo;577
+2023;18;Camino de Geira - Arrieros;44
+2023;18;Camino de Invierno;69
+2023;18;Camino de Muros - Noia;3
+2023;18;Camino del Barbanza;10
+2023;18;Camino del Mar;5
+2023;18;Camino del Norte;497
+2023;18;Desconocido;2
+2023;18;Miñoto Ribeiro;2
+2023;18;Muxía - Finisterre;36
+2023;18;Otros Caminos;100
+2023;18;Vía de la Plata;274
+2023;19;Camino Francés;6118
+2023;19;Camino Inglés;541
+2023;19;Camino Olvidado;1
+2023;19;Camino Portugués;2978
+2023;19;Camino Portugués por la Costa;1474
+2023;19;Camino Primitivo;602
+2023;19;Camino de Geira - Arrieros;11
+2023;19;Camino de Invierno;43
+2023;19;Camino de San Salvador;1
+2023;19;Camino del Barbanza;5
+2023;19;Camino del Mar;4
+2023;19;Camino del Norte;465
+2023;19;Desconocido;4
+2023;19;Miñoto Ribeiro;3
+2023;19;Muxía - Finisterre;30
+2023;19;Otros Caminos;32
+2023;19;Vía Céltica;1
+2023;19;Vía de la Plata;341
+2023;20;Camino Francés;7220
+2023;20;Camino Inglés;574
+2023;20;Camino Olvidado;3
+2023;20;Camino Portugués;3295
+2023;20;Camino Portugués por la Costa;1533
+2023;20;Camino Primitivo;548
+2023;20;Camino de Geira - Arrieros;7
+2023;20;Camino de Invierno;53
+2023;20;Camino de San Salvador;3
+2023;20;Camino del Barbanza;4
+2023;20;Camino del Mar;2
+2023;20;Camino del Norte;633
+2023;20;Desconocido;6
+2023;20;Miñoto Ribeiro;1
+2023;20;Muxía - Finisterre;29
+2023;20;Otros Caminos;57
+2023;20;Vía de la Plata;222
+2023;21;Camino Francés;7202
+2023;21;Camino Inglés;645
+2023;21;Camino Olvidado;1
+2023;21;Camino Portugués;2776
+2023;21;Camino Portugués por la Costa;2097
+2023;21;Camino Primitivo;641
+2023;21;Camino de Geira - Arrieros;5
+2023;21;Camino de Invierno;127
+2023;21;Camino de San Salvador;12
+2023;21;Camino del Barbanza;1
+2023;21;Camino del Mar;5
+2023;21;Camino del Norte;692
+2023;21;Desconocido;100
+2023;21;Muxía - Finisterre;34
+2023;21;Otros Caminos;64
+2023;21;Vía de la Plata;246
+2023;22;Camino Francés;7011
+2023;22;Camino Inglés;655
+2023;22;Camino Olvidado;3
+2023;22;Camino Portugués;2333
+2023;22;Camino Portugués por la Costa;1903
+2023;22;Camino Primitivo;605
+2023;22;Camino de Geira - Arrieros;1
+2023;22;Camino de Invierno;39
+2023;22;Camino de San Salvador;4
+2023;22;Camino del Barbanza;2
+2023;22;Camino del Mar;4
+2023;22;Camino del Norte;636
+2023;22;Desconocido;279
+2023;22;Miñoto Ribeiro;4
+2023;22;Muxía - Finisterre;23
+2023;22;Otros Caminos;64
+2023;22;Vía de la Plata;230
+2023;23;Camino Francés;6966
+2023;23;Camino Inglés;684
+2023;23;Camino Olvidado;2
+2023;23;Camino Portugués;2772
+2023;23;Camino Portugués por la Costa;1852
+2023;23;Camino Primitivo;654
+2023;23;Camino de Geira - Arrieros;46
+2023;23;Camino de Invierno;52
+2023;23;Camino de Muros - Noia;3
+2023;23;Camino de San Salvador;7
+2023;23;Camino del Barbanza;52
+2023;23;Camino del Norte;688
+2023;23;Desconocido;300
+2023;23;Muxía - Finisterre;86
+2023;23;Otros Caminos;146
+2023;23;Vía Céltica;6
+2023;23;Vía de la Plata;237
+2023;24;Camino Francés;6386
+2023;24;Camino Inglés;737
+2023;24;Camino Olvidado;5
+2023;24;Camino Portugués;2346
+2023;24;Camino Portugués por la Costa;1787
+2023;24;Camino Primitivo;655
+2023;24;Camino de Geira - Arrieros;10
+2023;24;Camino de Invierno;23
+2023;24;Camino de Muros - Noia;6
+2023;24;Camino de San Salvador;4
+2023;24;Camino del Barbanza;66
+2023;24;Camino del Mar;1
+2023;24;Camino del Norte;647
+2023;24;Desconocido;231
+2023;24;Muxía - Finisterre;30
+2023;24;Otros Caminos;59
+2023;24;Vía de la Plata;244
+2023;25;Camino Francés;7057
+2023;25;Camino Inglés;576
+2023;25;Camino Olvidado;5
+2023;25;Camino Portugués;2184
+2023;25;Camino Portugués por la Costa;1559
+2023;25;Camino Primitivo;595
+2023;25;Camino de Geira - Arrieros;4
+2023;25;Camino de Invierno;46
+2023;25;Camino de Muros - Noia;2
+2023;25;Camino de San Salvador;4
+2023;25;Camino del Barbanza;3
+2023;25;Camino del Mar;31
+2023;25;Camino del Norte;731
+2023;25;Desconocido;204
+2023;25;Muxía - Finisterre;53
+2023;25;Otros Caminos;54
+2023;25;Vía de la Plata;198
+2023;26;Camino Francés;7306
+2023;26;Camino Inglés;855
+2023;26;Camino Olvidado;2
+2023;26;Camino Portugués;2434
+2023;26;Camino Portugués por la Costa;1356
+2023;26;Camino Primitivo;531
+2023;26;Camino de Invierno;37
+2023;26;Camino de Muros - Noia;3
+2023;26;Camino de San Salvador;3
+2023;26;Camino del Barbanza;1
+2023;26;Camino del Mar;1
+2023;26;Camino del Norte;751
+2023;26;Desconocido;215
+2023;26;Miñoto Ribeiro;5
+2023;26;Muxía - Finisterre;110
+2023;26;Otros Caminos;88
+2023;26;Vía de la Plata;247
+2023;27;Camino Francés;6917
+2023;27;Camino Inglés;1046
+2023;27;Camino Portugués;2924
+2023;27;Camino Portugués por la Costa;1734
+2023;27;Camino Primitivo;708
+2023;27;Camino de Geira - Arrieros;47
+2023;27;Camino de Invierno;57
+2023;27;Camino de Muros - Noia;1
+2023;27;Camino de San Salvador;1
+2023;27;Camino del Barbanza;5
+2023;27;Camino del Mar;4
+2023;27;Camino del Norte;753
+2023;27;Desconocido;257
+2023;27;Miñoto Ribeiro;56
+2023;27;Muxía - Finisterre;46
+2023;27;Otros Caminos;74
+2023;27;Vía de la Plata;259
+2023;28;Camino Francés;6475
+2023;28;Camino Inglés;830
+2023;28;Camino Olvidado;5
+2023;28;Camino Portugués;2145
+2023;28;Camino Portugués por la Costa;1459
+2023;28;Camino Primitivo;756
+2023;28;Camino de Geira - Arrieros;14
+2023;28;Camino de Invierno;124
+2023;28;Camino de Muros - Noia;55
+2023;28;Camino de San Salvador;2
+2023;28;Camino del Barbanza;85
+2023;28;Camino del Mar;4
+2023;28;Camino del Norte;692
+2023;28;Desconocido;188
+2023;28;Miñoto Ribeiro;4
+2023;28;Muxía - Finisterre;69
+2023;28;Otros Caminos;62
+2023;28;Vía de la Plata;336
+2023;29;Camino Francés;5511
+2023;29;Camino Inglés;714
+2023;29;Camino Olvidado;3
+2023;29;Camino Portugués;2121
+2023;29;Camino Portugués por la Costa;1482
+2023;29;Camino Primitivo;781
+2023;29;Camino de Geira - Arrieros;2
+2023;29;Camino de Invierno;97
+2023;29;Camino de Muros - Noia;1
+2023;29;Camino de San Salvador;5
+2023;29;Camino del Mar;3
+2023;29;Camino del Norte;732
+2023;29;Desconocido;168
+2023;29;Miñoto Ribeiro;57
+2023;29;Muxía - Finisterre;16
+2023;29;Otros Caminos;53
+2023;29;Vía de la Plata;174
+2023;30;Camino Francés;7254
+2023;30;Camino Inglés;799
+2023;30;Camino Olvidado;4
+2023;30;Camino Portugués;2413
+2023;30;Camino Portugués por la Costa;1964
+2023;30;Camino Primitivo;828
+2023;30;Camino de Geira - Arrieros;5
+2023;30;Camino de Invierno;43
+2023;30;Camino de Muros - Noia;45
+2023;30;Camino de San Salvador;3
+2023;30;Camino del Barbanza;13
+2023;30;Camino del Mar;3
+2023;30;Camino del Norte;1316
+2023;30;Desconocido;230
+2023;30;Muxía - Finisterre;98
+2023;30;Otros Caminos;128
+2023;30;Vía de la Plata;281
+2023;31;Camino Francés;6871
+2023;31;Camino Inglés;809
+2023;31;Camino Olvidado;1
+2023;31;Camino Portugués;2333
+2023;31;Camino Portugués por la Costa;1435
+2023;31;Camino Primitivo;619
+2023;31;Camino de Geira - Arrieros;1
+2023;31;Camino de Invierno;30
+2023;31;Camino de Muros - Noia;12
+2023;31;Camino de San Salvador;4
+2023;31;Camino del Barbanza;7
+2023;31;Camino del Mar;1
+2023;31;Camino del Norte;749
+2023;31;Desconocido;199
+2023;31;Miñoto Ribeiro;1
+2023;31;Muxía - Finisterre;48
+2023;31;Otros Caminos;25
+2023;31;Vía de la Plata;181
+2023;32;Camino Francés;8120
+2023;32;Camino Inglés;1069
+2023;32;Camino Olvidado;1
+2023;32;Camino Portugués;3395
+2023;32;Camino Portugués por la Costa;1835
+2023;32;Camino Primitivo;990
+2023;32;Camino de Geira - Arrieros;6
+2023;32;Camino de Invierno;117
+2023;32;Camino de San Rosendo;1
+2023;32;Camino de San Salvador;5
+2023;32;Camino del Barbanza;1
+2023;32;Camino del Mar;6
+2023;32;Camino del Norte;980
+2023;32;Desconocido;245
+2023;32;Miñoto Ribeiro;1
+2023;32;Muxía - Finisterre;168
+2023;32;Otros Caminos;81
+2023;32;Vía Céltica;2
+2023;32;Vía de la Plata;261
+2023;33;Camino Francés;7529
+2023;33;Camino Inglés;1140
+2023;33;Camino Olvidado;4
+2023;33;Camino Portugués;2947
+2023;33;Camino Portugués por la Costa;1773
+2023;33;Camino Primitivo;976
+2023;33;Camino de Geira - Arrieros;16
+2023;33;Camino de Invierno;69
+2023;33;Camino de Muros - Noia;1
+2023;33;Camino de San Salvador;8
+2023;33;Camino del Barbanza;4
+2023;33;Camino del Norte;859
+2023;33;Desconocido;231
+2023;33;Miñoto Ribeiro;4
+2023;33;Muxía - Finisterre;96
+2023;33;Otros Caminos;99
+2023;33;Vía de la Plata;177
+2023;34;Camino Francés;8928
+2023;34;Camino Inglés;1153
+2023;34;Camino Olvidado;1
+2023;34;Camino Portugués;3745
+2023;34;Camino Portugués por la Costa;1845
+2023;34;Camino Primitivo;1101
+2023;34;Camino de Geira - Arrieros;21
+2023;34;Camino de Invierno;54
+2023;34;Camino de Muros - Noia;3
+2023;34;Camino de San Salvador;3
+2023;34;Camino del Barbanza;80
+2023;34;Camino del Mar;5
+2023;34;Camino del Norte;874
+2023;34;Desconocido;271
+2023;34;Muxía - Finisterre;51
+2023;34;Otros Caminos;74
+2023;34;Vía de la Plata;186
+2023;35;Camino Francés;6182
+2023;35;Camino Inglés;862
+2023;35;Camino Olvidado;4
+2023;35;Camino Portugués;2768
+2023;35;Camino Portugués por la Costa;1725
+2023;35;Camino Primitivo;670
+2023;35;Camino de Geira - Arrieros;2
+2023;35;Camino de Invierno;58
+2023;35;Camino de Muros - Noia;5
+2023;35;Camino de San Salvador;3
+2023;35;Camino del Barbanza;128
+2023;35;Camino del Mar;1
+2023;35;Camino del Norte;587
+2023;35;Desconocido;207
+2023;35;Miñoto Ribeiro;1
+2023;35;Muxía - Finisterre;89
+2023;35;Otros Caminos;49
+2023;35;Vía de la Plata;270
+2023;36;Camino Francés;7947
+2023;36;Camino Inglés;918
+2023;36;Camino Olvidado;17
+2023;36;Camino Portugués;3228
+2023;36;Camino Portugués por la Costa;1897
+2023;36;Camino Primitivo;654
+2023;36;Camino de Geira - Arrieros;14
+2023;36;Camino de Invierno;68
+2023;36;Camino de Muros - Noia;13
+2023;36;Camino de San Salvador;5
+2023;36;Camino del Norte;495
+2023;36;Desconocido;233
+2023;36;Miñoto Ribeiro;1
+2023;36;Muxía - Finisterre;94
+2023;36;Otros Caminos;84
+2023;36;Vía de la Plata;169
+2023;37;Camino Francés;6954
+2023;37;Camino Inglés;842
+2023;37;Camino Olvidado;5
+2023;37;Camino Portugués;3034
+2023;37;Camino Portugués por la Costa;2273
+2023;37;Camino Primitivo;888
+2023;37;Camino de Geira - Arrieros;8
+2023;37;Camino de Invierno;45
+2023;37;Camino de San Salvador;1
+2023;37;Camino del Barbanza;2
+2023;37;Camino del Mar;4
+2023;37;Camino del Norte;579
+2023;37;Desconocido;90
+2023;37;Muxía - Finisterre;97
+2023;37;Otros Caminos;53
+2023;37;Vía de la Plata;218
+2023;38;Camino Francés;8256
+2023;38;Camino Inglés;820
+2023;38;Camino Olvidado;11
+2023;38;Camino Portugués;2952
+2023;38;Camino Portugués por la Costa;2613
+2023;38;Camino Primitivo;766
+2023;38;Camino de Geira - Arrieros;4
+2023;38;Camino de Invierno;75
+2023;38;Camino de San Salvador;5
+2023;38;Camino del Barbanza;25
+2023;38;Camino del Mar;4
+2023;38;Camino del Norte;731
+2023;38;Desconocido;3
+2023;38;Muxía - Finisterre;67
+2023;38;Otros Caminos;57
+2023;38;Vía de la Plata;165
+2023;39;Camino Francés;8538
+2023;39;Camino Inglés;972
+2023;39;Camino Olvidado;8
+2023;39;Camino Portugués;3198
+2023;39;Camino Portugués por la Costa;2437
+2023;39;Camino Primitivo;868
+2023;39;Camino de Geira - Arrieros;7
+2023;39;Camino de Invierno;78
+2023;39;Camino de Muros - Noia;3
+2023;39;Camino de San Rosendo;1
+2023;39;Camino de San Salvador;11
+2023;39;Camino del Barbanza;9
+2023;39;Camino del Mar;3
+2023;39;Camino del Norte;981
+2023;39;Desconocido;46
+2023;39;Muxía - Finisterre;39
+2023;39;Otros Caminos;53
+2023;39;Vía de la Plata;449
+2023;40;Camino Francés;7779
+2023;40;Camino Inglés;867
+2023;40;Camino Olvidado;1
+2023;40;Camino Portugués;3642
+2023;40;Camino Portugués por la Costa;2458
+2023;40;Camino Primitivo;688
+2023;40;Camino de Geira - Arrieros;45
+2023;40;Camino de Invierno;66
+2023;40;Camino de San Salvador;5
+2023;40;Camino del Barbanza;1
+2023;40;Camino del Mar;3
+2023;40;Camino del Norte;748
+2023;40;Desconocido;9
+2023;40;Miñoto Ribeiro;8
+2023;40;Muxía - Finisterre;62
+2023;40;Otros Caminos;74
+2023;40;Vía Céltica;2
+2023;40;Vía de la Plata;304
+2023;41;Camino Francés;7821
+2023;41;Camino Inglés;707
+2023;41;Camino Olvidado;4
+2023;41;Camino Portugués;2955
+2023;41;Camino Portugués por la Costa;1949
+2023;41;Camino Primitivo;590
+2023;41;Camino de Geira - Arrieros;16
+2023;41;Camino de Invierno;76
+2023;41;Camino de Muros - Noia;9
+2023;41;Camino del Barbanza;1
+2023;41;Camino del Mar;6
+2023;41;Camino del Norte;628
+2023;41;Desconocido;4
+2023;41;Miñoto Ribeiro;1
+2023;41;Muxía - Finisterre;69
+2023;41;Otros Caminos;69
+2023;41;Vía de la Plata;227
+2023;42;Camino Francés;5545
+2023;42;Camino Inglés;450
+2023;42;Camino Olvidado;8
+2023;42;Camino Portugués;1844
+2023;42;Camino Portugués por la Costa;1252
+2023;42;Camino Primitivo;452
+2023;42;Camino de Geira - Arrieros;38
+2023;42;Camino de Invierno;71
+2023;42;Camino de San Salvador;4
+2023;42;Camino del Barbanza;1
+2023;42;Camino del Mar;2
+2023;42;Camino del Norte;438
+2023;42;Desconocido;1
+2023;42;Muxía - Finisterre;25
+2023;42;Otros Caminos;37
+2023;42;Vía de la Plata;154
+2023;43;Camino Francés;4406
+2023;43;Camino Inglés;327
+2023;43;Camino Portugués;1292
+2023;43;Camino Portugués por la Costa;811
+2023;43;Camino Primitivo;289
+2023;43;Camino de Geira - Arrieros;2
+2023;43;Camino de Invierno;28
+2023;43;Camino de Muros - Noia;2
+2023;43;Camino de San Rosendo;1
+2023;43;Camino de San Salvador;6
+2023;43;Camino del Barbanza;1
+2023;43;Camino del Mar;2
+2023;43;Camino del Norte;419
+2023;43;Desconocido;2
+2023;43;Muxía - Finisterre;19
+2023;43;Otros Caminos;16
+2023;43;Vía de la Plata;141
+2023;44;Camino Francés;2607
+2023;44;Camino Inglés;236
+2023;44;Camino Portugués;781
+2023;44;Camino Portugués por la Costa;447
+2023;44;Camino Primitivo;172
+2023;44;Camino de Geira - Arrieros;4
+2023;44;Camino de Invierno;23
+2023;44;Camino de San Salvador;1
+2023;44;Camino del Barbanza;2
+2023;44;Camino del Norte;222
+2023;44;Desconocido;1
+2023;44;Muxía - Finisterre;14
+2023;44;Otros Caminos;17
+2023;44;Vía de la Plata;99
+2023;45;Camino Francés;1644
+2023;45;Camino Inglés;132
+2023;45;Camino Olvidado;1
+2023;45;Camino Portugués;500
+2023;45;Camino Portugués por la Costa;291
+2023;45;Camino Primitivo;83
+2023;45;Camino de Geira - Arrieros;1
+2023;45;Camino de Invierno;22
+2023;45;Camino de Muros - Noia;1
+2023;45;Camino de San Salvador;5
+2023;45;Camino del Barbanza;1
+2023;45;Camino del Norte;142
+2023;45;Muxía - Finisterre;8
+2023;45;Otros Caminos;18
+2023;45;Vía de la Plata;49
+2023;46;Camino Francés;1022
+2023;46;Camino Inglés;78
+2023;46;Camino Portugués;378
+2023;46;Camino Portugués por la Costa;271
+2023;46;Camino Primitivo;51
+2023;46;Camino de Geira - Arrieros;7
+2023;46;Camino de Invierno;26
+2023;46;Camino del Mar;1
+2023;46;Camino del Norte;84
+2023;46;Muxía - Finisterre;3
+2023;46;Otros Caminos;14
+2023;46;Vía de la Plata;31
+2023;47;Camino Francés;785
+2023;47;Camino Inglés;79
+2023;47;Camino Portugués;311
+2023;47;Camino Portugués por la Costa;114
+2023;47;Camino Primitivo;119
+2023;47;Camino de Geira - Arrieros;25
+2023;47;Camino de Invierno;21
+2023;47;Camino de San Salvador;1
+2023;47;Camino del Norte;51
+2023;47;Otros Caminos;7
+2023;47;Vía Céltica;1
+2023;47;Vía de la Plata;30
+2023;48;Camino Francés;549
+2023;48;Camino Inglés;39
+2023;48;Camino Portugués;182
+2023;48;Camino Portugués por la Costa;78
+2023;48;Camino Primitivo;27
+2023;48;Camino de Geira - Arrieros;2
+2023;48;Camino de Invierno;10
+2023;48;Camino del Norte;40
+2023;48;Muxía - Finisterre;4
+2023;48;Otros Caminos;5
+2023;48;Vía de la Plata;60
+2023;49;Camino Francés;640
+2023;49;Camino Inglés;113
+2023;49;Camino Portugués;244
+2023;49;Camino Portugués por la Costa;106
+2023;49;Camino Primitivo;125
+2023;49;Camino de Geira - Arrieros;13
+2023;49;Camino de Invierno;9
+2023;49;Camino del Barbanza;2
+2023;49;Camino del Norte;47
+2023;49;Miñoto Ribeiro;2
+2023;49;Muxía - Finisterre;5
+2023;49;Otros Caminos;3
+2023;49;Vía de la Plata;53
+2023;50;Camino Francés;244
+2023;50;Camino Inglés;42
+2023;50;Camino Portugués;96
+2023;50;Camino Portugués por la Costa;52
+2023;50;Camino Primitivo;15
+2023;50;Camino de Geira - Arrieros;36
+2023;50;Camino de Invierno;11
+2023;50;Camino del Norte;11
+2023;50;Muxía - Finisterre;3
+2023;50;Otros Caminos;2
+2023;50;Vía de la Plata;16
+2023;51;Camino Francés;243
+2023;51;Camino Inglés;29
+2023;51;Camino Portugués;134
+2023;51;Camino Portugués por la Costa;48
+2023;51;Camino Primitivo;23
+2023;51;Camino de Invierno;12
+2023;51;Camino del Norte;11
+2023;51;Muxía - Finisterre;2
+2023;51;Otros Caminos;6
+2023;51;Vía de la Plata;14
+2023;52;Camino Francés;298
+2023;52;Camino Inglés;49
+2023;52;Camino Portugués;143
+2023;52;Camino Portugués por la Costa;70
+2023;52;Camino Primitivo;20
+2023;52;Camino de Invierno;12
+2023;52;Camino del Barbanza;3
+2023;52;Camino del Norte;11
+2023;52;Muxía - Finisterre;6
+2023;52;Otros Caminos;3
+2023;52;Vía de la Plata;23

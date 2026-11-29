@@ -1,0 +1,955 @@
+datum;medio;pilger
+2022-01-01;A Caballo;1
+2022-01-01;A Pie;44
+2022-01-02;A Pie;40
+2022-01-02;Bicicleta;1
+2022-01-03;A Pie;45
+2022-01-04;A Pie;33
+2022-01-05;A Pie;45
+2022-01-05;Bicicleta;3
+2022-01-06;A Pie;81
+2022-01-07;A Caballo;1
+2022-01-07;A Pie;69
+2022-01-07;Bicicleta;4
+2022-01-08;A Pie;66
+2022-01-08;Bicicleta;2
+2022-01-09;A Pie;56
+2022-01-09;Bicicleta;2
+2022-01-10;A Pie;21
+2022-01-11;A Pie;30
+2022-01-12;A Pie;33
+2022-01-13;A Pie;58
+2022-01-13;Bicicleta;1
+2022-01-14;A Pie;31
+2022-01-15;A Pie;86
+2022-01-15;Bicicleta;1
+2022-01-16;A Pie;104
+2022-01-17;A Pie;39
+2022-01-17;Bicicleta;2
+2022-01-18;A Pie;38
+2022-01-19;A Pie;34
+2022-01-20;A Pie;64
+2022-01-21;A Caballo;1
+2022-01-21;A Pie;82
+2022-01-22;A Pie;113
+2022-01-22;Bicicleta;1
+2022-01-23;A Pie;54
+2022-01-23;Bicicleta;2
+2022-01-24;A Pie;25
+2022-01-24;Bicicleta;1
+2022-01-25;A Pie;48
+2022-01-25;Bicicleta;2
+2022-01-26;A Pie;38
+2022-01-26;Bicicleta;1
+2022-01-27;A Pie;27
+2022-01-27;Bicicleta;2
+2022-01-28;A Caballo;1
+2022-01-28;A Pie;47
+2022-01-29;A Pie;45
+2022-01-30;A Pie;50
+2022-01-30;Bicicleta;2
+2022-01-30;Vela;1
+2022-01-31;A Pie;39
+2022-01-31;Bicicleta;2
+2022-02-01;A Pie;40
+2022-02-02;A Pie;31
+2022-02-03;A Pie;44
+2022-02-03;Bicicleta;2
+2022-02-03;Vela;8
+2022-02-04;A Pie;62
+2022-02-04;Bicicleta;3
+2022-02-05;A Pie;36
+2022-02-06;A Pie;38
+2022-02-06;Bicicleta;1
+2022-02-07;A Pie;36
+2022-02-08;A Pie;25
+2022-02-08;Bicicleta;1
+2022-02-09;A Pie;62
+2022-02-10;A Pie;59
+2022-02-11;A Caballo;2
+2022-02-11;A Pie;75
+2022-02-11;Bicicleta;1
+2022-02-12;A Pie;77
+2022-02-12;Bicicleta;3
+2022-02-13;A Pie;79
+2022-02-13;Bicicleta;2
+2022-02-14;A Pie;27
+2022-02-14;Bicicleta;3
+2022-02-15;A Pie;53
+2022-02-15;Bicicleta;2
+2022-02-16;A Pie;48
+2022-02-16;Bicicleta;2
+2022-02-17;A Pie;50
+2022-02-18;A Pie;69
+2022-02-18;Bicicleta;4
+2022-02-19;A Pie;99
+2022-02-20;A Pie;108
+2022-02-21;A Pie;50
+2022-02-21;Bicicleta;4
+2022-02-22;A Pie;66
+2022-02-23;A Pie;107
+2022-02-23;Bicicleta;3
+2022-02-24;A Pie;90
+2022-02-24;Bicicleta;1
+2022-02-25;A Pie;87
+2022-02-25;Bicicleta;1
+2022-02-26;A Caballo;3
+2022-02-26;A Pie;124
+2022-02-26;Bicicleta;9
+2022-02-27;A Pie;106
+2022-02-27;Bicicleta;11
+2022-02-28;A Pie;211
+2022-02-28;Bicicleta;9
+2022-03-01;A Pie;177
+2022-03-01;Bicicleta;10
+2022-03-02;A Pie;120
+2022-03-02;Bicicleta;2
+2022-03-03;A Pie;126
+2022-03-04;A Pie;240
+2022-03-04;Bicicleta;5
+2022-03-05;A Pie;176
+2022-03-05;Bicicleta;2
+2022-03-06;A Pie;119
+2022-03-06;Bicicleta;10
+2022-03-07;A Caballo;2
+2022-03-07;A Pie;72
+2022-03-07;Bicicleta;4
+2022-03-08;A Caballo;3
+2022-03-08;A Pie;73
+2022-03-08;Bicicleta;3
+2022-03-09;A Pie;112
+2022-03-09;Bicicleta;1
+2022-03-10;A Pie;261
+2022-03-10;Bicicleta;9
+2022-03-11;A Pie;305
+2022-03-11;Bicicleta;3
+2022-03-12;A Pie;180
+2022-03-13;A Pie;223
+2022-03-13;Bicicleta;6
+2022-03-14;A Pie;101
+2022-03-14;Bicicleta;11
+2022-03-15;A Pie;166
+2022-03-15;Bicicleta;4
+2022-03-16;A Pie;166
+2022-03-16;Bicicleta;3
+2022-03-17;A Pie;244
+2022-03-17;Bicicleta;3
+2022-03-18;A Pie;301
+2022-03-18;Bicicleta;4
+2022-03-19;A Pie;252
+2022-03-19;Bicicleta;3
+2022-03-20;A Caballo;4
+2022-03-20;A Pie;277
+2022-03-20;Bicicleta;6
+2022-03-21;A Pie;144
+2022-03-21;Bicicleta;4
+2022-03-22;A Pie;173
+2022-03-22;Bicicleta;7
+2022-03-23;A Pie;218
+2022-03-23;Bicicleta;4
+2022-03-24;A Pie;306
+2022-03-24;Bicicleta;2
+2022-03-25;A Pie;591
+2022-03-25;Bicicleta;13
+2022-03-26;A Pie;445
+2022-03-26;Bicicleta;17
+2022-03-27;A Caballo;1
+2022-03-27;A Pie;322
+2022-03-27;Bicicleta;19
+2022-03-28;A Pie;317
+2022-03-28;Bicicleta;1
+2022-03-29;A Caballo;5
+2022-03-29;A Pie;242
+2022-03-29;Bicicleta;8
+2022-03-30;A Pie;410
+2022-03-30;Bicicleta;15
+2022-03-31;A Pie;318
+2022-03-31;Bicicleta;18
+2022-04-01;A Pie;616
+2022-04-01;Bicicleta;11
+2022-04-02;A Pie;421
+2022-04-02;Bicicleta;15
+2022-04-03;A Pie;536
+2022-04-03;Bicicleta;11
+2022-04-04;A Pie;405
+2022-04-04;Bicicleta;9
+2022-04-04;Silla de Ruedas;1
+2022-04-05;A Pie;401
+2022-04-05;Bicicleta;13
+2022-04-06;A Pie;855
+2022-04-06;Bicicleta;13
+2022-04-07;A Caballo;2
+2022-04-07;A Pie;661
+2022-04-07;Bicicleta;10
+2022-04-07;Vela;1
+2022-04-08;A Caballo;1
+2022-04-08;A Pie;1068
+2022-04-08;Bicicleta;14
+2022-04-09;A Pie;944
+2022-04-09;Bicicleta;35
+2022-04-10;A Caballo;5
+2022-04-10;A Pie;758
+2022-04-10;Bicicleta;33
+2022-04-11;A Pie;487
+2022-04-11;Bicicleta;7
+2022-04-12;A Pie;775
+2022-04-12;Bicicleta;26
+2022-04-13;A Caballo;8
+2022-04-13;A Pie;1575
+2022-04-13;Bicicleta;24
+2022-04-13;Vela;1
+2022-04-14;A Pie;2005
+2022-04-14;Bicicleta;31
+2022-04-14;Silla de Ruedas;1
+2022-04-15;A Caballo;1
+2022-04-15;A Pie;2481
+2022-04-15;Bicicleta;94
+2022-04-16;A Caballo;7
+2022-04-16;A Pie;2092
+2022-04-16;Bicicleta;86
+2022-04-16;Silla de Ruedas;1
+2022-04-17;A Caballo;12
+2022-04-17;A Pie;1847
+2022-04-17;Bicicleta;120
+2022-04-18;A Caballo;1
+2022-04-18;A Pie;1427
+2022-04-18;Bicicleta;113
+2022-04-19;A Pie;934
+2022-04-19;Bicicleta;36
+2022-04-20;A Pie;944
+2022-04-20;Bicicleta;49
+2022-04-20;Vela;23
+2022-04-21;A Pie;1043
+2022-04-21;Bicicleta;32
+2022-04-22;A Caballo;5
+2022-04-22;A Pie;1275
+2022-04-22;Bicicleta;78
+2022-04-22;Silla de Ruedas;1
+2022-04-23;A Caballo;3
+2022-04-23;A Pie;1382
+2022-04-23;Bicicleta;43
+2022-04-24;A Pie;1005
+2022-04-24;Bicicleta;57
+2022-04-24;Silla de Ruedas;1
+2022-04-25;A Pie;866
+2022-04-25;Bicicleta;304
+2022-04-26;A Pie;672
+2022-04-26;Bicicleta;26
+2022-04-27;A Pie;1008
+2022-04-27;Bicicleta;34
+2022-04-28;A Caballo;6
+2022-04-28;A Pie;1314
+2022-04-28;Bicicleta;74
+2022-04-29;A Caballo;6
+2022-04-29;A Pie;1462
+2022-04-29;Bicicleta;53
+2022-04-30;A Pie;1421
+2022-04-30;Bicicleta;73
+2022-05-01;A Pie;1174
+2022-05-01;Bicicleta;54
+2022-05-02;A Caballo;1
+2022-05-02;A Pie;971
+2022-05-02;Bicicleta;106
+2022-05-03;A Pie;895
+2022-05-03;Bicicleta;60
+2022-05-04;A Pie;980
+2022-05-04;Bicicleta;34
+2022-05-04;Vela;2
+2022-05-05;A Caballo;4
+2022-05-05;A Pie;1307
+2022-05-05;Bicicleta;51
+2022-05-05;Silla de Ruedas;1
+2022-05-06;A Caballo;1
+2022-05-06;A Pie;1544
+2022-05-06;Bicicleta;69
+2022-05-06;Silla de Ruedas;11
+2022-05-07;A Pie;1478
+2022-05-07;Bicicleta;86
+2022-05-08;A Caballo;12
+2022-05-08;A Pie;1264
+2022-05-08;Bicicleta;96
+2022-05-08;Desconocido;1
+2022-05-08;Silla de Ruedas;1
+2022-05-09;A Caballo;1
+2022-05-09;A Pie;1016
+2022-05-09;Bicicleta;57
+2022-05-10;A Pie;1085
+2022-05-10;Bicicleta;82
+2022-05-10;Vela;1
+2022-05-11;A Pie;996
+2022-05-11;Bicicleta;79
+2022-05-12;A Pie;1444
+2022-05-12;Bicicleta;61
+2022-05-12;Silla de Ruedas;2
+2022-05-13;A Caballo;1
+2022-05-13;A Pie;1609
+2022-05-13;Bicicleta;75
+2022-05-14;A Caballo;4
+2022-05-14;A Pie;1936
+2022-05-14;Bicicleta;92
+2022-05-14;Silla de Ruedas;2
+2022-05-15;A Caballo;9
+2022-05-15;A Pie;1334
+2022-05-15;Bicicleta;103
+2022-05-16;A Caballo;14
+2022-05-16;A Pie;1298
+2022-05-16;Bicicleta;83
+2022-05-17;A Caballo;2
+2022-05-17;A Pie;1212
+2022-05-17;Bicicleta;129
+2022-05-17;Vela;1
+2022-05-18;A Pie;1218
+2022-05-18;Bicicleta;109
+2022-05-18;Vela;2
+2022-05-19;A Caballo;3
+2022-05-19;A Pie;1445
+2022-05-19;Bicicleta;70
+2022-05-20;A Caballo;1
+2022-05-20;A Pie;2150
+2022-05-20;Bicicleta;130
+2022-05-20;Vela;6
+2022-05-21;A Caballo;19
+2022-05-21;A Pie;2028
+2022-05-21;Bicicleta;136
+2022-05-21;Vela;2
+2022-05-22;A Pie;1935
+2022-05-22;Bicicleta;143
+2022-05-23;A Pie;1278
+2022-05-23;Bicicleta;70
+2022-05-24;A Pie;1253
+2022-05-24;Bicicleta;61
+2022-05-25;A Pie;1313
+2022-05-25;Bicicleta;74
+2022-05-26;A Caballo;1
+2022-05-26;A Pie;1688
+2022-05-26;Bicicleta;91
+2022-05-27;A Pie;2435
+2022-05-27;Bicicleta;130
+2022-05-28;A Pie;2255
+2022-05-28;Bicicleta;185
+2022-05-29;A Caballo;2
+2022-05-29;A Pie;1862
+2022-05-29;Bicicleta;199
+2022-05-29;Silla de Ruedas;1
+2022-05-30;A Caballo;2
+2022-05-30;A Pie;1606
+2022-05-30;Bicicleta;105
+2022-05-30;Silla de Ruedas;1
+2022-05-31;A Pie;1265
+2022-05-31;Bicicleta;62
+2022-06-01;A Caballo;2
+2022-06-01;A Pie;1219
+2022-06-01;Bicicleta;71
+2022-06-01;Vela;2
+2022-06-02;A Pie;1341
+2022-06-02;Bicicleta;73
+2022-06-02;Silla de Ruedas;1
+2022-06-03;A Caballo;1
+2022-06-03;A Pie;2156
+2022-06-03;Bicicleta;111
+2022-06-04;A Caballo;9
+2022-06-04;A Pie;2119
+2022-06-04;Bicicleta;153
+2022-06-05;A Pie;1976
+2022-06-05;Bicicleta;164
+2022-06-05;Vela;6
+2022-06-06;A Pie;1464
+2022-06-06;Bicicleta;91
+2022-06-06;Silla de Ruedas;1
+2022-06-07;A Caballo;1
+2022-06-07;A Pie;1122
+2022-06-07;Bicicleta;107
+2022-06-08;A Caballo;14
+2022-06-08;A Pie;1272
+2022-06-08;Bicicleta;83
+2022-06-09;A Pie;1594
+2022-06-09;Bicicleta;141
+2022-06-10;A Caballo;7
+2022-06-10;A Pie;2435
+2022-06-10;Bicicleta;267
+2022-06-10;Silla de Ruedas;1
+2022-06-11;A Caballo;1
+2022-06-11;A Pie;2305
+2022-06-11;Bicicleta;217
+2022-06-11;Silla de Ruedas;1
+2022-06-12;A Pie;1707
+2022-06-12;Bicicleta;499
+2022-06-13;A Caballo;1
+2022-06-13;A Pie;1262
+2022-06-13;Bicicleta;143
+2022-06-13;Vela;76
+2022-06-14;A Pie;1269
+2022-06-14;Bicicleta;157
+2022-06-14;Vela;27
+2022-06-15;A Caballo;8
+2022-06-15;A Pie;1708
+2022-06-15;Bicicleta;131
+2022-06-16;A Caballo;3
+2022-06-16;A Pie;2027
+2022-06-16;Bicicleta;139
+2022-06-16;Silla de Ruedas;1
+2022-06-17;A Pie;2797
+2022-06-17;Bicicleta;202
+2022-06-17;Silla de Ruedas;7
+2022-06-18;A Caballo;24
+2022-06-18;A Pie;2186
+2022-06-18;Bicicleta;297
+2022-06-18;Silla de Ruedas;3
+2022-06-19;A Caballo;1
+2022-06-19;A Pie;1666
+2022-06-19;Bicicleta;257
+2022-06-19;Silla de Ruedas;1
+2022-06-19;Vela;7
+2022-06-20;A Caballo;5
+2022-06-20;A Pie;1485
+2022-06-20;Bicicleta;115
+2022-06-21;A Pie;1189
+2022-06-21;Bicicleta;83
+2022-06-22;A Caballo;4
+2022-06-22;A Pie;1641
+2022-06-22;Bicicleta;69
+2022-06-22;Silla de Ruedas;2
+2022-06-22;Vela;1
+2022-06-23;A Pie;1849
+2022-06-23;Bicicleta;112
+2022-06-24;A Pie;2665
+2022-06-24;Bicicleta;112
+2022-06-25;A Caballo;2
+2022-06-25;A Pie;1868
+2022-06-25;Bicicleta;122
+2022-06-25;Silla de Ruedas;1
+2022-06-26;A Pie;1690
+2022-06-26;Bicicleta;168
+2022-06-27;A Pie;1702
+2022-06-27;Bicicleta;66
+2022-06-28;A Pie;1598
+2022-06-28;Bicicleta;67
+2022-06-28;Silla de Ruedas;6
+2022-06-29;A Pie;2000
+2022-06-29;Bicicleta;121
+2022-06-29;Vela;9
+2022-06-30;A Pie;2004
+2022-06-30;Bicicleta;80
+2022-07-01;A Caballo;1
+2022-07-01;A Pie;2490
+2022-07-01;Bicicleta;119
+2022-07-01;Silla de Ruedas;1
+2022-07-01;Vela;2
+2022-07-02;A Pie;2347
+2022-07-02;Bicicleta;158
+2022-07-03;A Pie;1371
+2022-07-03;Bicicleta;163
+2022-07-03;Silla de Ruedas;1
+2022-07-04;A Pie;1037
+2022-07-04;Bicicleta;79
+2022-07-05;A Pie;1474
+2022-07-05;Bicicleta;63
+2022-07-06;A Pie;1635
+2022-07-06;Bicicleta;251
+2022-07-07;A Caballo;6
+2022-07-07;A Pie;2256
+2022-07-07;Bicicleta;67
+2022-07-07;Silla de Ruedas;1
+2022-07-08;A Caballo;3
+2022-07-08;A Pie;3046
+2022-07-08;Bicicleta;122
+2022-07-09;A Caballo;1
+2022-07-09;A Pie;2640
+2022-07-09;Bicicleta;137
+2022-07-09;Vela;7
+2022-07-10;A Caballo;2
+2022-07-10;A Pie;2153
+2022-07-10;Bicicleta;96
+2022-07-11;A Caballo;1
+2022-07-11;A Pie;1743
+2022-07-11;Bicicleta;84
+2022-07-11;Silla de Ruedas;1
+2022-07-12;A Caballo;1
+2022-07-12;A Pie;1792
+2022-07-12;Bicicleta;89
+2022-07-12;Vela;1
+2022-07-13;A Caballo;1
+2022-07-13;A Pie;1833
+2022-07-13;Bicicleta;103
+2022-07-14;A Caballo;1
+2022-07-14;A Pie;2064
+2022-07-14;Bicicleta;97
+2022-07-14;Silla de Ruedas;2
+2022-07-14;Vela;90
+2022-07-15;A Caballo;2
+2022-07-15;A Pie;2607
+2022-07-15;Bicicleta;118
+2022-07-15;Silla de Ruedas;2
+2022-07-16;A Pie;2132
+2022-07-16;Bicicleta;92
+2022-07-16;Silla de Ruedas;1
+2022-07-17;A Pie;1324
+2022-07-17;Bicicleta;81
+2022-07-17;Vela;1
+2022-07-18;A Caballo;1
+2022-07-18;A Pie;1268
+2022-07-18;Bicicleta;62
+2022-07-19;A Pie;1468
+2022-07-19;Bicicleta;79
+2022-07-20;A Caballo;3
+2022-07-20;A Pie;1197
+2022-07-20;Bicicleta;92
+2022-07-20;Silla de Ruedas;3
+2022-07-20;Vela;1
+2022-07-21;A Caballo;1
+2022-07-21;A Pie;1902
+2022-07-21;Bicicleta;91
+2022-07-21;Vela;1
+2022-07-22;A Caballo;1
+2022-07-22;A Pie;2519
+2022-07-22;Bicicleta;83
+2022-07-22;Silla de Ruedas;1
+2022-07-23;A Caballo;9
+2022-07-23;A Pie;2448
+2022-07-23;Bicicleta;116
+2022-07-23;Vela;29
+2022-07-24;A Pie;3171
+2022-07-24;Bicicleta;118
+2022-07-25;A Caballo;2
+2022-07-25;A Pie;1828
+2022-07-25;Bicicleta;95
+2022-07-26;A Caballo;1
+2022-07-26;A Pie;1754
+2022-07-26;Bicicleta;41
+2022-07-27;A Pie;1777
+2022-07-27;Bicicleta;65
+2022-07-27;Vela;6
+2022-07-28;A Pie;2132
+2022-07-28;Bicicleta;93
+2022-07-28;Silla de Ruedas;1
+2022-07-29;A Pie;2741
+2022-07-29;Bicicleta;118
+2022-07-29;Silla de Ruedas;2
+2022-07-30;A Caballo;9
+2022-07-30;A Pie;3433
+2022-07-30;Bicicleta;136
+2022-07-30;Desconocido;1
+2022-07-31;A Pie;2032
+2022-07-31;Bicicleta;93
+2022-08-01;A Caballo;3
+2022-08-01;A Pie;1597
+2022-08-01;Bicicleta;81
+2022-08-02;A Pie;1395
+2022-08-02;Bicicleta;58
+2022-08-02;Silla de Ruedas;3
+2022-08-03;A Pie;1502
+2022-08-03;Bicicleta;65
+2022-08-04;A Pie;4888
+2022-08-04;Bicicleta;88
+2022-08-04;Silla de Ruedas;1
+2022-08-04;Vela;1
+2022-08-05;A Caballo;3
+2022-08-05;A Pie;3183
+2022-08-05;Bicicleta;135
+2022-08-06;A Caballo;20
+2022-08-06;A Pie;3906
+2022-08-06;Bicicleta;119
+2022-08-07;A Caballo;9
+2022-08-07;A Pie;2508
+2022-08-07;Bicicleta;100
+2022-08-07;Silla de Ruedas;2
+2022-08-08;A Caballo;2
+2022-08-08;A Pie;2477
+2022-08-08;Bicicleta;107
+2022-08-09;A Caballo;1
+2022-08-09;A Pie;2433
+2022-08-09;Bicicleta;149
+2022-08-09;Silla de Ruedas;3
+2022-08-10;A Caballo;1
+2022-08-10;A Pie;2357
+2022-08-10;Bicicleta;116
+2022-08-10;Silla de Ruedas;1
+2022-08-11;A Caballo;8
+2022-08-11;A Pie;2491
+2022-08-11;Bicicleta;118
+2022-08-12;A Caballo;26
+2022-08-12;A Pie;3913
+2022-08-12;Bicicleta;181
+2022-08-13;A Caballo;4
+2022-08-13;A Pie;3571
+2022-08-13;Bicicleta;195
+2022-08-13;Silla de Ruedas;2
+2022-08-14;A Pie;3874
+2022-08-14;Bicicleta;205
+2022-08-14;Silla de Ruedas;1
+2022-08-14;Vela;4
+2022-08-15;A Caballo;6
+2022-08-15;A Pie;2007
+2022-08-15;Bicicleta;148
+2022-08-15;Silla de Ruedas;1
+2022-08-16;A Pie;1487
+2022-08-16;Bicicleta;93
+2022-08-16;Silla de Ruedas;1
+2022-08-17;A Pie;1613
+2022-08-17;Bicicleta;173
+2022-08-18;A Pie;2275
+2022-08-18;Bicicleta;137
+2022-08-19;A Caballo;2
+2022-08-19;A Pie;3169
+2022-08-19;Bicicleta;150
+2022-08-20;A Pie;3392
+2022-08-20;Bicicleta;156
+2022-08-20;Vela;15
+2022-08-21;A Caballo;1
+2022-08-21;A Pie;2495
+2022-08-21;Bicicleta;127
+2022-08-21;Vela;1
+2022-08-22;A Caballo;1
+2022-08-22;A Pie;2552
+2022-08-22;Bicicleta;102
+2022-08-23;A Caballo;3
+2022-08-23;A Pie;2188
+2022-08-23;Bicicleta;70
+2022-08-24;A Pie;2452
+2022-08-24;Bicicleta;123
+2022-08-25;A Caballo;1
+2022-08-25;A Pie;2744
+2022-08-25;Bicicleta;112
+2022-08-26;A Caballo;3
+2022-08-26;A Pie;3966
+2022-08-26;Bicicleta;141
+2022-08-27;A Caballo;15
+2022-08-27;A Pie;3683
+2022-08-27;Bicicleta;110
+2022-08-27;Vela;15
+2022-08-28;A Caballo;7
+2022-08-28;A Pie;2741
+2022-08-28;Bicicleta;119
+2022-08-28;Silla de Ruedas;5
+2022-08-28;Vela;8
+2022-08-29;A Caballo;13
+2022-08-29;A Pie;1786
+2022-08-29;Bicicleta;97
+2022-08-30;A Pie;1824
+2022-08-30;Bicicleta;62
+2022-08-30;Vela;1
+2022-08-31;A Pie;1391
+2022-08-31;Bicicleta;64
+2022-09-01;A Pie;1656
+2022-09-01;Bicicleta;114
+2022-09-01;Silla de Ruedas;5
+2022-09-02;A Pie;2120
+2022-09-02;Bicicleta;160
+2022-09-02;Silla de Ruedas;1
+2022-09-03;A Caballo;3
+2022-09-03;A Pie;2192
+2022-09-03;Bicicleta;130
+2022-09-04;A Caballo;1
+2022-09-04;A Pie;1709
+2022-09-04;Bicicleta;117
+2022-09-04;Vela;2
+2022-09-05;A Caballo;1
+2022-09-05;A Pie;2216
+2022-09-05;Bicicleta;75
+2022-09-05;Vela;1
+2022-09-06;A Pie;1485
+2022-09-06;Bicicleta;71
+2022-09-06;Silla de Ruedas;2
+2022-09-07;A Caballo;1
+2022-09-07;A Pie;1893
+2022-09-07;Bicicleta;114
+2022-09-07;Silla de Ruedas;1
+2022-09-08;A Pie;2347
+2022-09-08;Bicicleta;124
+2022-09-09;A Pie;2631
+2022-09-09;Bicicleta;163
+2022-09-10;A Caballo;1
+2022-09-10;A Pie;2995
+2022-09-10;Bicicleta;131
+2022-09-10;Silla de Ruedas;1
+2022-09-10;Vela;2
+2022-09-11;A Caballo;13
+2022-09-11;A Pie;2093
+2022-09-11;Bicicleta;165
+2022-09-11;Vela;3
+2022-09-12;A Caballo;1
+2022-09-12;A Pie;1573
+2022-09-12;Bicicleta;144
+2022-09-12;Vela;7
+2022-09-13;A Pie;1608
+2022-09-13;Bicicleta;97
+2022-09-13;Silla de Ruedas;2
+2022-09-14;A Caballo;1
+2022-09-14;A Pie;1649
+2022-09-14;Bicicleta;79
+2022-09-14;Silla de Ruedas;1
+2022-09-15;A Caballo;4
+2022-09-15;A Pie;1848
+2022-09-15;Bicicleta;130
+2022-09-15;Vela;9
+2022-09-16;A Caballo;1
+2022-09-16;A Pie;2432
+2022-09-16;Bicicleta;127
+2022-09-16;Desconocido;1
+2022-09-17;A Caballo;1
+2022-09-17;A Pie;2317
+2022-09-17;Bicicleta;181
+2022-09-17;Vela;37
+2022-09-18;A Caballo;9
+2022-09-18;A Pie;1640
+2022-09-18;Bicicleta;142
+2022-09-18;Vela;4
+2022-09-19;A Caballo;1
+2022-09-19;A Pie;1466
+2022-09-19;Bicicleta;81
+2022-09-19;Silla de Ruedas;1
+2022-09-20;A Pie;1888
+2022-09-20;Bicicleta;105
+2022-09-20;Silla de Ruedas;2
+2022-09-20;Vela;1
+2022-09-21;A Caballo;2
+2022-09-21;A Pie;1911
+2022-09-21;Bicicleta;116
+2022-09-22;A Caballo;16
+2022-09-22;A Pie;2491
+2022-09-22;Bicicleta;155
+2022-09-22;Silla de Ruedas;1
+2022-09-23;A Caballo;2
+2022-09-23;A Pie;2937
+2022-09-23;Bicicleta;129
+2022-09-23;Vela;8
+2022-09-24;A Caballo;5
+2022-09-24;A Pie;2658
+2022-09-24;Bicicleta;191
+2022-09-24;Vela;2
+2022-09-25;A Pie;2031
+2022-09-25;Bicicleta;168
+2022-09-26;A Caballo;1
+2022-09-26;A Pie;1582
+2022-09-26;Bicicleta;111
+2022-09-26;Silla de Ruedas;1
+2022-09-27;A Pie;1791
+2022-09-27;Bicicleta;94
+2022-09-28;A Caballo;4
+2022-09-28;A Pie;1803
+2022-09-28;Bicicleta;81
+2022-09-28;Desconocido;1
+2022-09-28;Silla de Ruedas;1
+2022-09-29;A Caballo;14
+2022-09-29;A Pie;2142
+2022-09-29;Bicicleta;99
+2022-09-29;Vela;1
+2022-09-30;A Caballo;12
+2022-09-30;A Pie;2881
+2022-09-30;Bicicleta;146
+2022-09-30;Silla de Ruedas;1
+2022-10-01;A Caballo;1
+2022-10-01;A Pie;2681
+2022-10-01;Bicicleta;128
+2022-10-02;A Caballo;8
+2022-10-02;A Pie;1918
+2022-10-02;Bicicleta;134
+2022-10-02;Silla de Ruedas;3
+2022-10-03;A Pie;1324
+2022-10-03;Bicicleta;101
+2022-10-04;A Pie;1466
+2022-10-04;Bicicleta;152
+2022-10-04;Silla de Ruedas;1
+2022-10-05;A Caballo;1
+2022-10-05;A Pie;1711
+2022-10-05;Bicicleta;67
+2022-10-06;A Pie;1952
+2022-10-06;Bicicleta;71
+2022-10-06;Silla de Ruedas;1
+2022-10-07;A Pie;2681
+2022-10-07;Bicicleta;168
+2022-10-08;A Pie;2389
+2022-10-08;Bicicleta;195
+2022-10-08;Silla de Ruedas;8
+2022-10-09;A Pie;2013
+2022-10-09;Bicicleta;153
+2022-10-09;Silla de Ruedas;2
+2022-10-10;A Pie;1764
+2022-10-10;Bicicleta;73
+2022-10-11;A Pie;1543
+2022-10-11;Bicicleta;98
+2022-10-12;A Caballo;2
+2022-10-12;A Pie;1827
+2022-10-12;Bicicleta;86
+2022-10-13;A Caballo;4
+2022-10-13;A Pie;2157
+2022-10-13;Bicicleta;70
+2022-10-14;A Caballo;2
+2022-10-14;A Pie;2388
+2022-10-14;Bicicleta;111
+2022-10-15;A Pie;2059
+2022-10-15;Bicicleta;115
+2022-10-16;A Caballo;2
+2022-10-16;A Pie;2003
+2022-10-16;Bicicleta;102
+2022-10-16;Silla de Ruedas;1
+2022-10-16;Vela;1
+2022-10-17;A Pie;1357
+2022-10-17;Bicicleta;50
+2022-10-17;Silla de Ruedas;1
+2022-10-18;A Pie;1038
+2022-10-18;Bicicleta;43
+2022-10-19;A Caballo;1
+2022-10-19;A Pie;950
+2022-10-19;Bicicleta;48
+2022-10-19;Vela;1
+2022-10-20;A Pie;1160
+2022-10-20;Bicicleta;47
+2022-10-20;Silla de Ruedas;1
+2022-10-21;A Pie;1522
+2022-10-21;Bicicleta;49
+2022-10-22;A Caballo;1
+2022-10-22;A Pie;1639
+2022-10-22;Bicicleta;60
+2022-10-23;A Pie;1212
+2022-10-23;Bicicleta;38
+2022-10-24;A Pie;906
+2022-10-24;Bicicleta;27
+2022-10-25;A Pie;920
+2022-10-25;Bicicleta;22
+2022-10-26;A Pie;1002
+2022-10-26;Bicicleta;43
+2022-10-26;Vela;1
+2022-10-27;A Pie;1067
+2022-10-27;Bicicleta;61
+2022-10-28;A Caballo;1
+2022-10-28;A Pie;1210
+2022-10-28;Bicicleta;35
+2022-10-29;A Caballo;1
+2022-10-29;A Pie;1145
+2022-10-29;Bicicleta;44
+2022-10-30;A Pie;1136
+2022-10-30;Bicicleta;62
+2022-10-30;Silla de Ruedas;1
+2022-10-31;A Pie;655
+2022-10-31;Bicicleta;69
+2022-11-01;A Caballo;2
+2022-11-01;A Pie;816
+2022-11-01;Bicicleta;44
+2022-11-02;A Pie;532
+2022-11-02;Bicicleta;19
+2022-11-03;A Pie;592
+2022-11-03;Bicicleta;22
+2022-11-04;A Caballo;1
+2022-11-04;A Pie;599
+2022-11-04;Bicicleta;27
+2022-11-05;A Pie;666
+2022-11-05;Bicicleta;28
+2022-11-06;A Pie;570
+2022-11-06;Bicicleta;21
+2022-11-07;A Pie;358
+2022-11-07;Bicicleta;15
+2022-11-08;A Pie;479
+2022-11-08;Bicicleta;1
+2022-11-09;A Pie;396
+2022-11-09;Bicicleta;11
+2022-11-10;A Caballo;1
+2022-11-10;A Pie;424
+2022-11-10;Bicicleta;9
+2022-11-11;A Caballo;5
+2022-11-11;A Pie;498
+2022-11-11;Bicicleta;15
+2022-11-12;A Pie;500
+2022-11-12;Bicicleta;16
+2022-11-12;Silla de Ruedas;1
+2022-11-13;A Caballo;1
+2022-11-13;A Pie;516
+2022-11-13;Bicicleta;18
+2022-11-14;A Pie;279
+2022-11-14;Bicicleta;10
+2022-11-15;A Pie;239
+2022-11-15;Bicicleta;9
+2022-11-16;A Pie;172
+2022-11-16;Bicicleta;4
+2022-11-17;A Pie;310
+2022-11-17;Bicicleta;22
+2022-11-18;A Pie;518
+2022-11-18;Bicicleta;8
+2022-11-19;A Pie;388
+2022-11-19;Bicicleta;12
+2022-11-20;A Pie;451
+2022-11-20;Bicicleta;10
+2022-11-21;A Pie;143
+2022-11-21;Bicicleta;7
+2022-11-22;A Pie;199
+2022-11-22;Bicicleta;5
+2022-11-23;A Caballo;2
+2022-11-23;A Pie;158
+2022-11-23;Bicicleta;5
+2022-11-24;A Pie;162
+2022-11-24;Bicicleta;4
+2022-11-25;A Pie;239
+2022-11-25;Bicicleta;3
+2022-11-26;A Pie;250
+2022-11-26;Bicicleta;5
+2022-11-26;Vela;5
+2022-11-27;A Pie;113
+2022-11-27;Bicicleta;10
+2022-11-28;A Pie;109
+2022-11-28;Bicicleta;2
+2022-11-28;Vela;2
+2022-11-29;A Pie;126
+2022-11-29;Bicicleta;3
+2022-11-29;Vela;1
+2022-11-30;A Pie;95
+2022-11-30;Bicicleta;1
+2022-12-01;A Pie;129
+2022-12-01;Bicicleta;9
+2022-12-02;A Pie;150
+2022-12-02;Bicicleta;3
+2022-12-03;A Pie;273
+2022-12-03;Bicicleta;16
+2022-12-04;A Pie;212
+2022-12-04;Bicicleta;15
+2022-12-05;A Pie;132
+2022-12-05;Bicicleta;2
+2022-12-06;A Pie;286
+2022-12-06;Bicicleta;5
+2022-12-07;A Pie;227
+2022-12-07;Bicicleta;8
+2022-12-08;A Pie;354
+2022-12-08;Bicicleta;4
+2022-12-09;A Pie;359
+2022-12-09;Bicicleta;12
+2022-12-10;A Pie;351
+2022-12-10;Bicicleta;5
+2022-12-11;A Pie;180
+2022-12-11;Bicicleta;8
+2022-12-12;A Pie;192
+2022-12-12;Bicicleta;6
+2022-12-13;A Pie;63
+2022-12-13;Bicicleta;5
+2022-12-14;A Pie;80
+2022-12-15;A Pie;78
+2022-12-15;Bicicleta;1
+2022-12-16;A Pie;85
+2022-12-16;Bicicleta;4
+2022-12-17;A Pie;178
+2022-12-17;Bicicleta;7
+2022-12-18;A Pie;122
+2022-12-18;Bicicleta;2
+2022-12-19;A Pie;43
+2022-12-19;Desconocido;1
+2022-12-20;A Pie;51
+2022-12-21;A Pie;76
+2022-12-21;Bicicleta;2
+2022-12-22;A Pie;74
+2022-12-22;Bicicleta;3
+2022-12-23;A Pie;52
+2022-12-23;Bicicleta;3
+2022-12-23;Vela;2
+2022-12-24;A Pie;50
+2022-12-24;Bicicleta;4
+2022-12-26;A Pie;61
+2022-12-26;Bicicleta;7
+2022-12-26;Silla de Ruedas;2
+2022-12-27;A Pie;62
+2022-12-27;Bicicleta;7
+2022-12-28;A Pie;67
+2022-12-28;Bicicleta;2
+2022-12-29;A Pie;91
+2022-12-29;Bicicleta;2
+2022-12-30;A Pie;156
+2022-12-30;Bicicleta;3
+2022-12-31;A Pie;279
+2022-12-31;Bicicleta;20

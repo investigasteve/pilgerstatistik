@@ -1,0 +1,1315 @@
+datum;medio;pilger
+2023-01-02;A Pie;85
+2023-01-02;Bicicleta;3
+2023-01-03;A Pie;30
+2023-01-03;Bicicleta;3
+2023-01-04;A Pie;85
+2023-01-05;A Pie;76
+2023-01-05;Bicicleta;7
+2023-01-06;A Pie;76
+2023-01-06;Bicicleta;6
+2023-01-07;A Caballo;1
+2023-01-07;A Pie;68
+2023-01-08;A Pie;61
+2023-01-08;Bicicleta;1
+2023-01-09;A Pie;38
+2023-01-10;A Pie;30
+2023-01-11;A Pie;21
+2023-01-12;A Pie;57
+2023-01-12;Bicicleta;3
+2023-01-13;A Pie;78
+2023-01-13;Bicicleta;1
+2023-01-14;A Pie;68
+2023-01-15;A Pie;141
+2023-01-15;Bicicleta;1
+2023-01-16;A Pie;88
+2023-01-16;Bicicleta;4
+2023-01-17;A Pie;39
+2023-01-17;Bicicleta;1
+2023-01-18;A Pie;52
+2023-01-19;A Pie;80
+2023-01-19;Bicicleta;4
+2023-01-20;A Pie;74
+2023-01-20;Bicicleta;5
+2023-01-21;A Pie;70
+2023-01-21;Bicicleta;1
+2023-01-22;A Pie;83
+2023-01-22;Bicicleta;3
+2023-01-23;A Pie;38
+2023-01-24;A Pie;78
+2023-01-24;Bicicleta;2
+2023-01-25;A Pie;58
+2023-01-25;Bicicleta;2
+2023-01-26;A Pie;59
+2023-01-26;Bicicleta;1
+2023-01-27;A Pie;101
+2023-01-27;Bicicleta;9
+2023-01-28;A Pie;86
+2023-01-29;A Caballo;2
+2023-01-29;A Pie;45
+2023-01-30;A Pie;42
+2023-01-30;Bicicleta;3
+2023-01-31;A Pie;56
+2023-01-31;Bicicleta;4
+2023-02-01;A Pie;98
+2023-02-01;Bicicleta;4
+2023-02-02;A Pie;78
+2023-02-03;A Pie;74
+2023-02-03;Bicicleta;5
+2023-02-04;A Pie;57
+2023-02-04;Bicicleta;3
+2023-02-05;A Pie;66
+2023-02-06;A Pie;59
+2023-02-06;Bicicleta;10
+2023-02-07;A Pie;34
+2023-02-08;A Pie;51
+2023-02-08;Bicicleta;2
+2023-02-09;A Pie;108
+2023-02-10;A Pie;97
+2023-02-10;Bicicleta;1
+2023-02-11;A Pie;97
+2023-02-12;A Pie;67
+2023-02-12;Bicicleta;3
+2023-02-13;A Pie;50
+2023-02-13;Bicicleta;3
+2023-02-14;A Pie;56
+2023-02-14;Bicicleta;1
+2023-02-15;A Pie;56
+2023-02-15;Bicicleta;5
+2023-02-16;A Pie;84
+2023-02-16;Bicicleta;1
+2023-02-17;A Pie;45
+2023-02-17;Bicicleta;6
+2023-02-18;A Pie;168
+2023-02-18;Bicicleta;2
+2023-02-19;A Pie;104
+2023-02-20;A Pie;82
+2023-02-20;Bicicleta;12
+2023-02-21;A Pie;159
+2023-02-21;Bicicleta;12
+2023-02-22;A Pie;205
+2023-02-22;Bicicleta;4
+2023-02-23;A Pie;180
+2023-02-23;Bicicleta;25
+2023-02-24;A Caballo;1
+2023-02-24;A Pie;192
+2023-02-24;Bicicleta;1
+2023-02-25;A Caballo;1
+2023-02-25;A Pie;181
+2023-02-25;Bicicleta;14
+2023-02-26;A Pie;55
+2023-02-26;Bicicleta;3
+2023-02-27;A Caballo;1
+2023-02-27;A Pie;126
+2023-02-27;Bicicleta;2
+2023-02-28;A Pie;122
+2023-02-28;Bicicleta;1
+2023-03-01;A Pie;151
+2023-03-01;Bicicleta;1
+2023-03-02;A Pie;173
+2023-03-02;Bicicleta;1
+2023-03-03;A Pie;138
+2023-03-03;Bicicleta;5
+2023-03-04;A Pie;131
+2023-03-04;Bicicleta;5
+2023-03-05;A Pie;118
+2023-03-05;Bicicleta;1
+2023-03-06;A Pie;98
+2023-03-06;Bicicleta;2
+2023-03-07;A Pie;112
+2023-03-07;Bicicleta;3
+2023-03-08;A Caballo;2
+2023-03-08;A Pie;210
+2023-03-08;Bicicleta;5
+2023-03-09;A Pie;260
+2023-03-09;Bicicleta;4
+2023-03-10;A Pie;252
+2023-03-10;Bicicleta;12
+2023-03-11;A Pie;328
+2023-03-11;Bicicleta;10
+2023-03-12;A Pie;210
+2023-03-12;Bicicleta;17
+2023-03-13;A Pie;138
+2023-03-13;Bicicleta;5
+2023-03-14;A Pie;146
+2023-03-14;Bicicleta;6
+2023-03-15;A Pie;157
+2023-03-15;Bicicleta;14
+2023-03-16;A Pie;396
+2023-03-16;Bicicleta;3
+2023-03-16;;3
+2023-03-17;A Pie;387
+2023-03-17;Bicicleta;1
+2023-03-18;A Caballo;1
+2023-03-18;A Pie;323
+2023-03-18;Bicicleta;25
+2023-03-19;A Pie;341
+2023-03-19;Bicicleta;9
+2023-03-20;A Pie;288
+2023-03-20;Bicicleta;9
+2023-03-20;Silla de Ruedas;1
+2023-03-21;A Pie;250
+2023-03-21;Bicicleta;13
+2023-03-22;A Pie;322
+2023-03-22;Bicicleta;8
+2023-03-23;A Caballo;1
+2023-03-23;A Pie;359
+2023-03-23;Bicicleta;6
+2023-03-24;A Pie;667
+2023-03-24;Bicicleta;23
+2023-03-25;A Caballo;6
+2023-03-25;A Pie;698
+2023-03-25;Bicicleta;35
+2023-03-26;A Pie;560
+2023-03-26;Bicicleta;7
+2023-03-26;Silla de Ruedas;1
+2023-03-27;A Pie;443
+2023-03-27;Bicicleta;9
+2023-03-28;A Pie;486
+2023-03-28;Bicicleta;14
+2023-03-28;Silla de Ruedas;1
+2023-03-29;A Pie;981
+2023-03-29;Bicicleta;9
+2023-03-30;A Caballo;1
+2023-03-30;A Pie;939
+2023-03-30;Bicicleta;25
+2023-03-31;A Pie;1121
+2023-03-31;Bicicleta;10
+2023-04-01;A Caballo;1
+2023-04-01;A Pie;608
+2023-04-01;Bicicleta;20
+2023-04-01;Silla de Ruedas;4
+2023-04-02;A Pie;593
+2023-04-02;Bicicleta;28
+2023-04-03;A Pie;427
+2023-04-03;Bicicleta;17
+2023-04-04;A Caballo;1
+2023-04-04;A Pie;619
+2023-04-04;Bicicleta;42
+2023-04-04;Silla de Ruedas;1
+2023-04-04;Vela;1
+2023-04-05;A Pie;1440
+2023-04-05;Bicicleta;47
+2023-04-06;A Caballo;1
+2023-04-06;A Pie;2162
+2023-04-06;Bicicleta;68
+2023-04-07;A Caballo;2
+2023-04-07;A Pie;2955
+2023-04-07;Bicicleta;96
+2023-04-08;A Pie;2370
+2023-04-08;Bicicleta;90
+2023-04-08;Vela;1
+2023-04-09;A Caballo;9
+2023-04-09;A Pie;2171
+2023-04-09;Bicicleta;98
+2023-04-10;A Caballo;1
+2023-04-10;A Pie;1252
+2023-04-10;Bicicleta;48
+2023-04-11;A Pie;1007
+2023-04-11;Bicicleta;54
+2023-04-12;A Pie;972
+2023-04-12;Bicicleta;39
+2023-04-13;A Pie;1027
+2023-04-13;Bicicleta;31
+2023-04-13;Silla de Ruedas;2
+2023-04-14;A Pie;1331
+2023-04-14;Bicicleta;51
+2023-04-15;A Caballo;1
+2023-04-15;A Pie;1831
+2023-04-15;Bicicleta;82
+2023-04-16;A Caballo;2
+2023-04-16;A Pie;1225
+2023-04-16;Bicicleta;67
+2023-04-16;Silla de Ruedas;1
+2023-04-17;A Pie;1034
+2023-04-17;Bicicleta;12
+2023-04-17;Desconocido;1
+2023-04-18;A Pie;676
+2023-04-18;Bicicleta;31
+2023-04-19;A Pie;36
+2023-04-19;Bicicleta;4
+2023-04-20;A Pie;996
+2023-04-20;Bicicleta;53
+2023-04-20;Silla de Ruedas;1
+2023-04-21;A Pie;1156
+2023-04-21;Bicicleta;50
+2023-04-22;A Pie;1233
+2023-04-22;Bicicleta;93
+2023-04-23;A Pie;1073
+2023-04-23;Bicicleta;52
+2023-04-24;A Pie;992
+2023-04-24;Bicicleta;224
+2023-04-25;A Caballo;5
+2023-04-25;A Pie;1223
+2023-04-25;Bicicleta;183
+2023-04-25;Desconocido;15
+2023-04-25;Silla de Ruedas;1
+2023-04-26;A Caballo;1
+2023-04-26;A Pie;944
+2023-04-26;Bicicleta;80
+2023-04-26;Desconocido;15
+2023-04-27;A Caballo;2
+2023-04-27;A Pie;1503
+2023-04-27;Bicicleta;46
+2023-04-27;Desconocido;16
+2023-04-27;Silla de Ruedas;2
+2023-04-28;A Caballo;1
+2023-04-28;A Pie;2353
+2023-04-28;Bicicleta;82
+2023-04-28;Desconocido;28
+2023-04-29;A Caballo;1
+2023-04-29;A Pie;1833
+2023-04-29;Bicicleta;100
+2023-04-29;Desconocido;17
+2023-04-30;A Caballo;10
+2023-04-30;A Pie;1666
+2023-04-30;Bicicleta;149
+2023-04-30;Desconocido;14
+2023-05-01;A Pie;1611
+2023-05-01;Bicicleta;451
+2023-05-01;Desconocido;27
+2023-05-01;Silla de Ruedas;1
+2023-05-02;A Caballo;2
+2023-05-02;A Pie;1759
+2023-05-02;Bicicleta;131
+2023-05-02;Desconocido;16
+2023-05-03;A Caballo;6
+2023-05-03;A Pie;1759
+2023-05-03;Bicicleta;90
+2023-05-03;Desconocido;9
+2023-05-04;A Caballo;9
+2023-05-04;A Pie;1825
+2023-05-04;Bicicleta;68
+2023-05-04;Desconocido;26
+2023-05-05;A Caballo;6
+2023-05-05;A Pie;2512
+2023-05-05;Bicicleta;119
+2023-05-05;Desconocido;14
+2023-05-05;Silla de Ruedas;1
+2023-05-05;Vela;1
+2023-05-06;A Caballo;4
+2023-05-06;A Pie;2040
+2023-05-06;Bicicleta;91
+2023-05-06;Desconocido;12
+2023-05-06;Silla de Ruedas;1
+2023-05-07;A Caballo;6
+2023-05-07;A Pie;1434
+2023-05-07;Bicicleta;72
+2023-05-07;Desconocido;9
+2023-05-07;Vela;1
+2023-05-08;A Pie;1477
+2023-05-08;Bicicleta;72
+2023-05-08;Desconocido;18
+2023-05-09;A Pie;1417
+2023-05-09;Bicicleta;73
+2023-05-09;Desconocido;24
+2023-05-09;Silla de Ruedas;2
+2023-05-09;Vela;1
+2023-05-10;A Caballo;2
+2023-05-10;A Pie;1445
+2023-05-10;Bicicleta;71
+2023-05-10;Desconocido;12
+2023-05-11;A Caballo;3
+2023-05-11;A Pie;1731
+2023-05-11;Bicicleta;117
+2023-05-11;Desconocido;20
+2023-05-12;A Caballo;15
+2023-05-12;A Pie;2176
+2023-05-12;Bicicleta;148
+2023-05-12;Desconocido;13
+2023-05-12;Vela;1
+2023-05-13;A Caballo;1
+2023-05-13;A Pie;1984
+2023-05-13;Bicicleta;173
+2023-05-13;Desconocido;12
+2023-05-14;A Caballo;1
+2023-05-14;A Pie;1549
+2023-05-14;Bicicleta;90
+2023-05-14;Desconocido;5
+2023-05-14;Silla de Ruedas;1
+2023-05-15;A Caballo;2
+2023-05-15;A Pie;1362
+2023-05-15;Bicicleta;134
+2023-05-15;Desconocido;13
+2023-05-15;Vela;1
+2023-05-16;A Caballo;2
+2023-05-16;A Pie;1480
+2023-05-16;Bicicleta;96
+2023-05-16;Desconocido;11
+2023-05-16;Silla de Ruedas;1
+2023-05-17;A Caballo;1
+2023-05-17;A Pie;1629
+2023-05-17;Bicicleta;113
+2023-05-17;Desconocido;22
+2023-05-17;Silla de Ruedas;1
+2023-05-18;A Caballo;2
+2023-05-18;A Pie;1914
+2023-05-18;Bicicleta;122
+2023-05-18;Desconocido;15
+2023-05-19;A Caballo;7
+2023-05-19;A Pie;2388
+2023-05-19;Bicicleta;189
+2023-05-19;Desconocido;15
+2023-05-19;Vela;1
+2023-05-20;A Caballo;6
+2023-05-20;A Pie;2195
+2023-05-20;Bicicleta;203
+2023-05-20;Desconocido;10
+2023-05-20;Silla de Ruedas;1
+2023-05-21;A Caballo;6
+2023-05-21;A Pie;2081
+2023-05-21;Bicicleta;145
+2023-05-21;Desconocido;22
+2023-05-22;A Caballo;2
+2023-05-22;A Pie;1736
+2023-05-22;Bicicleta;134
+2023-05-22;Desconocido;12
+2023-05-22;Vela;1
+2023-05-23;A Caballo;1
+2023-05-23;A Pie;1708
+2023-05-23;Bicicleta;98
+2023-05-23;Desconocido;21
+2023-05-23;Silla de Ruedas;1
+2023-05-24;A Caballo;5
+2023-05-24;A Pie;1518
+2023-05-24;Bicicleta;125
+2023-05-24;Desconocido;26
+2023-05-25;A Caballo;4
+2023-05-25;A Pie;2039
+2023-05-25;Bicicleta;108
+2023-05-25;Desconocido;28
+2023-05-25;Vela;1
+2023-05-26;A Caballo;11
+2023-05-26;A Pie;2500
+2023-05-26;Bicicleta;218
+2023-05-26;Desconocido;30
+2023-05-27;A Caballo;2
+2023-05-27;A Pie;2284
+2023-05-27;Bicicleta;195
+2023-05-27;Desconocido;56
+2023-05-28;A Caballo;3
+2023-05-28;A Pie;1584
+2023-05-28;Bicicleta;161
+2023-05-28;Desconocido;35
+2023-05-28;Silla de Ruedas;1
+2023-05-29;A Caballo;2
+2023-05-29;A Pie;1733
+2023-05-29;Bicicleta;113
+2023-05-29;Desconocido;53
+2023-05-29;Silla de Ruedas;2
+2023-05-30;A Caballo;8
+2023-05-30;A Pie;1767
+2023-05-30;Bicicleta;89
+2023-05-30;Desconocido;45
+2023-05-30;Silla de Ruedas;2
+2023-05-30;Vela;1
+2023-05-31;A Caballo;3
+2023-05-31;A Pie;1596
+2023-05-31;Bicicleta;85
+2023-05-31;Desconocido;37
+2023-05-31;Silla de Ruedas;3
+2023-06-01;A Pie;1777
+2023-06-01;Bicicleta;108
+2023-06-01;Desconocido;39
+2023-06-01;Silla de Ruedas;3
+2023-06-01;Vela;9
+2023-06-02;A Caballo;5
+2023-06-02;A Pie;2287
+2023-06-02;Bicicleta;153
+2023-06-02;Desconocido;44
+2023-06-02;Silla de Ruedas;1
+2023-06-03;A Pie;1958
+2023-06-03;Bicicleta;158
+2023-06-03;Desconocido;62
+2023-06-04;A Pie;1473
+2023-06-04;Bicicleta;156
+2023-06-04;Desconocido;24
+2023-06-05;A Caballo;7
+2023-06-05;A Pie;1567
+2023-06-05;Bicicleta;95
+2023-06-05;Desconocido;43
+2023-06-05;Silla de Ruedas;2
+2023-06-06;A Caballo;5
+2023-06-06;A Pie;1465
+2023-06-06;Bicicleta;110
+2023-06-06;Desconocido;52
+2023-06-07;A Caballo;9
+2023-06-07;A Pie;1667
+2023-06-07;Bicicleta;151
+2023-06-07;Desconocido;37
+2023-06-07;Vela;1
+2023-06-08;A Caballo;1
+2023-06-08;A Pie;1821
+2023-06-08;Bicicleta;148
+2023-06-08;Desconocido;49
+2023-06-08;Vela;2
+2023-06-09;A Caballo;3
+2023-06-09;A Pie;2270
+2023-06-09;Bicicleta;162
+2023-06-09;Desconocido;39
+2023-06-09;Vela;2
+2023-06-10;A Caballo;1
+2023-06-10;A Pie;2112
+2023-06-10;Bicicleta;389
+2023-06-10;Desconocido;23
+2023-06-10;Silla de Ruedas;1
+2023-06-10;Vela;5
+2023-06-11;A Caballo;3
+2023-06-11;A Pie;1783
+2023-06-11;Bicicleta;476
+2023-06-11;Desconocido;48
+2023-06-11;Silla de Ruedas;4
+2023-06-12;A Pie;1562
+2023-06-12;Bicicleta;131
+2023-06-12;Desconocido;28
+2023-06-12;Silla de Ruedas;1
+2023-06-12;Vela;3
+2023-06-13;A Caballo;1
+2023-06-13;A Pie;1569
+2023-06-13;Bicicleta;131
+2023-06-13;Desconocido;34
+2023-06-13;Vela;1
+2023-06-14;A Caballo;1
+2023-06-14;A Pie;1639
+2023-06-14;Bicicleta;133
+2023-06-14;Desconocido;54
+2023-06-15;A Caballo;2
+2023-06-15;A Pie;1684
+2023-06-15;Bicicleta;100
+2023-06-15;Desconocido;38
+2023-06-15;Silla de Ruedas;1
+2023-06-15;Vela;2
+2023-06-16;A Caballo;9
+2023-06-16;A Pie;2095
+2023-06-16;Bicicleta;212
+2023-06-16;Desconocido;37
+2023-06-16;Silla de Ruedas;1
+2023-06-16;Vela;1
+2023-06-17;A Caballo;2
+2023-06-17;A Pie;2076
+2023-06-17;Bicicleta;181
+2023-06-17;Desconocido;34
+2023-06-18;A Caballo;3
+2023-06-18;A Pie;1306
+2023-06-18;Bicicleta;129
+2023-06-18;Desconocido;36
+2023-06-19;A Caballo;2
+2023-06-19;A Pie;1399
+2023-06-19;Bicicleta;74
+2023-06-19;Desconocido;30
+2023-06-19;Silla de Ruedas;1
+2023-06-19;Vela;3
+2023-06-20;A Caballo;2
+2023-06-20;A Pie;1665
+2023-06-20;Bicicleta;138
+2023-06-20;Desconocido;25
+2023-06-20;Silla de Ruedas;2
+2023-06-20;Vela;30
+2023-06-21;A Caballo;1
+2023-06-21;A Pie;1450
+2023-06-21;Bicicleta;84
+2023-06-21;Desconocido;40
+2023-06-21;Silla de Ruedas;2
+2023-06-22;A Caballo;3
+2023-06-22;A Pie;1802
+2023-06-22;Bicicleta;94
+2023-06-22;Desconocido;30
+2023-06-23;A Pie;2766
+2023-06-23;Bicicleta;129
+2023-06-23;Desconocido;31
+2023-06-24;A Caballo;14
+2023-06-24;A Pie;1617
+2023-06-24;Bicicleta;140
+2023-06-24;Desconocido;34
+2023-06-25;A Pie;1572
+2023-06-25;Bicicleta;100
+2023-06-25;Desconocido;25
+2023-06-25;Silla de Ruedas;1
+2023-06-26;A Caballo;1
+2023-06-26;A Pie;1439
+2023-06-26;Bicicleta;90
+2023-06-26;Desconocido;32
+2023-06-26;Silla de Ruedas;3
+2023-06-27;A Pie;1456
+2023-06-27;Bicicleta;53
+2023-06-27;Desconocido;28
+2023-06-27;Vela;1
+2023-06-28;A Pie;1578
+2023-06-28;Bicicleta;91
+2023-06-28;Desconocido;43
+2023-06-28;Silla de Ruedas;2
+2023-06-29;A Caballo;2
+2023-06-29;A Pie;2101
+2023-06-29;Bicicleta;98
+2023-06-29;Desconocido;33
+2023-06-29;Silla de Ruedas;1
+2023-06-29;Vela;39
+2023-06-30;A Caballo;1
+2023-06-30;A Pie;2543
+2023-06-30;Bicicleta;144
+2023-06-30;Desconocido;50
+2023-06-30;Silla de Ruedas;3
+2023-07-01;A Caballo;5
+2023-07-01;A Pie;2538
+2023-07-01;Bicicleta;127
+2023-07-01;Desconocido;45
+2023-07-01;Silla de Ruedas;5
+2023-07-02;A Caballo;3
+2023-07-02;A Pie;1280
+2023-07-02;Bicicleta;52
+2023-07-02;Desconocido;39
+2023-07-02;Vela;19
+2023-07-03;A Pie;1136
+2023-07-03;Bicicleta;50
+2023-07-03;Desconocido;21
+2023-07-03;Silla de Ruedas;1
+2023-07-04;A Caballo;1
+2023-07-04;A Pie;1415
+2023-07-04;Bicicleta;80
+2023-07-04;Desconocido;29
+2023-07-04;Silla de Ruedas;1
+2023-07-05;A Caballo;1
+2023-07-05;A Pie;1279
+2023-07-05;Bicicleta;60
+2023-07-05;Desconocido;23
+2023-07-05;Silla de Ruedas;5
+2023-07-06;A Caballo;2
+2023-07-06;A Pie;2532
+2023-07-06;Bicicleta;79
+2023-07-06;Desconocido;105
+2023-07-07;A Caballo;4
+2023-07-07;A Pie;3100
+2023-07-07;Bicicleta;169
+2023-07-07;Desconocido;30
+2023-07-07;Silla de Ruedas;1
+2023-07-07;Vela;1
+2023-07-08;A Caballo;4
+2023-07-08;A Pie;2504
+2023-07-08;Bicicleta;193
+2023-07-08;Desconocido;34
+2023-07-08;Vela;49
+2023-07-09;A Caballo;4
+2023-07-09;A Pie;1845
+2023-07-09;Bicicleta;73
+2023-07-09;Desconocido;47
+2023-07-09;Vela;11
+2023-07-10;A Caballo;1
+2023-07-10;A Pie;1933
+2023-07-10;Bicicleta;66
+2023-07-10;Desconocido;41
+2023-07-10;Silla de Ruedas;1
+2023-07-10;Vela;2
+2023-07-11;A Caballo;1
+2023-07-11;A Pie;1389
+2023-07-11;Bicicleta;65
+2023-07-11;Desconocido;21
+2023-07-11;Silla de Ruedas;2
+2023-07-12;A Pie;1953
+2023-07-12;Bicicleta;79
+2023-07-12;Desconocido;34
+2023-07-13;A Caballo;2
+2023-07-13;A Pie;1508
+2023-07-13;Bicicleta;90
+2023-07-13;Desconocido;25
+2023-07-13;Silla de Ruedas;1
+2023-07-14;A Caballo;2
+2023-07-14;A Pie;2003
+2023-07-14;Bicicleta;89
+2023-07-14;Desconocido;68
+2023-07-14;Vela;2
+2023-07-15;A Caballo;1
+2023-07-15;A Pie;2015
+2023-07-15;Bicicleta;117
+2023-07-15;Desconocido;37
+2023-07-16;A Pie;1649
+2023-07-16;Bicicleta;76
+2023-07-16;Desconocido;32
+2023-07-17;A Caballo;1
+2023-07-17;A Pie;1272
+2023-07-17;Bicicleta;60
+2023-07-17;Desconocido;22
+2023-07-17;Silla de Ruedas;1
+2023-07-18;A Caballo;1
+2023-07-18;A Pie;1132
+2023-07-18;Bicicleta;53
+2023-07-18;Desconocido;20
+2023-07-19;A Pie;1256
+2023-07-19;Bicicleta;74
+2023-07-19;Desconocido;34
+2023-07-20;A Caballo;3
+2023-07-20;A Pie;1624
+2023-07-20;Bicicleta;64
+2023-07-20;Desconocido;25
+2023-07-20;Vela;1
+2023-07-21;A Caballo;5
+2023-07-21;A Pie;2158
+2023-07-21;Bicicleta;103
+2023-07-21;Desconocido;35
+2023-07-21;Silla de Ruedas;5
+2023-07-22;A Pie;2046
+2023-07-22;Bicicleta;103
+2023-07-22;Desconocido;23
+2023-07-23;A Caballo;2
+2023-07-23;A Pie;1650
+2023-07-23;Bicicleta;123
+2023-07-23;Desconocido;22
+2023-07-23;Silla de Ruedas;2
+2023-07-24;A Caballo;1
+2023-07-24;A Pie;1894
+2023-07-24;Bicicleta;83
+2023-07-24;Desconocido;23
+2023-07-24;Silla de Ruedas;1
+2023-07-25;A Caballo;1
+2023-07-25;A Pie;1584
+2023-07-25;Bicicleta;95
+2023-07-25;Desconocido;23
+2023-07-25;Silla de Ruedas;1
+2023-07-25;Vela;1
+2023-07-26;A Caballo;1
+2023-07-26;A Pie;1642
+2023-07-26;Bicicleta;110
+2023-07-26;Desconocido;22
+2023-07-27;A Pie;1929
+2023-07-27;Bicicleta;85
+2023-07-27;Desconocido;95
+2023-07-27;Vela;2
+2023-07-28;A Caballo;1
+2023-07-28;A Pie;2134
+2023-07-28;Bicicleta;121
+2023-07-28;Desconocido;38
+2023-07-29;A Caballo;4
+2023-07-29;A Pie;2866
+2023-07-29;Bicicleta;104
+2023-07-29;Desconocido;27
+2023-07-30;A Caballo;7
+2023-07-30;A Pie;2439
+2023-07-30;Bicicleta;64
+2023-07-30;Desconocido;20
+2023-07-30;Vela;9
+2023-07-31;A Pie;1239
+2023-07-31;Bicicleta;130
+2023-07-31;Desconocido;19
+2023-07-31;Silla de Ruedas;1
+2023-08-01;A Pie;1400
+2023-08-01;Bicicleta;101
+2023-08-01;Desconocido;22
+2023-08-02;A Caballo;2
+2023-08-02;A Pie;1247
+2023-08-02;Bicicleta;50
+2023-08-02;Desconocido;25
+2023-08-02;Silla de Ruedas;1
+2023-08-03;A Pie;1793
+2023-08-03;Bicicleta;80
+2023-08-03;Desconocido;18
+2023-08-03;Silla de Ruedas;1
+2023-08-04;A Caballo;23
+2023-08-04;A Pie;2346
+2023-08-04;Bicicleta;116
+2023-08-04;Desconocido;20
+2023-08-04;Silla de Ruedas;4
+2023-08-05;A Caballo;2
+2023-08-05;A Pie;2335
+2023-08-05;Bicicleta;145
+2023-08-05;Desconocido;27
+2023-08-05;Vela;1
+2023-08-06;A Caballo;2
+2023-08-06;A Pie;2018
+2023-08-06;Bicicleta;126
+2023-08-06;Desconocido;28
+2023-08-06;Silla de Ruedas;4
+2023-08-07;A Caballo;2
+2023-08-07;A Pie;1979
+2023-08-07;Bicicleta;74
+2023-08-07;Desconocido;32
+2023-08-07;Vela;1
+2023-08-08;A Caballo;4
+2023-08-08;A Pie;1847
+2023-08-08;Bicicleta;86
+2023-08-08;Desconocido;30
+2023-08-08;Vela;1
+2023-08-09;A Caballo;2
+2023-08-09;A Pie;1952
+2023-08-09;Bicicleta;70
+2023-08-09;Desconocido;17
+2023-08-10;A Pie;2030
+2023-08-10;Bicicleta;127
+2023-08-10;Desconocido;36
+2023-08-10;Silla de Ruedas;2
+2023-08-11;A Pie;2786
+2023-08-11;Bicicleta;122
+2023-08-11;Desconocido;37
+2023-08-11;Silla de Ruedas;1
+2023-08-11;Vela;1
+2023-08-12;A Caballo;3
+2023-08-12;A Pie;3073
+2023-08-12;Bicicleta;176
+2023-08-12;Desconocido;35
+2023-08-13;A Caballo;2
+2023-08-13;A Pie;2572
+2023-08-13;Bicicleta;131
+2023-08-13;Desconocido;40
+2023-08-13;Vela;13
+2023-08-14;A Caballo;1
+2023-08-14;A Pie;1939
+2023-08-14;Bicicleta;113
+2023-08-14;Desconocido;24
+2023-08-15;A Caballo;6
+2023-08-15;A Pie;1880
+2023-08-15;Bicicleta;96
+2023-08-15;Desconocido;35
+2023-08-15;Silla de Ruedas;2
+2023-08-16;A Caballo;1
+2023-08-16;A Pie;1482
+2023-08-16;Bicicleta;126
+2023-08-16;Desconocido;28
+2023-08-17;A Caballo;2
+2023-08-17;A Pie;2033
+2023-08-17;Bicicleta;133
+2023-08-17;Desconocido;22
+2023-08-17;Silla de Ruedas;1
+2023-08-18;A Caballo;2
+2023-08-18;A Pie;2680
+2023-08-18;Bicicleta;143
+2023-08-18;Desconocido;27
+2023-08-18;Silla de Ruedas;1
+2023-08-19;A Caballo;2
+2023-08-19;A Pie;2647
+2023-08-19;Bicicleta;122
+2023-08-19;Desconocido;26
+2023-08-19;Silla de Ruedas;2
+2023-08-19;Vela;4
+2023-08-20;A Caballo;1
+2023-08-20;A Pie;2192
+2023-08-20;Bicicleta;122
+2023-08-20;Desconocido;30
+2023-08-20;Vela;8
+2023-08-21;A Caballo;8
+2023-08-21;A Pie;2055
+2023-08-21;Bicicleta;92
+2023-08-21;Desconocido;37
+2023-08-21;Vela;1
+2023-08-22;A Caballo;1
+2023-08-22;A Pie;2256
+2023-08-22;Bicicleta;108
+2023-08-22;Desconocido;44
+2023-08-22;Silla de Ruedas;1
+2023-08-23;A Caballo;1
+2023-08-23;A Pie;2015
+2023-08-23;Bicicleta;83
+2023-08-23;Desconocido;33
+2023-08-23;Silla de Ruedas;1
+2023-08-23;Vela;1
+2023-08-24;A Caballo;1
+2023-08-24;A Pie;2489
+2023-08-24;Bicicleta;126
+2023-08-24;Desconocido;24
+2023-08-24;Silla de Ruedas;2
+2023-08-24;Vela;1
+2023-08-25;A Caballo;3
+2023-08-25;A Pie;3209
+2023-08-25;Bicicleta;188
+2023-08-25;Desconocido;25
+2023-08-25;Silla de Ruedas;2
+2023-08-25;Vela;1
+2023-08-26;A Caballo;1
+2023-08-26;A Pie;2855
+2023-08-26;Bicicleta;101
+2023-08-26;Desconocido;56
+2023-08-27;A Caballo;1
+2023-08-27;A Pie;2449
+2023-08-27;Bicicleta;75
+2023-08-27;Desconocido;26
+2023-08-27;Silla de Ruedas;17
+2023-08-27;Vela;6
+2023-08-28;A Caballo;1
+2023-08-28;A Pie;2030
+2023-08-28;Bicicleta;80
+2023-08-28;Desconocido;27
+2023-08-29;A Caballo;1
+2023-08-29;A Pie;1750
+2023-08-29;Bicicleta;73
+2023-08-29;Desconocido;18
+2023-08-30;A Caballo;1
+2023-08-30;A Pie;1784
+2023-08-30;Bicicleta;85
+2023-08-30;Desconocido;34
+2023-08-30;Silla de Ruedas;1
+2023-08-30;Vela;7
+2023-08-31;A Pie;1846
+2023-08-31;Bicicleta;81
+2023-08-31;Desconocido;35
+2023-09-01;A Caballo;1
+2023-09-01;A Pie;2129
+2023-09-01;Bicicleta;75
+2023-09-01;Desconocido;39
+2023-09-01;Silla de Ruedas;1
+2023-09-02;A Caballo;2
+2023-09-02;A Pie;1913
+2023-09-02;Bicicleta;91
+2023-09-02;Desconocido;41
+2023-09-02;Silla de Ruedas;2
+2023-09-03;A Caballo;5
+2023-09-03;A Pie;1351
+2023-09-03;Bicicleta;78
+2023-09-03;Desconocido;23
+2023-09-03;Vela;6
+2023-09-04;A Caballo;1
+2023-09-04;A Pie;1242
+2023-09-04;Bicicleta;58
+2023-09-04;Desconocido;32
+2023-09-05;A Caballo;3
+2023-09-05;A Pie;1285
+2023-09-05;Bicicleta;68
+2023-09-05;Desconocido;13
+2023-09-06;A Caballo;6
+2023-09-06;A Pie;2011
+2023-09-06;Bicicleta;69
+2023-09-06;Desconocido;28
+2023-09-07;A Caballo;2
+2023-09-07;A Pie;2307
+2023-09-07;Bicicleta;108
+2023-09-07;Desconocido;56
+2023-09-07;Silla de Ruedas;8
+2023-09-08;A Caballo;4
+2023-09-08;A Pie;3131
+2023-09-08;Bicicleta;174
+2023-09-08;Desconocido;34
+2023-09-09;A Caballo;1
+2023-09-09;A Pie;2688
+2023-09-09;Bicicleta;209
+2023-09-09;Desconocido;29
+2023-09-10;A Caballo;2
+2023-09-10;A Pie;2064
+2023-09-10;Bicicleta;178
+2023-09-10;Desconocido;25
+2023-09-10;Silla de Ruedas;1
+2023-09-11;A Caballo;1
+2023-09-11;A Pie;1546
+2023-09-11;Bicicleta;57
+2023-09-11;Desconocido;40
+2023-09-11;Vela;1
+2023-09-12;A Pie;1710
+2023-09-12;Bicicleta;123
+2023-09-12;Desconocido;44
+2023-09-13;A Caballo;3
+2023-09-13;A Pie;1814
+2023-09-13;Bicicleta;105
+2023-09-13;Desconocido;35
+2023-09-13;Silla de Ruedas;1
+2023-09-14;A Caballo;3
+2023-09-14;A Pie;2098
+2023-09-14;Bicicleta;112
+2023-09-14;Desconocido;57
+2023-09-15;A Caballo;6
+2023-09-15;A Pie;2455
+2023-09-15;Bicicleta;177
+2023-09-15;Desconocido;43
+2023-09-15;Silla de Ruedas;4
+2023-09-16;A Caballo;6
+2023-09-16;A Pie;2341
+2023-09-16;Bicicleta;160
+2023-09-16;Desconocido;20
+2023-09-16;Silla de Ruedas;2
+2023-09-16;Vela;2
+2023-09-17;A Caballo;2
+2023-09-17;A Pie;1954
+2023-09-17;Bicicleta;119
+2023-09-17;Desconocido;46
+2023-09-17;Silla de Ruedas;2
+2023-09-17;Vela;4
+2023-09-18;A Caballo;4
+2023-09-18;A Pie;1784
+2023-09-18;Bicicleta;70
+2023-09-18;Desconocido;19
+2023-09-18;Silla de Ruedas;2
+2023-09-19;A Pie;1804
+2023-09-19;Bicicleta;111
+2023-09-19;Desconocido;44
+2023-09-19;Silla de Ruedas;1
+2023-09-20;A Caballo;9
+2023-09-20;A Pie;1870
+2023-09-20;Bicicleta;111
+2023-09-20;Desconocido;27
+2023-09-20;Silla de Ruedas;1
+2023-09-21;A Caballo;1
+2023-09-21;A Pie;2215
+2023-09-21;Bicicleta;133
+2023-09-21;Desconocido;32
+2023-09-22;A Caballo;3
+2023-09-22;A Pie;3010
+2023-09-22;Bicicleta;190
+2023-09-22;Desconocido;28
+2023-09-22;Silla de Ruedas;1
+2023-09-23;A Pie;2450
+2023-09-23;Bicicleta;154
+2023-09-23;Desconocido;38
+2023-09-24;A Caballo;1
+2023-09-24;A Pie;2283
+2023-09-24;Bicicleta;119
+2023-09-24;Desconocido;39
+2023-09-25;A Caballo;7
+2023-09-25;A Pie;1911
+2023-09-25;Bicicleta;88
+2023-09-25;Desconocido;34
+2023-09-25;Silla de Ruedas;1
+2023-09-25;Vela;1
+2023-09-26;A Caballo;8
+2023-09-26;A Pie;2006
+2023-09-26;Bicicleta;113
+2023-09-26;Desconocido;27
+2023-09-27;A Caballo;6
+2023-09-27;A Pie;2037
+2023-09-27;Bicicleta;89
+2023-09-27;Desconocido;27
+2023-09-28;A Caballo;3
+2023-09-28;A Pie;2507
+2023-09-28;Bicicleta;123
+2023-09-28;Desconocido;42
+2023-09-28;Vela;1
+2023-09-29;A Caballo;2
+2023-09-29;A Pie;3631
+2023-09-29;Bicicleta;138
+2023-09-29;Desconocido;49
+2023-09-29;Silla de Ruedas;2
+2023-09-30;A Caballo;2
+2023-09-30;A Pie;2603
+2023-09-30;Bicicleta;143
+2023-09-30;Desconocido;40
+2023-09-30;Silla de Ruedas;9
+2023-10-01;A Pie;1915
+2023-10-01;Bicicleta;108
+2023-10-01;Desconocido;27
+2023-10-01;Silla de Ruedas;1
+2023-10-02;A Caballo;4
+2023-10-02;A Pie;1750
+2023-10-02;Bicicleta;121
+2023-10-02;Desconocido;39
+2023-10-02;Silla de Ruedas;1
+2023-10-03;A Caballo;3
+2023-10-03;A Pie;1493
+2023-10-03;Bicicleta;106
+2023-10-03;Desconocido;37
+2023-10-03;Silla de Ruedas;1
+2023-10-04;A Caballo;5
+2023-10-04;A Pie;1740
+2023-10-04;Bicicleta;69
+2023-10-04;Desconocido;30
+2023-10-05;A Caballo;6
+2023-10-05;A Pie;1938
+2023-10-05;Bicicleta;124
+2023-10-05;Desconocido;35
+2023-10-05;Silla de Ruedas;2
+2023-10-06;A Caballo;40
+2023-10-06;A Pie;3168
+2023-10-06;Bicicleta;192
+2023-10-06;Desconocido;52
+2023-10-06;Silla de Ruedas;1
+2023-10-06;Vela;2
+2023-10-07;A Caballo;2
+2023-10-07;A Pie;2938
+2023-10-07;Bicicleta;265
+2023-10-07;Desconocido;41
+2023-10-08;A Caballo;2
+2023-10-08;A Pie;2308
+2023-10-08;Bicicleta;217
+2023-10-08;Desconocido;30
+2023-10-09;A Caballo;5
+2023-10-09;A Pie;1649
+2023-10-09;Bicicleta;92
+2023-10-09;Desconocido;28
+2023-10-09;Vela;1
+2023-10-10;A Pie;1768
+2023-10-10;Bicicleta;100
+2023-10-10;Desconocido;26
+2023-10-10;Vela;1
+2023-10-11;A Pie;1687
+2023-10-11;Bicicleta;66
+2023-10-11;Desconocido;25
+2023-10-11;Silla de Ruedas;3
+2023-10-12;A Caballo;2
+2023-10-12;A Pie;2507
+2023-10-12;Bicicleta;94
+2023-10-12;Desconocido;25
+2023-10-12;Silla de Ruedas;3
+2023-10-12;Vela;1
+2023-10-13;A Caballo;2
+2023-10-13;A Pie;2221
+2023-10-13;Bicicleta;79
+2023-10-13;Desconocido;32
+2023-10-13;Vela;2
+2023-10-14;A Caballo;3
+2023-10-14;A Pie;2490
+2023-10-14;Bicicleta;161
+2023-10-14;Desconocido;32
+2023-10-14;Vela;2
+2023-10-15;A Caballo;5
+2023-10-15;A Pie;1836
+2023-10-15;Bicicleta;147
+2023-10-15;Desconocido;37
+2023-10-16;A Caballo;2
+2023-10-16;A Pie;1361
+2023-10-16;Bicicleta;56
+2023-10-16;Desconocido;30
+2023-10-16;Silla de Ruedas;1
+2023-10-17;A Caballo;2
+2023-10-17;A Pie;1265
+2023-10-17;Bicicleta;53
+2023-10-17;Desconocido;37
+2023-10-17;Silla de Ruedas;2
+2023-10-18;A Caballo;2
+2023-10-18;A Pie;1347
+2023-10-18;Bicicleta;54
+2023-10-18;Desconocido;29
+2023-10-18;Silla de Ruedas;2
+2023-10-19;A Pie;1217
+2023-10-19;Bicicleta;55
+2023-10-19;Desconocido;29
+2023-10-19;Silla de Ruedas;1
+2023-10-20;A Caballo;13
+2023-10-20;A Pie;1856
+2023-10-20;Bicicleta;66
+2023-10-20;Desconocido;33
+2023-10-20;Silla de Ruedas;1
+2023-10-21;A Pie;1406
+2023-10-21;Bicicleta;59
+2023-10-21;Desconocido;32
+2023-10-22;A Caballo;4
+2023-10-22;A Pie;1222
+2023-10-22;Bicicleta;47
+2023-10-22;Desconocido;38
+2023-10-23;A Caballo;1
+2023-10-23;A Pie;1054
+2023-10-23;Bicicleta;21
+2023-10-23;Desconocido;25
+2023-10-23;Silla de Ruedas;2
+2023-10-23;Vela;1
+2023-10-24;A Caballo;1
+2023-10-24;A Pie;861
+2023-10-24;Bicicleta;26
+2023-10-24;Desconocido;19
+2023-10-25;A Pie;923
+2023-10-25;Bicicleta;24
+2023-10-25;Desconocido;26
+2023-10-26;A Caballo;1
+2023-10-26;A Pie;1164
+2023-10-26;Bicicleta;67
+2023-10-26;Desconocido;26
+2023-10-27;A Caballo;3
+2023-10-27;A Pie;1510
+2023-10-27;Bicicleta;18
+2023-10-27;Desconocido;38
+2023-10-27;Silla de Ruedas;1
+2023-10-28;A Pie;862
+2023-10-28;Bicicleta;15
+2023-10-28;Desconocido;30
+2023-10-28;Vela;1
+2023-10-29;A Pie;986
+2023-10-29;Bicicleta;38
+2023-10-29;Desconocido;18
+2023-10-29;Silla de Ruedas;1
+2023-10-29;Vela;1
+2023-10-30;A Pie;641
+2023-10-30;Bicicleta;15
+2023-10-30;Desconocido;11
+2023-10-30;Silla de Ruedas;1
+2023-10-31;A Pie;620
+2023-10-31;Bicicleta;35
+2023-10-31;Desconocido;18
+2023-11-01;A Caballo;1
+2023-11-01;A Pie;578
+2023-11-01;Bicicleta;30
+2023-11-01;Desconocido;12
+2023-11-01;Silla de Ruedas;1
+2023-11-02;A Pie;716
+2023-11-02;Bicicleta;14
+2023-11-02;Desconocido;25
+2023-11-02;Vela;2
+2023-11-03;A Pie;682
+2023-11-03;Bicicleta;26
+2023-11-03;Desconocido;15
+2023-11-04;A Pie;566
+2023-11-04;Bicicleta;16
+2023-11-04;Desconocido;14
+2023-11-05;A Pie;563
+2023-11-05;Bicicleta;8
+2023-11-05;Desconocido;16
+2023-11-06;A Caballo;13
+2023-11-06;A Pie;329
+2023-11-06;Bicicleta;4
+2023-11-06;Desconocido;15
+2023-11-06;Silla de Ruedas;1
+2023-11-06;Vela;1
+2023-11-07;A Caballo;1
+2023-11-07;A Pie;345
+2023-11-07;Bicicleta;10
+2023-11-07;Desconocido;8
+2023-11-07;Vela;1
+2023-11-08;A Caballo;2
+2023-11-08;A Pie;407
+2023-11-08;Bicicleta;9
+2023-11-08;Desconocido;14
+2023-11-09;A Pie;394
+2023-11-09;Bicicleta;11
+2023-11-09;Desconocido;12
+2023-11-10;A Caballo;1
+2023-11-10;A Pie;501
+2023-11-10;Bicicleta;10
+2023-11-10;Desconocido;15
+2023-11-10;Silla de Ruedas;5
+2023-11-11;A Pie;450
+2023-11-11;Bicicleta;2
+2023-11-11;Desconocido;11
+2023-11-12;A Caballo;1
+2023-11-12;A Pie;307
+2023-11-12;Bicicleta;9
+2023-11-12;Desconocido;9
+2023-11-13;A Pie;212
+2023-11-13;Bicicleta;9
+2023-11-13;Desconocido;9
+2023-11-13;Silla de Ruedas;1
+2023-11-14;A Pie;188
+2023-11-14;Bicicleta;8
+2023-11-14;Desconocido;11
+2023-11-15;A Pie;210
+2023-11-15;Bicicleta;5
+2023-11-15;Desconocido;3
+2023-11-16;A Pie;227
+2023-11-16;Bicicleta;8
+2023-11-16;Desconocido;13
+2023-11-17;A Caballo;1
+2023-11-17;A Pie;314
+2023-11-17;Bicicleta;18
+2023-11-17;Desconocido;7
+2023-11-18;A Caballo;1
+2023-11-18;A Pie;382
+2023-11-18;Bicicleta;12
+2023-11-18;Desconocido;15
+2023-11-19;A Pie;299
+2023-11-19;Bicicleta;8
+2023-11-19;Desconocido;5
+2023-11-20;A Pie;157
+2023-11-20;Bicicleta;12
+2023-11-20;Desconocido;8
+2023-11-20;Silla de Ruedas;1
+2023-11-21;A Pie;167
+2023-11-21;Bicicleta;8
+2023-11-21;Desconocido;8
+2023-11-22;A Pie;176
+2023-11-22;Bicicleta;7
+2023-11-22;Desconocido;12
+2023-11-23;A Pie;201
+2023-11-23;Bicicleta;1
+2023-11-23;Desconocido;5
+2023-11-24;A Pie;260
+2023-11-24;Bicicleta;10
+2023-11-24;Desconocido;7
+2023-11-25;A Pie;281
+2023-11-25;Bicicleta;11
+2023-11-25;Desconocido;13
+2023-11-26;A Pie;191
+2023-11-26;Bicicleta;2
+2023-11-26;Desconocido;6
+2023-11-27;A Pie;121
+2023-11-27;Bicicleta;2
+2023-11-27;Desconocido;6
+2023-11-28;A Pie;124
+2023-11-28;Desconocido;5
+2023-11-29;A Caballo;2
+2023-11-29;A Pie;133
+2023-11-29;Bicicleta;2
+2023-11-29;Desconocido;4
+2023-11-30;A Pie;111
+2023-11-30;Bicicleta;3
+2023-11-30;Desconocido;6
+2023-12-01;A Pie;127
+2023-12-01;Bicicleta;3
+2023-12-01;Desconocido;2
+2023-12-02;A Pie;197
+2023-12-02;Bicicleta;4
+2023-12-02;Desconocido;5
+2023-12-03;A Pie;115
+2023-12-03;Bicicleta;22
+2023-12-03;Desconocido;2
+2023-12-04;A Pie;61
+2023-12-04;Bicicleta;3
+2023-12-04;Desconocido;5
+2023-12-05;A Pie;70
+2023-12-05;Desconocido;1
+2023-12-06;A Pie;106
+2023-12-06;Bicicleta;3
+2023-12-06;Desconocido;5
+2023-12-07;A Pie;146
+2023-12-07;Bicicleta;6
+2023-12-07;Desconocido;7
+2023-12-08;A Pie;251
+2023-12-08;Bicicleta;8
+2023-12-08;Desconocido;7
+2023-12-09;A Caballo;2
+2023-12-09;A Pie;295
+2023-12-09;Bicicleta;15
+2023-12-09;Desconocido;12
+2023-12-10;A Pie;343
+2023-12-10;Bicicleta;8
+2023-12-10;Desconocido;6
+2023-12-10;Silla de Ruedas;2
+2023-12-11;A Pie;91
+2023-12-11;Desconocido;1
+2023-12-12;A Pie;75
+2023-12-12;Bicicleta;5
+2023-12-13;A Pie;54
+2023-12-13;Bicicleta;2
+2023-12-14;A Pie;56
+2023-12-14;Bicicleta;4
+2023-12-14;Desconocido;2
+2023-12-15;A Pie;62
+2023-12-15;Bicicleta;1
+2023-12-15;Desconocido;7
+2023-12-16;A Pie;75
+2023-12-16;Desconocido;3
+2023-12-17;A Pie;87
+2023-12-17;Desconocido;3
+2023-12-18;A Pie;52
+2023-12-18;Bicicleta;7
+2023-12-18;Desconocido;2
+2023-12-19;A Pie;69
+2023-12-19;Bicicleta;2
+2023-12-19;Desconocido;5
+2023-12-19;Silla de Ruedas;1
+2023-12-20;A Pie;90
+2023-12-20;Desconocido;5
+2023-12-21;A Pie;54
+2023-12-21;Bicicleta;7
+2023-12-21;Desconocido;1
+2023-12-21;Vela;1
+2023-12-22;A Pie;71
+2023-12-22;Bicicleta;4
+2023-12-22;Desconocido;4
+2023-12-23;A Pie;72
+2023-12-23;Bicicleta;2
+2023-12-23;Desconocido;2
+2023-12-24;A Pie;67
+2023-12-24;Bicicleta;2
+2023-12-24;Desconocido;2
+2023-12-25;A Pie;4
+2023-12-25;Desconocido;1
+2023-12-26;A Pie;60
+2023-12-26;Desconocido;3
+2023-12-26;Silla de Ruedas;1
+2023-12-27;A Pie;37
+2023-12-27;Bicicleta;1
+2023-12-27;Desconocido;3
+2023-12-28;A Pie;45
+2023-12-28;Bicicleta;7
+2023-12-28;Desconocido;2
+2023-12-29;A Pie;99
+2023-12-29;Bicicleta;3
+2023-12-29;Desconocido;2
+2023-12-30;A Caballo;2
+2023-12-30;A Pie;171
+2023-12-30;Bicicleta;7
+2023-12-30;Desconocido;6
+2023-12-31;A Caballo;1
+2023-12-31;A Pie;175
+2023-12-31;Bicicleta;1
+2023-12-31;Desconocido;5
+2023-12-31;Vela;2

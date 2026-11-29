@@ -1,0 +1,1453 @@
+datum;motivo;pilger
+2025-01-02;Desconocido;11
+2025-01-02;No Religioso;34
+2025-01-02;Otros;59
+2025-01-02;Religioso;55
+2025-01-03;Desconocido;2
+2025-01-03;No Religioso;20
+2025-01-03;Otros;33
+2025-01-03;Religioso;42
+2025-01-04;Desconocido;7
+2025-01-04;No Religioso;25
+2025-01-04;Otros;49
+2025-01-04;Religioso;44
+2025-01-05;Desconocido;6
+2025-01-05;No Religioso;7
+2025-01-05;Otros;38
+2025-01-05;Religioso;20
+2025-01-06;Desconocido;4
+2025-01-06;No Religioso;14
+2025-01-06;Otros;27
+2025-01-06;Religioso;36
+2025-01-07;Desconocido;1
+2025-01-07;No Religioso;17
+2025-01-07;Otros;28
+2025-01-07;Religioso;22
+2025-01-08;Desconocido;4
+2025-01-08;No Religioso;13
+2025-01-08;Otros;25
+2025-01-08;Religioso;25
+2025-01-09;Desconocido;1
+2025-01-09;No Religioso;17
+2025-01-09;Otros;42
+2025-01-09;Religioso;35
+2025-01-10;Desconocido;6
+2025-01-10;No Religioso;7
+2025-01-10;Otros;22
+2025-01-10;Religioso;15
+2025-01-11;Desconocido;1
+2025-01-11;No Religioso;21
+2025-01-11;Otros;33
+2025-01-11;Religioso;32
+2025-01-12;Desconocido;1
+2025-01-12;No Religioso;20
+2025-01-12;Otros;46
+2025-01-12;Religioso;39
+2025-01-13;Desconocido;2
+2025-01-13;No Religioso;65
+2025-01-13;Otros;18
+2025-01-13;Religioso;27
+2025-01-14;Desconocido;4
+2025-01-14;No Religioso;18
+2025-01-14;Otros;28
+2025-01-14;Religioso;41
+2025-01-15;Desconocido;4
+2025-01-15;No Religioso;16
+2025-01-15;Otros;19
+2025-01-15;Religioso;19
+2025-01-16;Desconocido;2
+2025-01-16;No Religioso;12
+2025-01-16;Otros;33
+2025-01-16;Religioso;19
+2025-01-17;Desconocido;2
+2025-01-17;No Religioso;17
+2025-01-17;Otros;89
+2025-01-17;Religioso;22
+2025-01-18;Desconocido;11
+2025-01-18;No Religioso;21
+2025-01-18;Otros;61
+2025-01-18;Religioso;44
+2025-01-19;Desconocido;6
+2025-01-19;No Religioso;10
+2025-01-19;Otros;32
+2025-01-19;Religioso;46
+2025-01-20;Desconocido;1
+2025-01-20;No Religioso;23
+2025-01-20;Otros;37
+2025-01-20;Religioso;35
+2025-01-21;Desconocido;2
+2025-01-21;No Religioso;6
+2025-01-21;Otros;37
+2025-01-21;Religioso;35
+2025-01-22;Desconocido;3
+2025-01-22;No Religioso;20
+2025-01-22;Otros;32
+2025-01-22;Religioso;26
+2025-01-23;Desconocido;3
+2025-01-23;No Religioso;16
+2025-01-23;Otros;14
+2025-01-23;Religioso;44
+2025-01-24;Desconocido;5
+2025-01-24;No Religioso;16
+2025-01-24;Otros;47
+2025-01-24;Religioso;32
+2025-01-25;Desconocido;3
+2025-01-25;No Religioso;11
+2025-01-25;Otros;49
+2025-01-25;Religioso;56
+2025-01-26;Desconocido;5
+2025-01-26;No Religioso;14
+2025-01-26;Otros;35
+2025-01-26;Religioso;34
+2025-01-27;Desconocido;4
+2025-01-27;No Religioso;9
+2025-01-27;Otros;23
+2025-01-27;Religioso;43
+2025-01-28;Desconocido;4
+2025-01-28;No Religioso;17
+2025-01-28;Otros;22
+2025-01-28;Religioso;34
+2025-01-29;Desconocido;7
+2025-01-29;No Religioso;15
+2025-01-29;Otros;54
+2025-01-29;Religioso;27
+2025-01-30;Desconocido;5
+2025-01-30;No Religioso;15
+2025-01-30;Otros;50
+2025-01-30;Religioso;40
+2025-01-31;Desconocido;9
+2025-01-31;No Religioso;27
+2025-01-31;Otros;83
+2025-01-31;Religioso;84
+2025-02-01;Desconocido;6
+2025-02-01;No Religioso;15
+2025-02-01;Otros;42
+2025-02-01;Religioso;33
+2025-02-02;Desconocido;7
+2025-02-02;No Religioso;18
+2025-02-02;Otros;40
+2025-02-02;Religioso;35
+2025-02-03;Desconocido;3
+2025-02-03;No Religioso;16
+2025-02-03;Otros;19
+2025-02-03;Religioso;17
+2025-02-04;Desconocido;2
+2025-02-04;No Religioso;21
+2025-02-04;Otros;29
+2025-02-04;Religioso;25
+2025-02-05;Desconocido;1
+2025-02-05;No Religioso;13
+2025-02-05;Otros;25
+2025-02-05;Religioso;28
+2025-02-06;Desconocido;5
+2025-02-06;No Religioso;23
+2025-02-06;Otros;48
+2025-02-06;Religioso;84
+2025-02-07;Desconocido;4
+2025-02-07;No Religioso;22
+2025-02-07;Otros;58
+2025-02-07;Religioso;85
+2025-02-08;Desconocido;5
+2025-02-08;No Religioso;28
+2025-02-08;Otros;93
+2025-02-08;Religioso;53
+2025-02-09;Desconocido;7
+2025-02-09;No Religioso;24
+2025-02-09;Otros;39
+2025-02-09;Religioso;31
+2025-02-10;Desconocido;1
+2025-02-10;No Religioso;15
+2025-02-10;Otros;25
+2025-02-10;Religioso;16
+2025-02-11;Desconocido;8
+2025-02-11;No Religioso;14
+2025-02-11;Otros;14
+2025-02-11;Religioso;23
+2025-02-12;Desconocido;5
+2025-02-12;No Religioso;14
+2025-02-12;Otros;44
+2025-02-12;Religioso;34
+2025-02-13;Desconocido;4
+2025-02-13;No Religioso;17
+2025-02-13;Otros;68
+2025-02-13;Religioso;40
+2025-02-14;Desconocido;10
+2025-02-14;No Religioso;22
+2025-02-14;Otros;73
+2025-02-14;Religioso;46
+2025-02-15;Desconocido;1
+2025-02-15;No Religioso;21
+2025-02-15;Otros;76
+2025-02-15;Religioso;63
+2025-02-16;Desconocido;7
+2025-02-16;No Religioso;31
+2025-02-16;Otros;42
+2025-02-16;Religioso;39
+2025-02-17;Desconocido;1
+2025-02-17;No Religioso;11
+2025-02-17;Otros;28
+2025-02-17;Religioso;51
+2025-02-18;Desconocido;4
+2025-02-18;No Religioso;22
+2025-02-18;Otros;40
+2025-02-18;Religioso;26
+2025-02-19;Desconocido;4
+2025-02-19;No Religioso;19
+2025-02-19;Otros;39
+2025-02-19;Religioso;41
+2025-02-20;Desconocido;3
+2025-02-20;No Religioso;12
+2025-02-20;Otros;47
+2025-02-20;Religioso;53
+2025-02-21;Desconocido;3
+2025-02-21;No Religioso;41
+2025-02-21;Otros;64
+2025-02-21;Religioso;77
+2025-02-22;Desconocido;8
+2025-02-22;No Religioso;22
+2025-02-22;Otros;112
+2025-02-22;Religioso;59
+2025-02-23;Desconocido;7
+2025-02-23;No Religioso;36
+2025-02-23;Otros;48
+2025-02-23;Religioso;114
+2025-02-24;Desconocido;2
+2025-02-24;No Religioso;19
+2025-02-24;Otros;40
+2025-02-24;Religioso;30
+2025-02-25;Desconocido;1
+2025-02-25;No Religioso;17
+2025-02-25;Otros;63
+2025-02-25;Religioso;32
+2025-02-26;Desconocido;3
+2025-02-26;No Religioso;34
+2025-02-26;Otros;45
+2025-02-26;Religioso;52
+2025-02-27;Desconocido;6
+2025-02-27;No Religioso;11
+2025-02-27;Otros;40
+2025-02-27;Religioso;71
+2025-02-28;Desconocido;9
+2025-02-28;No Religioso;35
+2025-02-28;Otros;68
+2025-02-28;Religioso;190
+2025-03-01;Desconocido;16
+2025-03-01;No Religioso;25
+2025-03-01;Otros;105
+2025-03-01;Religioso;73
+2025-03-02;Desconocido;5
+2025-03-02;No Religioso;27
+2025-03-02;Otros;55
+2025-03-02;Religioso;47
+2025-03-03;Desconocido;60
+2025-03-03;No Religioso;45
+2025-03-03;Otros;84
+2025-03-03;Religioso;77
+2025-03-04;Desconocido;19
+2025-03-04;No Religioso;61
+2025-03-04;Otros;120
+2025-03-04;Religioso;234
+2025-03-05;Desconocido;8
+2025-03-05;No Religioso;41
+2025-03-05;Otros;105
+2025-03-05;Religioso;167
+2025-03-06;Desconocido;9
+2025-03-06;No Religioso;49
+2025-03-06;Otros;120
+2025-03-06;Religioso;225
+2025-03-07;Desconocido;16
+2025-03-07;No Religioso;85
+2025-03-07;Otros;152
+2025-03-07;Religioso;151
+2025-03-08;Desconocido;12
+2025-03-08;No Religioso;57
+2025-03-08;Otros;117
+2025-03-08;Religioso;155
+2025-03-09;Desconocido;14
+2025-03-09;No Religioso;42
+2025-03-09;Otros;86
+2025-03-09;Religioso;92
+2025-03-10;Desconocido;6
+2025-03-10;No Religioso;41
+2025-03-10;Otros;100
+2025-03-10;Religioso;83
+2025-03-11;Desconocido;6
+2025-03-11;No Religioso;46
+2025-03-11;Otros;75
+2025-03-11;Religioso;82
+2025-03-12;Desconocido;9
+2025-03-12;No Religioso;39
+2025-03-12;Otros;63
+2025-03-12;Religioso;109
+2025-03-13;Desconocido;16
+2025-03-13;No Religioso;70
+2025-03-13;Otros;201
+2025-03-13;Religioso;433
+2025-03-14;Desconocido;27
+2025-03-14;No Religioso;76
+2025-03-14;Otros;136
+2025-03-14;Religioso;193
+2025-03-15;Desconocido;15
+2025-03-15;No Religioso;63
+2025-03-15;Otros;177
+2025-03-15;Religioso;167
+2025-03-16;Desconocido;9
+2025-03-16;No Religioso;72
+2025-03-16;Otros;102
+2025-03-16;Religioso;135
+2025-03-17;Desconocido;13
+2025-03-17;No Religioso;54
+2025-03-17;Otros;92
+2025-03-17;Religioso;95
+2025-03-18;Desconocido;16
+2025-03-18;No Religioso;57
+2025-03-18;Otros;122
+2025-03-18;Religioso;83
+2025-03-19;Desconocido;20
+2025-03-19;No Religioso;82
+2025-03-19;Otros;124
+2025-03-19;Religioso;139
+2025-03-20;Desconocido;15
+2025-03-20;No Religioso;81
+2025-03-20;Otros;121
+2025-03-20;Religioso;239
+2025-03-21;Desconocido;8
+2025-03-21;No Religioso;99
+2025-03-21;Otros;262
+2025-03-21;Religioso;283
+2025-03-22;Desconocido;28
+2025-03-22;No Religioso;119
+2025-03-22;Otros;229
+2025-03-22;Religioso;284
+2025-03-23;Desconocido;15
+2025-03-23;No Religioso;73
+2025-03-23;Otros;170
+2025-03-23;Religioso;222
+2025-03-24;Desconocido;15
+2025-03-24;No Religioso;79
+2025-03-24;Otros;126
+2025-03-24;Religioso;263
+2025-03-25;Desconocido;39
+2025-03-25;No Religioso;110
+2025-03-25;Otros;165
+2025-03-25;Religioso;181
+2025-03-26;Desconocido;12
+2025-03-26;No Religioso;66
+2025-03-26;Otros;211
+2025-03-26;Religioso;235
+2025-03-27;Desconocido;70
+2025-03-27;No Religioso;212
+2025-03-27;Otros;278
+2025-03-27;Religioso;421
+2025-03-28;Desconocido;42
+2025-03-28;No Religioso;145
+2025-03-28;Otros;400
+2025-03-28;Religioso;441
+2025-03-29;Desconocido;35
+2025-03-29;No Religioso;122
+2025-03-29;Otros;359
+2025-03-29;Religioso;475
+2025-03-30;Desconocido;30
+2025-03-30;No Religioso;96
+2025-03-30;Otros;242
+2025-03-30;Religioso;259
+2025-03-31;Desconocido;30
+2025-03-31;No Religioso;87
+2025-03-31;Otros;170
+2025-03-31;Religioso;200
+2025-04-01;Desconocido;19
+2025-04-01;No Religioso;112
+2025-04-01;Otros;192
+2025-04-01;Religioso;277
+2025-04-02;Desconocido;21
+2025-04-02;No Religioso;98
+2025-04-02;Otros;177
+2025-04-02;Religioso;264
+2025-04-03;Desconocido;18
+2025-04-03;No Religioso;126
+2025-04-03;Otros;202
+2025-04-03;Religioso;346
+2025-04-04;Desconocido;48
+2025-04-04;No Religioso;430
+2025-04-04;Otros;321
+2025-04-04;Religioso;695
+2025-04-05;Desconocido;33
+2025-04-05;No Religioso;220
+2025-04-05;Otros;376
+2025-04-05;Religioso;501
+2025-04-06;Desconocido;35
+2025-04-06;No Religioso;204
+2025-04-06;Otros;236
+2025-04-06;Religioso;383
+2025-04-07;Desconocido;32
+2025-04-07;No Religioso;206
+2025-04-07;Otros;297
+2025-04-07;Religioso;489
+2025-04-08;Desconocido;79
+2025-04-08;No Religioso;166
+2025-04-08;Otros;334
+2025-04-08;Religioso;441
+2025-04-09;Desconocido;38
+2025-04-09;No Religioso;334
+2025-04-09;Otros;350
+2025-04-09;Religioso;714
+2025-04-10;Desconocido;147
+2025-04-10;No Religioso;432
+2025-04-10;Otros;575
+2025-04-10;Religioso;858
+2025-04-11;Desconocido;51
+2025-04-11;No Religioso;383
+2025-04-11;Otros;505
+2025-04-11;Religioso;892
+2025-04-12;Desconocido;55
+2025-04-12;No Religioso;238
+2025-04-12;Otros;481
+2025-04-12;Religioso;568
+2025-04-13;Desconocido;51
+2025-04-13;No Religioso;236
+2025-04-13;Otros;389
+2025-04-13;Religioso;637
+2025-04-14;Desconocido;35
+2025-04-14;No Religioso;209
+2025-04-14;Otros;335
+2025-04-14;Religioso;494
+2025-04-15;Desconocido;69
+2025-04-15;No Religioso;244
+2025-04-15;Otros;537
+2025-04-15;Religioso;669
+2025-04-16;Desconocido;103
+2025-04-16;No Religioso;508
+2025-04-16;Otros;718
+2025-04-16;Religioso;1127
+2025-04-17;Desconocido;109
+2025-04-17;No Religioso;701
+2025-04-17;Otros;1094
+2025-04-17;Religioso;1480
+2025-04-18;Desconocido;143
+2025-04-18;No Religioso;849
+2025-04-18;Otros;1266
+2025-04-18;Religioso;1528
+2025-04-19;Desconocido;136
+2025-04-19;No Religioso;799
+2025-04-19;Otros;1130
+2025-04-19;Religioso;1358
+2025-04-20;Desconocido;94
+2025-04-20;No Religioso;598
+2025-04-20;Otros;961
+2025-04-20;Religioso;1304
+2025-04-21;Desconocido;88
+2025-04-21;No Religioso;356
+2025-04-21;Otros;645
+2025-04-21;Religioso;707
+2025-04-22;Desconocido;97
+2025-04-22;No Religioso;418
+2025-04-22;Otros;596
+2025-04-22;Religioso;645
+2025-04-23;Desconocido;84
+2025-04-23;No Religioso;309
+2025-04-23;Otros;646
+2025-04-23;Religioso;625
+2025-04-24;Desconocido;52
+2025-04-24;No Religioso;330
+2025-04-24;Otros;627
+2025-04-24;Religioso;631
+2025-04-25;Desconocido;97
+2025-04-25;No Religioso;418
+2025-04-25;Otros;864
+2025-04-25;Religioso;1046
+2025-04-26;Desconocido;198
+2025-04-26;No Religioso;559
+2025-04-26;Otros;820
+2025-04-26;Religioso;1567
+2025-04-27;Desconocido;80
+2025-04-27;No Religioso;527
+2025-04-27;Otros;768
+2025-04-27;Religioso;1183
+2025-04-28;Desconocido;24
+2025-04-28;No Religioso;80
+2025-04-28;Otros;148
+2025-04-28;Religioso;196
+2025-04-29;Desconocido;115
+2025-04-29;No Religioso;585
+2025-04-29;Otros;832
+2025-04-29;Religioso;1402
+2025-04-30;Desconocido;97
+2025-04-30;No Religioso;480
+2025-04-30;Otros;711
+2025-04-30;Religioso;1079
+2025-05-01;Desconocido;154
+2025-05-01;No Religioso;602
+2025-05-01;Otros;1013
+2025-05-01;Religioso;1375
+2025-05-02;Desconocido;111
+2025-05-02;No Religioso;677
+2025-05-02;Otros;1039
+2025-05-02;Religioso;1435
+2025-05-03;Desconocido;113
+2025-05-03;No Religioso;665
+2025-05-03;Otros;965
+2025-05-03;Religioso;1573
+2025-05-04;Desconocido;148
+2025-05-04;No Religioso;671
+2025-05-04;Otros;978
+2025-05-04;Religioso;1426
+2025-05-05;Desconocido;103
+2025-05-05;No Religioso;427
+2025-05-05;Otros;728
+2025-05-05;Religioso;1066
+2025-05-06;Desconocido;105
+2025-05-06;No Religioso;416
+2025-05-06;Otros;718
+2025-05-06;Religioso;908
+2025-05-07;Desconocido;96
+2025-05-07;No Religioso;348
+2025-05-07;Otros;608
+2025-05-07;Religioso;858
+2025-05-08;Desconocido;94
+2025-05-08;No Religioso;493
+2025-05-08;Otros;791
+2025-05-08;Religioso;953
+2025-05-09;Desconocido;119
+2025-05-09;No Religioso;529
+2025-05-09;Otros;837
+2025-05-09;Religioso;1029
+2025-05-10;Desconocido;111
+2025-05-10;No Religioso;513
+2025-05-10;Otros;848
+2025-05-10;Religioso;1064
+2025-05-11;Desconocido;107
+2025-05-11;No Religioso;426
+2025-05-11;Otros;695
+2025-05-11;Religioso;1001
+2025-05-12;Desconocido;106
+2025-05-12;No Religioso;331
+2025-05-12;Otros;640
+2025-05-12;Religioso;822
+2025-05-13;Desconocido;111
+2025-05-13;No Religioso;340
+2025-05-13;Otros;654
+2025-05-13;Religioso;776
+2025-05-14;Desconocido;121
+2025-05-14;No Religioso;430
+2025-05-14;Otros;649
+2025-05-14;Religioso;774
+2025-05-15;Desconocido;105
+2025-05-15;No Religioso;462
+2025-05-15;Otros;708
+2025-05-15;Religioso;1159
+2025-05-16;Desconocido;149
+2025-05-16;No Religioso;563
+2025-05-16;Otros;950
+2025-05-16;Religioso;1155
+2025-05-17;Desconocido;165
+2025-05-17;No Religioso;564
+2025-05-17;Otros;919
+2025-05-17;Religioso;1004
+2025-05-18;Desconocido;136
+2025-05-18;No Religioso;431
+2025-05-18;Otros;804
+2025-05-18;Religioso;929
+2025-05-19;Desconocido;168
+2025-05-19;No Religioso;451
+2025-05-19;Otros;687
+2025-05-19;Religioso;841
+2025-05-20;Desconocido;107
+2025-05-20;No Religioso;474
+2025-05-20;Otros;698
+2025-05-20;Religioso;982
+2025-05-21;Desconocido;123
+2025-05-21;No Religioso;449
+2025-05-21;Otros;786
+2025-05-21;Religioso;778
+2025-05-22;Desconocido;261
+2025-05-22;No Religioso;465
+2025-05-22;Otros;893
+2025-05-22;Religioso;1087
+2025-05-23;Desconocido;158
+2025-05-23;No Religioso;604
+2025-05-23;Otros;1068
+2025-05-23;Religioso;1203
+2025-05-24;Desconocido;174
+2025-05-24;No Religioso;593
+2025-05-24;Otros;966
+2025-05-24;Religioso;1126
+2025-05-25;Desconocido;130
+2025-05-25;No Religioso;530
+2025-05-25;Otros;834
+2025-05-25;Religioso;1007
+2025-05-26;Desconocido;162
+2025-05-26;No Religioso;383
+2025-05-26;Otros;766
+2025-05-26;Religioso;1005
+2025-05-27;Desconocido;100
+2025-05-27;No Religioso;375
+2025-05-27;Otros;738
+2025-05-27;Religioso;1017
+2025-05-28;Desconocido;147
+2025-05-28;No Religioso;448
+2025-05-28;Otros;769
+2025-05-28;Religioso;1037
+2025-05-29;Desconocido;146
+2025-05-29;No Religioso;426
+2025-05-29;Otros;852
+2025-05-29;Religioso;1164
+2025-05-30;Desconocido;205
+2025-05-30;No Religioso;687
+2025-05-30;Otros;1112
+2025-05-30;Religioso;1491
+2025-05-31;Desconocido;184
+2025-05-31;No Religioso;517
+2025-05-31;Otros;1065
+2025-05-31;Religioso;1316
+2025-06-01;Desconocido;136
+2025-06-01;No Religioso;383
+2025-06-01;Otros;739
+2025-06-01;Religioso;900
+2025-06-02;Desconocido;182
+2025-06-02;No Religioso;347
+2025-06-02;Otros;695
+2025-06-02;Religioso;793
+2025-06-03;Desconocido;99
+2025-06-03;No Religioso;358
+2025-06-03;Otros;729
+2025-06-03;Religioso;921
+2025-06-04;Desconocido;139
+2025-06-04;No Religioso;365
+2025-06-04;Otros;633
+2025-06-04;Religioso;822
+2025-06-05;Desconocido;113
+2025-06-05;No Religioso;489
+2025-06-05;Otros;742
+2025-06-05;Religioso;946
+2025-06-06;Desconocido;193
+2025-06-06;No Religioso;609
+2025-06-06;Otros;949
+2025-06-06;Religioso;1229
+2025-06-07;Desconocido;198
+2025-06-07;No Religioso;537
+2025-06-07;Otros;1015
+2025-06-07;Religioso;1200
+2025-06-08;Desconocido;150
+2025-06-08;No Religioso;433
+2025-06-08;Otros;783
+2025-06-08;Religioso;896
+2025-06-09;Desconocido;128
+2025-06-09;No Religioso;382
+2025-06-09;Otros;722
+2025-06-09;Religioso;852
+2025-06-10;Desconocido;156
+2025-06-10;No Religioso;496
+2025-06-10;Otros;711
+2025-06-10;Religioso;1070
+2025-06-11;Desconocido;160
+2025-06-11;No Religioso;416
+2025-06-11;Otros;753
+2025-06-11;Religioso;872
+2025-06-12;Desconocido;128
+2025-06-12;No Religioso;421
+2025-06-12;Otros;753
+2025-06-12;Religioso;1021
+2025-06-13;Desconocido;146
+2025-06-13;No Religioso;541
+2025-06-13;Otros;918
+2025-06-13;Religioso;1230
+2025-06-14;Desconocido;164
+2025-06-14;No Religioso;545
+2025-06-14;Otros;932
+2025-06-14;Religioso;1253
+2025-06-15;Desconocido;156
+2025-06-15;No Religioso;511
+2025-06-15;Otros;876
+2025-06-15;Religioso;1101
+2025-06-16;Desconocido;177
+2025-06-16;No Religioso;353
+2025-06-16;Otros;790
+2025-06-16;Religioso;871
+2025-06-17;Desconocido;95
+2025-06-17;No Religioso;405
+2025-06-17;Otros;853
+2025-06-17;Religioso;988
+2025-06-18;Desconocido;172
+2025-06-18;No Religioso;435
+2025-06-18;Otros;683
+2025-06-18;Religioso;1019
+2025-06-19;Desconocido;141
+2025-06-19;No Religioso;651
+2025-06-19;Otros;720
+2025-06-19;Religioso;1299
+2025-06-20;Desconocido;201
+2025-06-20;No Religioso;577
+2025-06-20;Otros;999
+2025-06-20;Religioso;1522
+2025-06-21;Desconocido;232
+2025-06-21;No Religioso;635
+2025-06-21;Otros;867
+2025-06-21;Religioso;1331
+2025-06-22;Desconocido;152
+2025-06-22;No Religioso;529
+2025-06-22;Otros;808
+2025-06-22;Religioso;1095
+2025-06-23;Desconocido;125
+2025-06-23;No Religioso;346
+2025-06-23;Otros;607
+2025-06-23;Religioso;930
+2025-06-24;Desconocido;103
+2025-06-24;No Religioso;306
+2025-06-24;Otros;545
+2025-06-24;Religioso;809
+2025-06-25;Desconocido;144
+2025-06-25;No Religioso;468
+2025-06-25;Otros;574
+2025-06-25;Religioso;1076
+2025-06-26;Desconocido;141
+2025-06-26;No Religioso;536
+2025-06-26;Otros;867
+2025-06-26;Religioso;966
+2025-06-27;Desconocido;204
+2025-06-27;No Religioso;592
+2025-06-27;Otros;978
+2025-06-27;Religioso;1615
+2025-06-28;Desconocido;121
+2025-06-28;No Religioso;477
+2025-06-28;Otros;814
+2025-06-28;Religioso;1608
+2025-06-29;Desconocido;146
+2025-06-29;No Religioso;480
+2025-06-29;Otros;825
+2025-06-29;Religioso;1000
+2025-06-30;Desconocido;122
+2025-06-30;No Religioso;326
+2025-06-30;Otros;609
+2025-06-30;Religioso;846
+2025-07-01;Desconocido;85
+2025-07-01;No Religioso;284
+2025-07-01;Otros;530
+2025-07-01;Religioso;831
+2025-07-02;Desconocido;52
+2025-07-02;No Religioso;267
+2025-07-02;Otros;378
+2025-07-02;Religioso;786
+2025-07-03;Desconocido;117
+2025-07-03;No Religioso;296
+2025-07-03;Otros;497
+2025-07-03;Religioso;1240
+2025-07-04;Desconocido;86
+2025-07-04;No Religioso;478
+2025-07-04;Otros;781
+2025-07-04;Religioso;1211
+2025-07-05;Desconocido;124
+2025-07-05;No Religioso;473
+2025-07-05;Otros;644
+2025-07-05;Religioso;1532
+2025-07-06;Desconocido;161
+2025-07-06;No Religioso;444
+2025-07-06;Otros;601
+2025-07-06;Religioso;1219
+2025-07-07;Desconocido;137
+2025-07-07;No Religioso;309
+2025-07-07;Otros;622
+2025-07-07;Religioso;1049
+2025-07-08;Desconocido;58
+2025-07-08;No Religioso;375
+2025-07-08;Otros;584
+2025-07-08;Religioso;1418
+2025-07-09;Desconocido;73
+2025-07-09;No Religioso;314
+2025-07-09;Otros;625
+2025-07-09;Religioso;1019
+2025-07-10;Desconocido;167
+2025-07-10;No Religioso;551
+2025-07-10;Otros;688
+2025-07-10;Religioso;1102
+2025-07-11;Desconocido;128
+2025-07-11;No Religioso;375
+2025-07-11;Otros;731
+2025-07-11;Religioso;1144
+2025-07-12;Desconocido;119
+2025-07-12;No Religioso;469
+2025-07-12;Otros;822
+2025-07-12;Religioso;1491
+2025-07-13;Desconocido;91
+2025-07-13;No Religioso;317
+2025-07-13;Otros;641
+2025-07-13;Religioso;890
+2025-07-14;Desconocido;83
+2025-07-14;No Religioso;291
+2025-07-14;Otros;461
+2025-07-14;Religioso;770
+2025-07-15;Desconocido;80
+2025-07-15;No Religioso;225
+2025-07-15;Otros;478
+2025-07-15;Religioso;696
+2025-07-16;Desconocido;75
+2025-07-16;No Religioso;213
+2025-07-16;Otros;452
+2025-07-16;Religioso;632
+2025-07-17;Desconocido;121
+2025-07-17;No Religioso;326
+2025-07-17;Otros;501
+2025-07-17;Religioso;997
+2025-07-18;Desconocido;140
+2025-07-18;No Religioso;487
+2025-07-18;Otros;760
+2025-07-18;Religioso;1113
+2025-07-19;Desconocido;107
+2025-07-19;No Religioso;342
+2025-07-19;Otros;792
+2025-07-19;Religioso;1038
+2025-07-20;Desconocido;92
+2025-07-20;No Religioso;322
+2025-07-20;Otros;656
+2025-07-20;Religioso;944
+2025-07-21;Desconocido;105
+2025-07-21;No Religioso;293
+2025-07-21;Otros;538
+2025-07-21;Religioso;797
+2025-07-22;Desconocido;103
+2025-07-22;No Religioso;286
+2025-07-22;Otros;516
+2025-07-22;Religioso;1048
+2025-07-23;Desconocido;105
+2025-07-23;No Religioso;345
+2025-07-23;Otros;531
+2025-07-23;Religioso;1032
+2025-07-24;Desconocido;196
+2025-07-24;No Religioso;459
+2025-07-24;Otros;802
+2025-07-24;Religioso;1649
+2025-07-25;Desconocido;105
+2025-07-25;No Religioso;504
+2025-07-25;Otros;875
+2025-07-25;Religioso;1581
+2025-07-26;Desconocido;112
+2025-07-26;No Religioso;450
+2025-07-26;Otros;861
+2025-07-26;Religioso;1458
+2025-07-27;Desconocido;97
+2025-07-27;No Religioso;299
+2025-07-27;Otros;631
+2025-07-27;Religioso;1076
+2025-07-28;Desconocido;100
+2025-07-28;No Religioso;310
+2025-07-28;Otros;591
+2025-07-28;Religioso;703
+2025-07-29;Desconocido;49
+2025-07-29;No Religioso;346
+2025-07-29;Otros;564
+2025-07-29;Religioso;826
+2025-07-30;Desconocido;67
+2025-07-30;No Religioso;436
+2025-07-30;Otros;564
+2025-07-30;Religioso;1157
+2025-07-31;Desconocido;85
+2025-07-31;No Religioso;356
+2025-07-31;Otros;578
+2025-07-31;Religioso;807
+2025-08-01;Desconocido;143
+2025-08-01;No Religioso;407
+2025-08-01;Otros;697
+2025-08-01;Religioso;1041
+2025-08-02;Desconocido;116
+2025-08-02;No Religioso;353
+2025-08-02;Otros;622
+2025-08-02;Religioso;873
+2025-08-03;Desconocido;91
+2025-08-03;No Religioso;282
+2025-08-03;Otros;564
+2025-08-03;Religioso;737
+2025-08-04;Desconocido;89
+2025-08-04;No Religioso;283
+2025-08-04;Otros;467
+2025-08-04;Religioso;628
+2025-08-05;Desconocido;55
+2025-08-05;No Religioso;242
+2025-08-05;Otros;519
+2025-08-05;Religioso;523
+2025-08-06;Desconocido;90
+2025-08-06;No Religioso;335
+2025-08-06;Otros;686
+2025-08-06;Religioso;863
+2025-08-07;Desconocido;221
+2025-08-07;No Religioso;562
+2025-08-07;Otros;971
+2025-08-07;Religioso;1199
+2025-08-08;Desconocido;250
+2025-08-08;No Religioso;585
+2025-08-08;Otros;1060
+2025-08-08;Religioso;1726
+2025-08-09;Desconocido;316
+2025-08-09;No Religioso;621
+2025-08-09;Otros;935
+2025-08-09;Religioso;1821
+2025-08-10;Desconocido;211
+2025-08-10;No Religioso;491
+2025-08-10;Otros;970
+2025-08-10;Religioso;1260
+2025-08-11;Desconocido;88
+2025-08-11;No Religioso;408
+2025-08-11;Otros;840
+2025-08-11;Religioso;1118
+2025-08-12;Desconocido;104
+2025-08-12;No Religioso;314
+2025-08-12;Otros;710
+2025-08-12;Religioso;935
+2025-08-13;Desconocido;102
+2025-08-13;No Religioso;411
+2025-08-13;Otros;792
+2025-08-13;Religioso;962
+2025-08-14;Desconocido;149
+2025-08-14;No Religioso;454
+2025-08-14;Otros;862
+2025-08-14;Religioso;1157
+2025-08-15;Desconocido;173
+2025-08-15;No Religioso;548
+2025-08-15;Otros;1098
+2025-08-15;Religioso;1264
+2025-08-16;Desconocido;160
+2025-08-16;No Religioso;503
+2025-08-16;Otros;988
+2025-08-16;Religioso;1221
+2025-08-17;Desconocido;127
+2025-08-17;No Religioso;382
+2025-08-17;Otros;764
+2025-08-17;Religioso;899
+2025-08-18;Desconocido;92
+2025-08-18;No Religioso;321
+2025-08-18;Otros;711
+2025-08-18;Religioso;837
+2025-08-19;Desconocido;118
+2025-08-19;No Religioso;343
+2025-08-19;Otros;611
+2025-08-19;Religioso;681
+2025-08-20;Desconocido;136
+2025-08-20;No Religioso;452
+2025-08-20;Otros;808
+2025-08-20;Religioso;804
+2025-08-21;Desconocido;148
+2025-08-21;No Religioso;499
+2025-08-21;Otros;990
+2025-08-21;Religioso;1245
+2025-08-22;Desconocido;170
+2025-08-22;No Religioso;507
+2025-08-22;Otros;1177
+2025-08-22;Religioso;1336
+2025-08-23;Desconocido;184
+2025-08-23;No Religioso;559
+2025-08-23;Otros;1097
+2025-08-23;Religioso;1671
+2025-08-24;Desconocido;130
+2025-08-24;No Religioso;489
+2025-08-24;Otros;847
+2025-08-24;Religioso;1506
+2025-08-25;Desconocido;124
+2025-08-25;No Religioso;314
+2025-08-25;Otros;697
+2025-08-25;Religioso;934
+2025-08-26;Desconocido;124
+2025-08-26;No Religioso;380
+2025-08-26;Otros;707
+2025-08-26;Religioso;1138
+2025-08-27;Desconocido;93
+2025-08-27;No Religioso;327
+2025-08-27;Otros;672
+2025-08-27;Religioso;1052
+2025-08-28;Desconocido;137
+2025-08-28;No Religioso;530
+2025-08-28;Otros;828
+2025-08-28;Religioso;1126
+2025-08-29;Desconocido;190
+2025-08-29;No Religioso;516
+2025-08-29;Otros;1097
+2025-08-29;Religioso;1377
+2025-08-30;Desconocido;148
+2025-08-30;No Religioso;531
+2025-08-30;Otros;1046
+2025-08-30;Religioso;1392
+2025-08-31;Desconocido;93
+2025-08-31;No Religioso;344
+2025-08-31;Otros;594
+2025-08-31;Religioso;677
+2025-09-01;Desconocido;59
+2025-09-01;No Religioso;261
+2025-09-01;Otros;489
+2025-09-01;Religioso;713
+2025-09-02;Desconocido;79
+2025-09-02;No Religioso;275
+2025-09-02;Otros;520
+2025-09-02;Religioso;556
+2025-09-03;Desconocido;93
+2025-09-03;No Religioso;362
+2025-09-03;Otros;604
+2025-09-03;Religioso;643
+2025-09-04;Desconocido;101
+2025-09-04;No Religioso;459
+2025-09-04;Otros;756
+2025-09-04;Religioso;1072
+2025-09-05;Desconocido;209
+2025-09-05;No Religioso;691
+2025-09-05;Otros;1183
+2025-09-05;Religioso;1551
+2025-09-06;Desconocido;238
+2025-09-06;No Religioso;872
+2025-09-06;Otros;1211
+2025-09-06;Religioso;1641
+2025-09-07;Desconocido;118
+2025-09-07;No Religioso;491
+2025-09-07;Otros;913
+2025-09-07;Religioso;1234
+2025-09-08;Desconocido;128
+2025-09-08;No Religioso;438
+2025-09-08;Otros;849
+2025-09-08;Religioso;1142
+2025-09-09;Desconocido;136
+2025-09-09;No Religioso;412
+2025-09-09;Otros;681
+2025-09-09;Religioso;951
+2025-09-10;Desconocido;115
+2025-09-10;No Religioso;460
+2025-09-10;Otros;782
+2025-09-10;Religioso;844
+2025-09-11;Desconocido;168
+2025-09-11;No Religioso;436
+2025-09-11;Otros;890
+2025-09-11;Religioso;1045
+2025-09-12;Desconocido;240
+2025-09-12;No Religioso;643
+2025-09-12;Otros;1161
+2025-09-12;Religioso;1459
+2025-09-13;Desconocido;174
+2025-09-13;No Religioso;596
+2025-09-13;Otros;1072
+2025-09-13;Religioso;1325
+2025-09-14;Desconocido;154
+2025-09-14;No Religioso;460
+2025-09-14;Otros;873
+2025-09-14;Religioso;1027
+2025-09-15;Desconocido;131
+2025-09-15;No Religioso;406
+2025-09-15;Otros;885
+2025-09-15;Religioso;920
+2025-09-16;Desconocido;132
+2025-09-16;No Religioso;414
+2025-09-16;Otros;745
+2025-09-16;Religioso;911
+2025-09-17;Desconocido;147
+2025-09-17;No Religioso;396
+2025-09-17;Otros;686
+2025-09-17;Religioso;937
+2025-09-18;Desconocido;162
+2025-09-18;No Religioso;603
+2025-09-18;Otros;848
+2025-09-18;Religioso;1293
+2025-09-19;Desconocido;126
+2025-09-19;No Religioso;588
+2025-09-19;Otros;1075
+2025-09-19;Religioso;1678
+2025-09-20;Desconocido;179
+2025-09-20;No Religioso;638
+2025-09-20;Otros;1034
+2025-09-20;Religioso;1282
+2025-09-21;Desconocido;219
+2025-09-21;No Religioso;684
+2025-09-21;Otros;887
+2025-09-21;Religioso;1214
+2025-09-22;Desconocido;140
+2025-09-22;No Religioso;550
+2025-09-22;Otros;881
+2025-09-22;Religioso;1025
+2025-09-23;Desconocido;198
+2025-09-23;No Religioso;400
+2025-09-23;Otros;758
+2025-09-23;Religioso;1168
+2025-09-24;Desconocido;141
+2025-09-24;No Religioso;493
+2025-09-24;Otros;830
+2025-09-24;Religioso;1116
+2025-09-25;Desconocido;247
+2025-09-25;No Religioso;607
+2025-09-25;Otros;869
+2025-09-25;Religioso;1389
+2025-09-26;Desconocido;147
+2025-09-26;No Religioso;756
+2025-09-26;Otros;1091
+2025-09-26;Religioso;1805
+2025-09-27;Desconocido;157
+2025-09-27;No Religioso;726
+2025-09-27;Otros;1119
+2025-09-27;Religioso;1936
+2025-09-28;Desconocido;135
+2025-09-28;No Religioso;575
+2025-09-28;Otros;966
+2025-09-28;Religioso;1353
+2025-09-29;Desconocido;178
+2025-09-29;No Religioso;432
+2025-09-29;Otros;752
+2025-09-29;Religioso;1016
+2025-09-30;Desconocido;132
+2025-09-30;No Religioso;420
+2025-09-30;Otros;721
+2025-09-30;Religioso;1028
+2025-10-01;Desconocido;93
+2025-10-01;No Religioso;409
+2025-10-01;Otros;776
+2025-10-01;Religioso;944
+2025-10-02;Desconocido;130
+2025-10-02;No Religioso;476
+2025-10-02;Otros;789
+2025-10-02;Religioso;1150
+2025-10-03;Desconocido;190
+2025-10-03;No Religioso;692
+2025-10-03;Otros;868
+2025-10-03;Religioso;1982
+2025-10-04;Desconocido;114
+2025-10-04;No Religioso;530
+2025-10-04;Otros;1116
+2025-10-04;Religioso;1210
+2025-10-05;Desconocido;152
+2025-10-05;No Religioso;539
+2025-10-05;Otros;938
+2025-10-05;Religioso;1178
+2025-10-06;Desconocido;130
+2025-10-06;No Religioso;469
+2025-10-06;Otros;780
+2025-10-06;Religioso;827
+2025-10-07;Desconocido;174
+2025-10-07;No Religioso;527
+2025-10-07;Otros;717
+2025-10-07;Religioso;981
+2025-10-08;Desconocido;219
+2025-10-08;No Religioso;471
+2025-10-08;Otros;706
+2025-10-08;Religioso;997
+2025-10-09;Desconocido;247
+2025-10-09;No Religioso;440
+2025-10-09;Otros;738
+2025-10-09;Religioso;987
+2025-10-10;Desconocido;267
+2025-10-10;No Religioso;576
+2025-10-10;Otros;898
+2025-10-10;Religioso;1444
+2025-10-11;Desconocido;244
+2025-10-11;No Religioso;523
+2025-10-11;Otros;827
+2025-10-11;Religioso;1426
+2025-10-12;Desconocido;309
+2025-10-12;No Religioso;597
+2025-10-12;Otros;678
+2025-10-12;Religioso;949
+2025-10-13;Desconocido;183
+2025-10-13;No Religioso;330
+2025-10-13;Otros;588
+2025-10-13;Religioso;795
+2025-10-14;Desconocido;193
+2025-10-14;No Religioso;380
+2025-10-14;Otros;563
+2025-10-14;Religioso;767
+2025-10-15;Desconocido;214
+2025-10-15;No Religioso;312
+2025-10-15;Otros;538
+2025-10-15;Religioso;721
+2025-10-16;Desconocido;176
+2025-10-16;No Religioso;388
+2025-10-16;Otros;640
+2025-10-16;Religioso;803
+2025-10-17;Desconocido;243
+2025-10-17;No Religioso;400
+2025-10-17;Otros;790
+2025-10-17;Religioso;963
+2025-10-18;Desconocido;250
+2025-10-18;No Religioso;415
+2025-10-18;Otros;792
+2025-10-18;Religioso;1094
+2025-10-19;Desconocido;155
+2025-10-19;No Religioso;279
+2025-10-19;Otros;469
+2025-10-19;Religioso;667
+2025-10-20;Desconocido;214
+2025-10-20;No Religioso;320
+2025-10-20;Otros;533
+2025-10-20;Religioso;577
+2025-10-21;Desconocido;127
+2025-10-21;No Religioso;244
+2025-10-21;Otros;411
+2025-10-21;Religioso;556
+2025-10-22;Desconocido;162
+2025-10-22;No Religioso;224
+2025-10-22;Otros;407
+2025-10-22;Religioso;537
+2025-10-23;Desconocido;272
+2025-10-23;No Religioso;314
+2025-10-23;Otros;574
+2025-10-23;Religioso;829
+2025-10-24;Desconocido;203
+2025-10-24;No Religioso;352
+2025-10-24;Otros;538
+2025-10-24;Religioso;946
+2025-10-25;Desconocido;158
+2025-10-25;No Religioso;321
+2025-10-25;Otros;502
+2025-10-25;Religioso;795
+2025-10-26;Desconocido;167
+2025-10-26;No Religioso;162
+2025-10-26;Otros;376
+2025-10-26;Religioso;444
+2025-10-27;Desconocido;74
+2025-10-27;No Religioso;182
+2025-10-27;Otros;322
+2025-10-27;Religioso;457
+2025-10-28;Desconocido;102
+2025-10-28;No Religioso;183
+2025-10-28;Otros;328
+2025-10-28;Religioso;323
+2025-10-29;Desconocido;129
+2025-10-29;No Religioso;201
+2025-10-29;Otros;312
+2025-10-29;Religioso;353
+2025-10-30;Desconocido;48
+2025-10-30;No Religioso;142
+2025-10-30;Otros;321
+2025-10-30;Religioso;394
+2025-10-31;Desconocido;177
+2025-10-31;No Religioso;192
+2025-10-31;Otros;382
+2025-10-31;Religioso;437
+2025-11-01;Desconocido;79
+2025-11-01;No Religioso;115
+2025-11-01;Otros;284
+2025-11-01;Religioso;360
+2025-11-02;Desconocido;42
+2025-11-02;No Religioso;115
+2025-11-02;Otros;206
+2025-11-02;Religioso;296
+2025-11-03;Desconocido;39
+2025-11-03;No Religioso;101
+2025-11-03;Otros;192
+2025-11-03;Religioso;205
+2025-11-04;Desconocido;40
+2025-11-04;No Religioso;71
+2025-11-04;Otros;145
+2025-11-04;Religioso;220
+2025-11-05;Desconocido;30
+2025-11-05;No Religioso;49
+2025-11-05;Otros;153
+2025-11-05;Religioso;112
+2025-11-06;Desconocido;55
+2025-11-06;No Religioso;64
+2025-11-06;Otros;159
+2025-11-06;Religioso;171
+2025-11-07;Desconocido;57
+2025-11-07;No Religioso;84
+2025-11-07;Otros;202
+2025-11-07;Religioso;212
+2025-11-08;Desconocido;63
+2025-11-08;No Religioso;135
+2025-11-08;Otros;221
+2025-11-08;Religioso;257
+2025-11-09;Desconocido;47
+2025-11-09;No Religioso;58
+2025-11-09;Otros;200
+2025-11-09;Religioso;193
+2025-11-10;Desconocido;36
+2025-11-10;No Religioso;48
+2025-11-10;Otros;147
+2025-11-10;Religioso;158
+2025-11-11;Desconocido;38
+2025-11-11;No Religioso;80
+2025-11-11;Otros;138
+2025-11-11;Religioso;131
+2025-11-12;Desconocido;21
+2025-11-12;No Religioso;63
+2025-11-12;Otros;96
+2025-11-12;Religioso;89
+2025-11-13;Desconocido;33
+2025-11-13;No Religioso;53
+2025-11-13;Otros;125
+2025-11-13;Religioso;155
+2025-11-14;Desconocido;36
+2025-11-14;No Religioso;72
+2025-11-14;Otros;154
+2025-11-14;Religioso;135
+2025-11-15;Desconocido;32
+2025-11-15;No Religioso;48
+2025-11-15;Otros;134
+2025-11-15;Religioso;234
+2025-11-16;Desconocido;40
+2025-11-16;No Religioso;42
+2025-11-16;Otros;137
+2025-11-16;Religioso;210
+2025-11-17;Desconocido;50
+2025-11-17;No Religioso;32
+2025-11-17;Otros;111
+2025-11-17;Religioso;92
+2025-11-18;Desconocido;16
+2025-11-18;No Religioso;49
+2025-11-18;Otros;85
+2025-11-18;Religioso;70
+2025-11-19;Desconocido;10
+2025-11-19;No Religioso;49
+2025-11-19;Otros;95
+2025-11-19;Religioso;78
+2025-11-20;Desconocido;32
+2025-11-20;No Religioso;41
+2025-11-20;Otros;95
+2025-11-20;Religioso;102
+2025-11-21;Desconocido;21
+2025-11-21;No Religioso;72
+2025-11-21;Otros;124
+2025-11-21;Religioso;138
+2025-11-22;Desconocido;34
+2025-11-22;No Religioso;52
+2025-11-22;Otros;141
+2025-11-22;Religioso;158
+2025-11-23;Desconocido;22
+2025-11-23;No Religioso;46
+2025-11-23;Otros;126
+2025-11-23;Religioso;126
+2025-11-24;Desconocido;21
+2025-11-24;No Religioso;18
+2025-11-24;Otros;62
+2025-11-24;Religioso;57
+2025-11-25;Desconocido;13
+2025-11-25;No Religioso;29
+2025-11-25;Otros;51
+2025-11-25;Religioso;63
+2025-11-26;Desconocido;17
+2025-11-26;No Religioso;22
+2025-11-26;Otros;64
+2025-11-26;Religioso;45
+2025-11-27;Desconocido;16
+2025-11-27;No Religioso;31
+2025-11-27;Otros;76
+2025-11-27;Religioso;82
+2025-11-28;Desconocido;33
+2025-11-28;No Religioso;36
+2025-11-28;Otros;92
+2025-11-28;Religioso;77
+2025-11-29;Desconocido;66
+2025-11-29;No Religioso;23
+2025-11-29;Otros;69
+2025-11-29;Religioso;72
+2025-11-30;Desconocido;12
+2025-11-30;No Religioso;23
+2025-11-30;Otros;57
+2025-11-30;Religioso;61
+2025-12-01;Desconocido;21
+2025-12-01;No Religioso;25
+2025-12-01;Otros;29
+2025-12-01;Religioso;70
+2025-12-02;Desconocido;7
+2025-12-02;No Religioso;18
+2025-12-02;Otros;43
+2025-12-02;Religioso;34
+2025-12-03;Desconocido;5
+2025-12-03;No Religioso;12
+2025-12-03;Otros;34
+2025-12-03;Religioso;27
+2025-12-04;Desconocido;6
+2025-12-04;No Religioso;13
+2025-12-04;Otros;45
+2025-12-04;Religioso;36
+2025-12-05;Desconocido;12
+2025-12-05;No Religioso;24
+2025-12-05;Otros;52
+2025-12-05;Religioso;50
+2025-12-06;Desconocido;7
+2025-12-06;No Religioso;23
+2025-12-06;Otros;55
+2025-12-06;Religioso;42
+2025-12-07;Desconocido;13
+2025-12-07;No Religioso;25
+2025-12-07;Otros;63
+2025-12-07;Religioso;67
+2025-12-08;Desconocido;6
+2025-12-08;No Religioso;16
+2025-12-08;Otros;61
+2025-12-08;Religioso;63
+2025-12-09;Desconocido;9
+2025-12-09;No Religioso;39
+2025-12-09;Otros;40
+2025-12-09;Religioso;28
+2025-12-10;Desconocido;7
+2025-12-10;No Religioso;14
+2025-12-10;Otros;31
+2025-12-10;Religioso;42
+2025-12-11;Desconocido;5
+2025-12-11;No Religioso;10
+2025-12-11;Otros;60
+2025-12-11;Religioso;32
+2025-12-12;Desconocido;3
+2025-12-12;No Religioso;11
+2025-12-12;Otros;24
+2025-12-12;Religioso;20
+2025-12-13;Desconocido;13
+2025-12-13;No Religioso;23
+2025-12-13;Otros;42
+2025-12-13;Religioso;57
+2025-12-14;Desconocido;6
+2025-12-14;No Religioso;16
+2025-12-14;Otros;39
+2025-12-14;Religioso;39
+2025-12-15;Desconocido;6
+2025-12-15;No Religioso;8
+2025-12-15;Otros;29
+2025-12-15;Religioso;18
+2025-12-16;Desconocido;9
+2025-12-16;No Religioso;40
+2025-12-16;Otros;27
+2025-12-16;Religioso;19
+2025-12-17;Desconocido;2
+2025-12-17;No Religioso;11
+2025-12-17;Otros;16
+2025-12-17;Religioso;20
+2025-12-18;Desconocido;2
+2025-12-18;No Religioso;13
+2025-12-18;Otros;40
+2025-12-18;Religioso;23
+2025-12-19;Desconocido;11
+2025-12-19;No Religioso;9
+2025-12-19;Otros;37
+2025-12-19;Religioso;31
+2025-12-20;Desconocido;6
+2025-12-20;No Religioso;11
+2025-12-20;Otros;39
+2025-12-20;Religioso;34
+2025-12-21;Desconocido;4
+2025-12-21;No Religioso;10
+2025-12-21;Otros;47
+2025-12-21;Religioso;47
+2025-12-22;Desconocido;21
+2025-12-22;No Religioso;11
+2025-12-22;Otros;28
+2025-12-22;Religioso;23
+2025-12-23;Desconocido;4
+2025-12-23;No Religioso;18
+2025-12-23;Otros;25
+2025-12-23;Religioso;46
+2025-12-24;Desconocido;6
+2025-12-24;No Religioso;10
+2025-12-24;Otros;31
+2025-12-24;Religioso;22
+2025-12-26;Desconocido;10
+2025-12-26;No Religioso;19
+2025-12-26;Otros;31
+2025-12-26;Religioso;37
+2025-12-27;Desconocido;7
+2025-12-27;No Religioso;14
+2025-12-27;Otros;24
+2025-12-27;Religioso;27
+2025-12-28;Desconocido;3
+2025-12-28;No Religioso;10
+2025-12-28;Otros;24
+2025-12-28;Religioso;41
+2025-12-29;Desconocido;2
+2025-12-29;No Religioso;15
+2025-12-29;Otros;39
+2025-12-29;Religioso;36
+2025-12-30;Desconocido;24
+2025-12-30;No Religioso;39
+2025-12-30;Otros;96
+2025-12-30;Religioso;120
+2025-12-31;Desconocido;17
+2025-12-31;No Religioso;39
+2025-12-31;Otros;86
+2025-12-31;Religioso;115

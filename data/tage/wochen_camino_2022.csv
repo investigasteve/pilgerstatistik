@@ -1,0 +1,682 @@
+isojahr;kw;camino;pilger
+2021;52;Camino Francés;29
+2021;52;Camino Inglés;12
+2021;52;Camino Portugués;24
+2021;52;Camino Portugués por la Costa;9
+2021;52;Camino Primitivo;5
+2021;52;Camino de Invierno;3
+2021;52;Muxía - Finisterre;1
+2021;52;Otros Caminos;3
+2022;1;Camino Francés;206
+2022;1;Camino Inglés;29
+2022;1;Camino Portugués;88
+2022;1;Camino Portugués por la Costa;17
+2022;1;Camino Primitivo;25
+2022;1;Camino de Invierno;13
+2022;1;Camino del Norte;8
+2022;1;Otros Caminos;6
+2022;1;Vía de la Plata;15
+2022;2;Camino Francés;182
+2022;2;Camino Inglés;29
+2022;2;Camino Portugués;65
+2022;2;Camino Portugués por la Costa;21
+2022;2;Camino Primitivo;11
+2022;2;Camino de Geira - Arrieros;1
+2022;2;Camino de Invierno;2
+2022;2;Camino de Muros - Noia;1
+2022;2;Camino del Barbanza;1
+2022;2;Camino del Norte;13
+2022;2;Muxía - Finisterre;1
+2022;2;Otros Caminos;14
+2022;2;Vía de la Plata;24
+2022;3;Camino Francés;271
+2022;3;Camino Inglés;13
+2022;3;Camino Portugués;70
+2022;3;Camino Portugués por la Costa;26
+2022;3;Camino Primitivo;8
+2022;3;Camino de Invierno;13
+2022;3;Camino de Muros - Noia;1
+2022;3;Camino del Norte;11
+2022;3;Otros Caminos;5
+2022;3;Vía de la Plata;12
+2022;4;Camino Francés;156
+2022;4;Camino Inglés;32
+2022;4;Camino Portugués;50
+2022;4;Camino Portugués por la Costa;8
+2022;4;Camino Primitivo;4
+2022;4;Camino de Invierno;13
+2022;4;Camino del Norte;15
+2022;4;Muxía - Finisterre;1
+2022;4;Otros Caminos;7
+2022;4;Vía de la Plata;4
+2022;5;Camino Francés;146
+2022;5;Camino Inglés;27
+2022;5;Camino Portugués;72
+2022;5;Camino Portugués por la Costa;5
+2022;5;Camino Primitivo;11
+2022;5;Camino de Geira - Arrieros;1
+2022;5;Camino de Invierno;6
+2022;5;Camino del Norte;17
+2022;5;Otros Caminos;1
+2022;5;Vía de la Plata;20
+2022;6;Camino Francés;209
+2022;6;Camino Inglés;23
+2022;6;Camino Portugués;108
+2022;6;Camino Portugués por la Costa;24
+2022;6;Camino Primitivo;12
+2022;6;Camino de Geira - Arrieros;2
+2022;6;Camino de Invierno;17
+2022;6;Camino del Norte;15
+2022;6;Otros Caminos;1
+2022;6;Vía de la Plata;11
+2022;7;Camino Francés;235
+2022;7;Camino Inglés;19
+2022;7;Camino Portugués;144
+2022;7;Camino Portugués por la Costa;14
+2022;7;Camino Primitivo;21
+2022;7;Camino de Invierno;2
+2022;7;Camino del Norte;5
+2022;7;Muxía - Finisterre;1
+2022;7;Otros Caminos;3
+2022;7;Vía de la Plata;21
+2022;8;Camino Francés;275
+2022;8;Camino Inglés;40
+2022;8;Camino Portugués;229
+2022;8;Camino Portugués por la Costa;27
+2022;8;Camino Primitivo;21
+2022;8;Camino de Invierno;15
+2022;8;Camino del Norte;26
+2022;8;Otros Caminos;7
+2022;8;Vía de la Plata;22
+2022;9;Camino Francés;533
+2022;9;Camino Inglés;76
+2022;9;Camino Portugués;319
+2022;9;Camino Portugués por la Costa;43
+2022;9;Camino Primitivo;168
+2022;9;Camino de Geira - Arrieros;1
+2022;9;Camino de Invierno;7
+2022;9;Camino de Muros - Noia;3
+2022;9;Camino del Norte;21
+2022;9;Miñoto Ribeiro;3
+2022;9;Otros Caminos;10
+2022;9;Vía de la Plata;23
+2022;10;Camino Francés;731
+2022;10;Camino Inglés;48
+2022;10;Camino Portugués;293
+2022;10;Camino Portugués por la Costa;52
+2022;10;Camino Primitivo;47
+2022;10;Camino de Invierno;12
+2022;10;Camino del Norte;46
+2022;10;Muxía - Finisterre;1
+2022;10;Otros Caminos;7
+2022;10;Vía de la Plata;20
+2022;11;Camino Francés;803
+2022;11;Camino Inglés;90
+2022;11;Camino Portugués;366
+2022;11;Camino Portugués por la Costa;84
+2022;11;Camino Primitivo;66
+2022;11;Camino de Invierno;7
+2022;11;Camino del Norte;30
+2022;11;Muxía - Finisterre;6
+2022;11;Otros Caminos;52
+2022;11;Vía de la Plata;41
+2022;12;Camino Francés;1143
+2022;12;Camino Inglés;106
+2022;12;Camino Portugués;654
+2022;12;Camino Portugués por la Costa;144
+2022;12;Camino Primitivo;74
+2022;12;Camino de Invierno;15
+2022;12;Camino del Barbanza;2
+2022;12;Camino del Norte;63
+2022;12;Muxía - Finisterre;11
+2022;12;Otros Caminos;17
+2022;12;Vía de la Plata;37
+2022;13;Camino Francés;1632
+2022;13;Camino Inglés;134
+2022;13;Camino Portugués;574
+2022;13;Camino Portugués por la Costa;160
+2022;13;Camino Primitivo;122
+2022;13;Camino de Invierno;40
+2022;13;Camino del Norte;68
+2022;13;Muxía - Finisterre;7
+2022;13;Otros Caminos;14
+2022;13;Vía de la Plata;193
+2022;14;Camino Francés;3196
+2022;14;Camino Inglés;220
+2022;14;Camino Portugués;1229
+2022;14;Camino Portugués por la Costa;180
+2022;14;Camino Primitivo;147
+2022;14;Camino de Invierno;7
+2022;14;Camino del Norte;119
+2022;14;Muxía - Finisterre;19
+2022;14;Otros Caminos;25
+2022;14;Vía de la Plata;87
+2022;15;Camino Francés;6183
+2022;15;Camino Inglés;663
+2022;15;Camino Portugués;2743
+2022;15;Camino Portugués por la Costa;642
+2022;15;Camino Primitivo;494
+2022;15;Camino de Geira - Arrieros;1
+2022;15;Camino de Invierno;21
+2022;15;Camino de Muros - Noia;3
+2022;15;Camino del Norte;372
+2022;15;Muxía - Finisterre;33
+2022;15;Otros Caminos;94
+2022;15;Vía de la Plata;432
+2022;16;Camino Francés;4410
+2022;16;Camino Inglés;457
+2022;16;Camino Portugués;2241
+2022;16;Camino Portugués por la Costa;396
+2022;16;Camino Primitivo;348
+2022;16;Camino de Invierno;36
+2022;16;Camino del Norte;245
+2022;16;Muxía - Finisterre;30
+2022;16;Otros Caminos;138
+2022;16;Vía de la Plata;151
+2022;17;Camino Francés;4294
+2022;17;Camino Inglés;463
+2022;17;Camino Portugués;2346
+2022;17;Camino Portugués por la Costa;493
+2022;17;Camino Primitivo;249
+2022;17;Camino de Geira - Arrieros;1
+2022;17;Camino de Invierno;22
+2022;17;Camino de Muros - Noia;1
+2022;17;Camino del Barbanza;1
+2022;17;Camino del Norte;213
+2022;17;Muxía - Finisterre;95
+2022;17;Otros Caminos;175
+2022;17;Vía de la Plata;194
+2022;18;Camino Francés;4795
+2022;18;Camino Inglés;421
+2022;18;Camino Portugués;1932
+2022;18;Camino Portugués por la Costa;622
+2022;18;Camino Primitivo;350
+2022;18;Camino de Invierno;17
+2022;18;Camino del Norte;322
+2022;18;Muxía - Finisterre;33
+2022;18;Otros Caminos;112
+2022;18;Vía de la Plata;371
+2022;19;Camino Francés;5490
+2022;19;Camino Inglés;407
+2022;19;Camino Portugués;2234
+2022;19;Camino Portugués por la Costa;539
+2022;19;Camino Primitivo;673
+2022;19;Camino de Invierno;28
+2022;19;Camino del Norte;292
+2022;19;Muxía - Finisterre;5
+2022;19;Otros Caminos;75
+2022;19;Vía de la Plata;246
+2022;20;Camino Francés;6441
+2022;20;Camino Inglés;684
+2022;20;Camino Portugués;2848
+2022;20;Camino Portugués por la Costa;723
+2022;20;Camino Primitivo;489
+2022;20;Camino de Invierno;31
+2022;20;Camino del Barbanza;6
+2022;20;Camino del Norte;443
+2022;20;Muxía - Finisterre;32
+2022;20;Otros Caminos;149
+2022;20;Vía de la Plata;290
+2022;21;Camino Francés;6823
+2022;21;Camino Inglés;636
+2022;21;Camino Portugués;2934
+2022;21;Camino Portugués por la Costa;730
+2022;21;Camino Primitivo;814
+2022;21;Camino de Geira - Arrieros;1
+2022;21;Camino de Invierno;45
+2022;21;Camino del Norte;527
+2022;21;Muxía - Finisterre;50
+2022;21;Otros Caminos;66
+2022;21;Vía de la Plata;272
+2022;22;Camino Francés;6882
+2022;22;Camino Inglés;472
+2022;22;Camino Portugués;2474
+2022;22;Camino Portugués por la Costa;785
+2022;22;Camino Primitivo;514
+2022;22;Camino de Invierno;132
+2022;22;Camino de Muros - Noia;111
+2022;22;Camino del Barbanza;17
+2022;22;Camino del Norte;561
+2022;22;Muxía - Finisterre;12
+2022;22;Otros Caminos;67
+2022;22;Vía Céltica;1
+2022;22;Vía de la Plata;417
+2022;23;Camino Francés;6721
+2022;23;Camino Inglés;542
+2022;23;Camino Portugués;3091
+2022;23;Camino Portugués por la Costa;993
+2022;23;Camino Primitivo;402
+2022;23;Camino de Invierno;44
+2022;23;Camino del Barbanza;221
+2022;23;Camino del Norte;699
+2022;23;Muxía - Finisterre;60
+2022;23;Otros Caminos;114
+2022;23;Vía de la Plata;443
+2022;24;Camino Francés;7439
+2022;24;Camino Inglés;841
+2022;24;Camino Portugués;3101
+2022;24;Camino Portugués por la Costa;1008
+2022;24;Camino Primitivo;692
+2022;24;Camino de Geira - Arrieros;27
+2022;24;Camino de Invierno;75
+2022;24;Camino de Muros - Noia;2
+2022;24;Camino de San Salvador;2
+2022;24;Camino del Norte;682
+2022;24;Miñoto Ribeiro;2
+2022;24;Muxía - Finisterre;31
+2022;24;Otros Caminos;157
+2022;24;Vía de la Plata;341
+2022;25;Camino Francés;7513
+2022;25;Camino Inglés;481
+2022;25;Camino Olvidado;1
+2022;25;Camino Portugués;2549
+2022;25;Camino Portugués por la Costa;949
+2022;25;Camino Primitivo;691
+2022;25;Camino de Geira - Arrieros;11
+2022;25;Camino de Invierno;18
+2022;25;Camino de Muros - Noia;82
+2022;25;Camino del Barbanza;1
+2022;25;Camino del Mar;11
+2022;25;Camino del Norte;548
+2022;25;Muxía - Finisterre;17
+2022;25;Otros Caminos;90
+2022;25;Vía de la Plata;221
+2022;26;Camino Francés;8180
+2022;26;Camino Inglés;605
+2022;26;Camino Olvidado;4
+2022;26;Camino Portugués;2606
+2022;26;Camino Portugués por la Costa;801
+2022;26;Camino Primitivo;612
+2022;26;Camino de Geira - Arrieros;3
+2022;26;Camino de Invierno;95
+2022;26;Camino de Muros - Noia;54
+2022;26;Camino de San Salvador;4
+2022;26;Camino del Mar;27
+2022;26;Camino del Norte;708
+2022;26;Miñoto Ribeiro;19
+2022;26;Muxía - Finisterre;15
+2022;26;Otros Caminos;123
+2022;26;Vía de la Plata;450
+2022;27;Camino Francés;8384
+2022;27;Camino Inglés;842
+2022;27;Camino Olvidado;2
+2022;27;Camino Portugués;2671
+2022;27;Camino Portugués por la Costa;981
+2022;27;Camino Primitivo;650
+2022;27;Camino de Geira - Arrieros;4
+2022;27;Camino de Invierno;52
+2022;27;Camino de Muros - Noia;8
+2022;27;Camino de San Salvador;1
+2022;27;Camino del Mar;8
+2022;27;Camino del Norte;969
+2022;27;Muxía - Finisterre;79
+2022;27;Otros Caminos;68
+2022;27;Vía de la Plata;357
+2022;28;Camino Francés;7320
+2022;28;Camino Inglés;881
+2022;28;Camino Olvidado;5
+2022;28;Camino Portugués;2810
+2022;28;Camino Portugués por la Costa;841
+2022;28;Camino Primitivo;628
+2022;28;Camino de Geira - Arrieros;7
+2022;28;Camino de Invierno;345
+2022;28;Camino de Muros - Noia;5
+2022;28;Camino de San Salvador;6
+2022;28;Camino del Barbanza;1
+2022;28;Camino del Mar;7
+2022;28;Camino del Norte;832
+2022;28;Miñoto Ribeiro;4
+2022;28;Muxía - Finisterre;210
+2022;28;Otros Caminos;68
+2022;28;Vía de la Plata;293
+2022;29;Camino Francés;7292
+2022;29;Camino Inglés;767
+2022;29;Camino Olvidado;3
+2022;29;Camino Portugués;2993
+2022;29;Camino Portugués por la Costa;984
+2022;29;Camino Primitivo;772
+2022;29;Camino de Geira - Arrieros;7
+2022;29;Camino de Invierno;20
+2022;29;Camino de Muros - Noia;1
+2022;29;Camino de San Rosendo;1
+2022;29;Camino de San Salvador;3
+2022;29;Camino del Barbanza;115
+2022;29;Camino del Mar;32
+2022;29;Camino del Norte;1114
+2022;29;Miñoto Ribeiro;1
+2022;29;Muxía - Finisterre;31
+2022;29;Otros Caminos;68
+2022;29;Vía de la Plata;460
+2022;30;Camino Francés;8185
+2022;30;Camino Inglés;1090
+2022;30;Camino Olvidado;2
+2022;30;Camino Portugués;3301
+2022;30;Camino Portugués por la Costa;1467
+2022;30;Camino Primitivo;955
+2022;30;Camino de Geira - Arrieros;2
+2022;30;Camino de Invierno;29
+2022;30;Camino de Muros - Noia;3
+2022;30;Camino de San Salvador;4
+2022;30;Camino del Barbanza;3
+2022;30;Camino del Norte;906
+2022;30;Muxía - Finisterre;37
+2022;30;Otros Caminos;133
+2022;30;Vía de la Plata;243
+2022;31;Camino Francés;9186
+2022;31;Camino Inglés;1433
+2022;31;Camino Olvidado;3
+2022;31;Camino Portugués;3433
+2022;31;Camino Portugués por la Costa;1844
+2022;31;Camino Primitivo;1248
+2022;31;Camino de Geira - Arrieros;8
+2022;31;Camino de Invierno;129
+2022;31;Camino de Muros - Noia;17
+2022;31;Camino del Barbanza;148
+2022;31;Camino del Mar;2
+2022;31;Camino del Norte;876
+2022;31;Miñoto Ribeiro;172
+2022;31;Muxía - Finisterre;40
+2022;31;Otros Caminos;84
+2022;31;Vía de la Plata;1044
+2022;32;Camino Francés;10399
+2022;32;Camino Inglés;1642
+2022;32;Camino Olvidado;1
+2022;32;Camino Portugués;4764
+2022;32;Camino Portugués por la Costa;1489
+2022;32;Camino Primitivo;1197
+2022;32;Camino de Geira - Arrieros;13
+2022;32;Camino de Invierno;80
+2022;32;Camino de Muros - Noia;481
+2022;32;Camino de San Salvador;1
+2022;32;Camino del Barbanza;1
+2022;32;Camino del Mar;22
+2022;32;Camino del Norte;1483
+2022;32;Muxía - Finisterre;64
+2022;32;Otros Caminos;160
+2022;32;Vía Céltica;1
+2022;32;Vía de la Plata;442
+2022;33;Camino Francés;8511
+2022;33;Camino Inglés;1215
+2022;33;Camino Portugués;3575
+2022;33;Camino Portugués por la Costa;1173
+2022;33;Camino Primitivo;1212
+2022;33;Camino de Geira - Arrieros;17
+2022;33;Camino de Invierno;89
+2022;33;Camino de Muros - Noia;9
+2022;33;Camino de San Rosendo;1
+2022;33;Camino del Barbanza;84
+2022;33;Camino del Mar;3
+2022;33;Camino del Norte;1123
+2022;33;Muxía - Finisterre;49
+2022;33;Otros Caminos;118
+2022;33;Vía de la Plata;270
+2022;34;Camino Francés;10046
+2022;34;Camino Inglés;1904
+2022;34;Camino Olvidado;1
+2022;34;Camino Portugués;4591
+2022;34;Camino Portugués por la Costa;1316
+2022;34;Camino Primitivo;1553
+2022;34;Camino de Geira - Arrieros;22
+2022;34;Camino de Invierno;35
+2022;34;Camino de Muros - Noia;6
+2022;34;Camino de San Rosendo;1
+2022;34;Camino de San Salvador;2
+2022;34;Camino del Barbanza;11
+2022;34;Camino del Mar;1
+2022;34;Camino del Norte;984
+2022;34;Muxía - Finisterre;176
+2022;34;Otros Caminos;214
+2022;34;Vía de la Plata;298
+2022;35;Camino Francés;6810
+2022;35;Camino Inglés;982
+2022;35;Camino Olvidado;1
+2022;35;Camino Portugués;2863
+2022;35;Camino Portugués por la Costa;1010
+2022;35;Camino Primitivo;714
+2022;35;Camino de Geira - Arrieros;20
+2022;35;Camino de Invierno;28
+2022;35;Camino de Muros - Noia;2
+2022;35;Camino de San Salvador;3
+2022;35;Camino del Barbanza;2
+2022;35;Camino del Norte;646
+2022;35;Muxía - Finisterre;32
+2022;35;Otros Caminos;80
+2022;35;Vía de la Plata;255
+2022;36;Camino Francés;8168
+2022;36;Camino Inglés;896
+2022;36;Camino Olvidado;2
+2022;36;Camino Portugués;3614
+2022;36;Camino Portugués por la Costa;1263
+2022;36;Camino Primitivo;656
+2022;36;Camino de Geira - Arrieros;6
+2022;36;Camino de Invierno;71
+2022;36;Camino de Muros - Noia;377
+2022;36;Camino de San Salvador;2
+2022;36;Camino del Barbanza;153
+2022;36;Camino del Mar;1
+2022;36;Camino del Norte;586
+2022;36;Miñoto Ribeiro;163
+2022;36;Muxía - Finisterre;79
+2022;36;Otros Caminos;292
+2022;36;Vía Céltica;2
+2022;36;Vía de la Plata;198
+2022;37;Camino Francés;7139
+2022;37;Camino Inglés;709
+2022;37;Camino Olvidado;2
+2022;37;Camino Portugués;3148
+2022;37;Camino Portugués por la Costa;1255
+2022;37;Camino Primitivo;776
+2022;37;Camino de Geira - Arrieros;14
+2022;37;Camino de Invierno;57
+2022;37;Camino de Muros - Noia;4
+2022;37;Camino del Barbanza;4
+2022;37;Camino del Mar;6
+2022;37;Camino del Norte;642
+2022;37;Muxía - Finisterre;50
+2022;37;Otros Caminos;49
+2022;37;Vía de la Plata;190
+2022;38;Camino Francés;8241
+2022;38;Camino Inglés;937
+2022;38;Camino Olvidado;3
+2022;38;Camino Portugués;3833
+2022;38;Camino Portugués por la Costa;1415
+2022;38;Camino Primitivo;748
+2022;38;Camino de Geira - Arrieros;11
+2022;38;Camino de Invierno;48
+2022;38;Camino de Muros - Noia;4
+2022;38;Camino de San Rosendo;2
+2022;38;Camino de San Salvador;1
+2022;38;Camino del Barbanza;2
+2022;38;Camino del Mar;5
+2022;38;Camino del Norte;674
+2022;38;Muxía - Finisterre;68
+2022;38;Otros Caminos;105
+2022;38;Vía de la Plata;271
+2022;39;Camino Francés;8271
+2022;39;Camino Inglés;601
+2022;39;Camino Olvidado;1
+2022;39;Camino Portugués;3551
+2022;39;Camino Portugués por la Costa;1212
+2022;39;Camino Primitivo;688
+2022;39;Camino de Geira - Arrieros;25
+2022;39;Camino de Invierno;131
+2022;39;Camino de San Salvador;4
+2022;39;Camino del Barbanza;2
+2022;39;Camino del Mar;1
+2022;39;Camino del Norte;751
+2022;39;Muxía - Finisterre;57
+2022;39;Otros Caminos;43
+2022;39;Vía de la Plata;301
+2022;40;Camino Francés;7019
+2022;40;Camino Inglés;612
+2022;40;Camino Olvidado;10
+2022;40;Camino Portugués;3707
+2022;40;Camino Portugués por la Costa;1321
+2022;40;Camino Primitivo;541
+2022;40;Camino de Geira - Arrieros;151
+2022;40;Camino de Invierno;63
+2022;40;Camino de Muros - Noia;43
+2022;40;Camino de San Salvador;3
+2022;40;Camino del Barbanza;32
+2022;40;Camino del Mar;3
+2022;40;Camino del Norte;579
+2022;40;Muxía - Finisterre;66
+2022;40;Otros Caminos;89
+2022;40;Vía de la Plata;217
+2022;41;Camino Francés;8044
+2022;41;Camino Inglés;626
+2022;41;Camino Olvidado;2
+2022;41;Camino Portugués;2855
+2022;41;Camino Portugués por la Costa;1049
+2022;41;Camino Primitivo;555
+2022;41;Camino de Geira - Arrieros;11
+2022;41;Camino de Invierno;76
+2022;41;Camino de Muros - Noia;24
+2022;41;Camino de San Salvador;2
+2022;41;Camino del Barbanza;43
+2022;41;Camino del Mar;8
+2022;41;Camino del Norte;681
+2022;41;Muxía - Finisterre;27
+2022;41;Otros Caminos;67
+2022;41;Vía de la Plata;338
+2022;42;Camino Francés;5160
+2022;42;Camino Inglés;375
+2022;42;Camino Portugués;1710
+2022;42;Camino Portugués por la Costa;869
+2022;42;Camino Primitivo;367
+2022;42;Camino de Geira - Arrieros;8
+2022;42;Camino de Invierno;27
+2022;42;Camino de San Salvador;4
+2022;42;Camino del Barbanza;4
+2022;42;Camino del Mar;5
+2022;42;Camino del Norte;486
+2022;42;Muxía - Finisterre;16
+2022;42;Otros Caminos;49
+2022;42;Vía de la Plata;138
+2022;43;Camino Francés;4819
+2022;43;Camino Inglés;214
+2022;43;Camino Olvidado;3
+2022;43;Camino Portugués;1269
+2022;43;Camino Portugués por la Costa;451
+2022;43;Camino Primitivo;352
+2022;43;Camino de Geira - Arrieros;3
+2022;43;Camino de Invierno;42
+2022;43;Camino del Barbanza;2
+2022;43;Camino del Mar;2
+2022;43;Camino del Norte;329
+2022;43;Muxía - Finisterre;22
+2022;43;Otros Caminos;20
+2022;43;Vía de la Plata;156
+2022;44;Camino Francés;2611
+2022;44;Camino Inglés;200
+2022;44;Camino Olvidado;1
+2022;44;Camino Portugués;860
+2022;44;Camino Portugués por la Costa;383
+2022;44;Camino Primitivo;144
+2022;44;Camino de Geira - Arrieros;1
+2022;44;Camino de Invierno;24
+2022;44;Camino del Barbanza;1
+2022;44;Camino del Norte;206
+2022;44;Miñoto Ribeiro;2
+2022;44;Muxía - Finisterre;2
+2022;44;Otros Caminos;29
+2022;44;Vía Céltica;1
+2022;44;Vía de la Plata;198
+2022;45;Camino Francés;1629
+2022;45;Camino Inglés;168
+2022;45;Camino Portugués;498
+2022;45;Camino Portugués por la Costa;174
+2022;45;Camino Primitivo;116
+2022;45;Camino de Geira - Arrieros;23
+2022;45;Camino de Invierno;20
+2022;45;Camino de San Salvador;1
+2022;45;Camino del Norte;282
+2022;45;Miñoto Ribeiro;29
+2022;45;Muxía - Finisterre;7
+2022;45;Otros Caminos;21
+2022;45;Vía de la Plata;296
+2022;46;Camino Francés;1294
+2022;46;Camino Inglés;67
+2022;46;Camino Portugués;360
+2022;46;Camino Portugués por la Costa;94
+2022;46;Camino Primitivo;112
+2022;46;Camino de Geira - Arrieros;1
+2022;46;Camino de Invierno;156
+2022;46;Camino de Muros - Noia;1
+2022;46;Camino del Mar;1
+2022;46;Camino del Norte;251
+2022;46;Muxía - Finisterre;9
+2022;46;Otros Caminos;14
+2022;46;Vía de la Plata;72
+2022;47;Camino Francés;679
+2022;47;Camino Inglés;81
+2022;47;Camino Olvidado;2
+2022;47;Camino Portugués;218
+2022;47;Camino Portugués por la Costa;100
+2022;47;Camino Primitivo;63
+2022;47;Camino de Geira - Arrieros;2
+2022;47;Camino de Invierno;26
+2022;47;Camino del Norte;67
+2022;47;Muxía - Finisterre;20
+2022;47;Otros Caminos;9
+2022;47;Vía de la Plata;43
+2022;48;Camino Francés;443
+2022;48;Camino Inglés;77
+2022;48;Camino Portugués;295
+2022;48;Camino Portugués por la Costa;102
+2022;48;Camino Primitivo;91
+2022;48;Camino de Geira - Arrieros;7
+2022;48;Camino de Invierno;18
+2022;48;Camino de Muros - Noia;7
+2022;48;Camino del Barbanza;10
+2022;48;Camino del Norte;32
+2022;48;Muxía - Finisterre;6
+2022;48;Otros Caminos;17
+2022;48;Vía de la Plata;41
+2022;49;Camino Francés;1024
+2022;49;Camino Inglés;136
+2022;49;Camino Portugués;355
+2022;49;Camino Portugués por la Costa;134
+2022;49;Camino Primitivo;83
+2022;49;Camino de Invierno;23
+2022;49;Camino de Muros - Noia;5
+2022;49;Camino del Barbanza;38
+2022;49;Camino del Norte;60
+2022;49;Muxía - Finisterre;4
+2022;49;Otros Caminos;18
+2022;49;Vía de la Plata;53
+2022;50;Camino Francés;351
+2022;50;Camino Inglés;61
+2022;50;Camino Olvidado;1
+2022;50;Camino Portugués;125
+2022;50;Camino Portugués por la Costa;53
+2022;50;Camino Primitivo;20
+2022;50;Camino de Invierno;13
+2022;50;Camino del Norte;159
+2022;50;Otros Caminos;6
+2022;50;Vía de la Plata;34
+2022;51;Camino Francés;181
+2022;51;Camino Inglés;26
+2022;51;Camino Portugués;82
+2022;51;Camino Portugués por la Costa;15
+2022;51;Camino Primitivo;12
+2022;51;Camino de Geira - Arrieros;6
+2022;51;Camino de Invierno;3
+2022;51;Camino del Barbanza;1
+2022;51;Camino del Norte;15
+2022;51;Desconocido;1
+2022;51;Muxía - Finisterre;3
+2022;51;Otros Caminos;1
+2022;51;Vía de la Plata;15
+2022;52;Camino Francés;364
+2022;52;Camino Inglés;67
+2022;52;Camino Portugués;191
+2022;52;Camino Portugués por la Costa;45
+2022;52;Camino Primitivo;12
+2022;52;Camino de Invierno;13
+2022;52;Camino del Barbanza;17
+2022;52;Camino del Mar;1
+2022;52;Camino del Norte;12
+2022;52;Muxía - Finisterre;3
+2022;52;Otros Caminos;1
+2022;52;Vía de la Plata;33

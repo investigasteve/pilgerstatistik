@@ -1,0 +1,720 @@
+datum;motivo;pilger
+2020-01-01;Otros;39
+2020-01-01;Religioso;9
+2020-01-02;No Religioso;15
+2020-01-02;Otros;59
+2020-01-02;Religioso;24
+2020-01-03;No Religioso;7
+2020-01-03;Otros;76
+2020-01-03;Religioso;15
+2020-01-04;No Religioso;10
+2020-01-04;Otros;76
+2020-01-04;Religioso;15
+2020-01-05;No Religioso;10
+2020-01-05;Otros;63
+2020-01-05;Religioso;19
+2020-01-06;No Religioso;1
+2020-01-06;Otros;55
+2020-01-06;Religioso;11
+2020-01-07;No Religioso;4
+2020-01-07;Otros;37
+2020-01-07;Religioso;7
+2020-01-08;No Religioso;4
+2020-01-08;Otros;32
+2020-01-08;Religioso;14
+2020-01-09;No Religioso;5
+2020-01-09;Otros;48
+2020-01-09;Religioso;11
+2020-01-10;No Religioso;7
+2020-01-10;Otros;29
+2020-01-10;Religioso;2
+2020-01-11;Otros;30
+2020-01-11;Religioso;11
+2020-01-12;No Religioso;7
+2020-01-12;Otros;19
+2020-01-12;Religioso;18
+2020-01-13;No Religioso;2
+2020-01-13;Otros;33
+2020-01-13;Religioso;13
+2020-01-14;No Religioso;6
+2020-01-14;Otros;28
+2020-01-14;Religioso;14
+2020-01-15;No Religioso;8
+2020-01-15;Otros;34
+2020-01-15;Religioso;9
+2020-01-16;No Religioso;9
+2020-01-16;Otros;20
+2020-01-16;Religioso;19
+2020-01-17;No Religioso;10
+2020-01-17;Otros;29
+2020-01-17;Religioso;24
+2020-01-18;No Religioso;6
+2020-01-18;Otros;39
+2020-01-18;Religioso;14
+2020-01-19;No Religioso;11
+2020-01-19;Otros;31
+2020-01-19;Religioso;40
+2020-01-20;No Religioso;1
+2020-01-20;Otros;27
+2020-01-20;Religioso;11
+2020-01-21;No Religioso;3
+2020-01-21;Otros;33
+2020-01-21;Religioso;9
+2020-01-22;No Religioso;6
+2020-01-22;Otros;17
+2020-01-22;Religioso;20
+2020-01-23;No Religioso;7
+2020-01-23;Otros;24
+2020-01-23;Religioso;22
+2020-01-24;No Religioso;8
+2020-01-24;Otros;33
+2020-01-24;Religioso;28
+2020-01-25;No Religioso;5
+2020-01-25;Otros;34
+2020-01-25;Religioso;19
+2020-01-26;No Religioso;11
+2020-01-26;Otros;48
+2020-01-26;Religioso;30
+2020-01-27;No Religioso;4
+2020-01-27;Otros;17
+2020-01-27;Religioso;9
+2020-01-28;No Religioso;11
+2020-01-28;Otros;36
+2020-01-28;Religioso;13
+2020-01-29;No Religioso;9
+2020-01-29;Otros;24
+2020-01-29;Religioso;19
+2020-01-30;No Religioso;7
+2020-01-30;Otros;29
+2020-01-30;Religioso;4
+2020-01-31;No Religioso;3
+2020-01-31;Otros;52
+2020-01-31;Religioso;12
+2020-02-01;No Religioso;5
+2020-02-01;Otros;43
+2020-02-01;Religioso;61
+2020-02-02;No Religioso;3
+2020-02-02;Otros;25
+2020-02-02;Religioso;34
+2020-02-03;No Religioso;3
+2020-02-03;Otros;23
+2020-02-03;Religioso;14
+2020-02-04;No Religioso;5
+2020-02-04;Otros;37
+2020-02-04;Religioso;14
+2020-02-05;No Religioso;7
+2020-02-05;Otros;32
+2020-02-05;Religioso;7
+2020-02-06;No Religioso;5
+2020-02-06;Otros;39
+2020-02-06;Religioso;8
+2020-02-07;No Religioso;6
+2020-02-07;Otros;38
+2020-02-07;Religioso;25
+2020-02-08;No Religioso;11
+2020-02-08;Otros;41
+2020-02-08;Religioso;15
+2020-02-09;No Religioso;19
+2020-02-09;Otros;58
+2020-02-09;Religioso;26
+2020-02-10;No Religioso;3
+2020-02-10;Otros;27
+2020-02-10;Religioso;23
+2020-02-11;No Religioso;1
+2020-02-11;Otros;22
+2020-02-11;Religioso;10
+2020-02-12;No Religioso;5
+2020-02-12;Otros;53
+2020-02-12;Religioso;22
+2020-02-13;No Religioso;9
+2020-02-13;Otros;58
+2020-02-13;Religioso;13
+2020-02-14;No Religioso;6
+2020-02-14;Otros;32
+2020-02-14;Religioso;26
+2020-02-15;No Religioso;16
+2020-02-15;Otros;60
+2020-02-15;Religioso;10
+2020-02-16;No Religioso;20
+2020-02-16;Otros;27
+2020-02-16;Religioso;28
+2020-02-17;No Religioso;1
+2020-02-17;Otros;49
+2020-02-17;Religioso;15
+2020-02-18;No Religioso;6
+2020-02-18;Otros;36
+2020-02-18;Religioso;21
+2020-02-19;No Religioso;9
+2020-02-19;Otros;24
+2020-02-19;Religioso;8
+2020-02-20;No Religioso;9
+2020-02-20;Otros;43
+2020-02-20;Religioso;17
+2020-02-21;No Religioso;24
+2020-02-21;Otros;59
+2020-02-21;Religioso;19
+2020-02-22;No Religioso;4
+2020-02-22;Otros;73
+2020-02-22;Religioso;20
+2020-02-23;No Religioso;13
+2020-02-23;Otros;76
+2020-02-23;Religioso;13
+2020-02-24;No Religioso;26
+2020-02-24;Otros;58
+2020-02-24;Religioso;31
+2020-02-25;No Religioso;23
+2020-02-25;Otros;82
+2020-02-25;Religioso;104
+2020-02-26;No Religioso;9
+2020-02-26;Otros;50
+2020-02-26;Religioso;178
+2020-02-27;No Religioso;8
+2020-02-27;Otros;67
+2020-02-27;Religioso;71
+2020-02-28;No Religioso;20
+2020-02-28;Otros;92
+2020-02-28;Religioso;81
+2020-02-29;No Religioso;9
+2020-02-29;Otros;60
+2020-02-29;Religioso;39
+2020-03-01;No Religioso;5
+2020-03-01;Otros;36
+2020-03-01;Religioso;35
+2020-03-02;No Religioso;8
+2020-03-02;Otros;72
+2020-03-02;Religioso;39
+2020-03-03;No Religioso;6
+2020-03-03;Otros;27
+2020-03-03;Religioso;22
+2020-03-04;No Religioso;7
+2020-03-04;Otros;57
+2020-03-04;Religioso;31
+2020-03-05;No Religioso;9
+2020-03-05;Otros;59
+2020-03-05;Religioso;13
+2020-03-06;No Religioso;23
+2020-03-06;Otros;57
+2020-03-06;Religioso;27
+2020-03-07;No Religioso;18
+2020-03-07;Otros;70
+2020-03-07;Religioso;48
+2020-03-08;No Religioso;18
+2020-03-08;Otros;71
+2020-03-08;Religioso;28
+2020-03-09;No Religioso;6
+2020-03-09;Otros;44
+2020-03-09;Religioso;9
+2020-03-10;No Religioso;16
+2020-03-10;Otros;65
+2020-03-10;Religioso;54
+2020-03-11;No Religioso;14
+2020-03-11;Otros;46
+2020-03-11;Religioso;55
+2020-03-12;No Religioso;13
+2020-03-12;Otros;105
+2020-03-12;Religioso;38
+2020-03-13;No Religioso;18
+2020-03-13;Otros;46
+2020-03-13;Religioso;40
+2020-03-14;No Religioso;14
+2020-03-14;Otros;44
+2020-03-14;Religioso;14
+2020-03-15;Otros;9
+2020-03-15;Religioso;4
+2020-03-16;No Religioso;1
+2020-03-16;Otros;9
+2020-03-16;Religioso;2
+2020-03-18;Otros;1
+2020-06-07;Otros;1
+2020-06-08;Religioso;4
+2020-06-11;Otros;1
+2020-06-17;Religioso;1
+2020-06-30;Religioso;1
+2020-07-01;No Religioso;6
+2020-07-01;Otros;17
+2020-07-01;Religioso;18
+2020-07-02;No Religioso;6
+2020-07-02;Otros;11
+2020-07-02;Religioso;11
+2020-07-03;No Religioso;18
+2020-07-03;Otros;30
+2020-07-03;Religioso;20
+2020-07-04;No Religioso;8
+2020-07-04;Otros;33
+2020-07-04;Religioso;42
+2020-07-05;No Religioso;14
+2020-07-05;Otros;40
+2020-07-05;Religioso;30
+2020-07-06;No Religioso;17
+2020-07-06;Otros;52
+2020-07-06;Religioso;34
+2020-07-07;No Religioso;15
+2020-07-07;Otros;51
+2020-07-07;Religioso;26
+2020-07-08;No Religioso;32
+2020-07-08;Otros;73
+2020-07-08;Religioso;27
+2020-07-09;No Religioso;46
+2020-07-09;Otros;87
+2020-07-09;Religioso;39
+2020-07-10;No Religioso;65
+2020-07-10;Otros;123
+2020-07-10;Religioso;118
+2020-07-11;No Religioso;61
+2020-07-11;Otros;128
+2020-07-11;Religioso;72
+2020-07-12;No Religioso;55
+2020-07-12;Otros;102
+2020-07-12;Religioso;65
+2020-07-13;No Religioso;25
+2020-07-13;Otros;88
+2020-07-13;Religioso;54
+2020-07-14;No Religioso;20
+2020-07-14;Otros;87
+2020-07-14;Religioso;41
+2020-07-15;No Religioso;25
+2020-07-15;Otros;78
+2020-07-15;Religioso;56
+2020-07-16;No Religioso;52
+2020-07-16;Otros;95
+2020-07-16;Religioso;75
+2020-07-17;No Religioso;69
+2020-07-17;Otros;134
+2020-07-17;Religioso;192
+2020-07-18;No Religioso;59
+2020-07-18;Otros;156
+2020-07-18;Religioso;189
+2020-07-19;No Religioso;53
+2020-07-19;Otros;150
+2020-07-19;Religioso;69
+2020-07-20;No Religioso;55
+2020-07-20;Otros;85
+2020-07-20;Religioso;45
+2020-07-21;No Religioso;40
+2020-07-21;Otros;99
+2020-07-21;Religioso;68
+2020-07-22;No Religioso;41
+2020-07-22;Otros;96
+2020-07-22;Religioso;57
+2020-07-23;No Religioso;44
+2020-07-23;Otros;121
+2020-07-23;Religioso;91
+2020-07-24;No Religioso;75
+2020-07-24;Otros;163
+2020-07-24;Religioso;85
+2020-07-25;No Religioso;62
+2020-07-25;Otros;171
+2020-07-25;Religioso;177
+2020-07-26;No Religioso;74
+2020-07-26;Otros;132
+2020-07-26;Religioso;79
+2020-07-27;No Religioso;94
+2020-07-27;Otros;154
+2020-07-27;Religioso;128
+2020-07-28;No Religioso;63
+2020-07-28;Otros;145
+2020-07-28;Religioso;80
+2020-07-29;No Religioso;55
+2020-07-29;Otros;131
+2020-07-29;Religioso;116
+2020-07-30;No Religioso;91
+2020-07-30;Otros;114
+2020-07-30;Religioso;84
+2020-07-31;No Religioso;97
+2020-07-31;Otros;175
+2020-07-31;Religioso;73
+2020-08-01;No Religioso;100
+2020-08-01;Otros;180
+2020-08-01;Religioso;106
+2020-08-02;No Religioso;137
+2020-08-02;Otros;199
+2020-08-02;Religioso;155
+2020-08-03;No Religioso;87
+2020-08-03;Otros;135
+2020-08-03;Religioso;68
+2020-08-04;No Religioso;71
+2020-08-04;Otros;116
+2020-08-04;Religioso;125
+2020-08-05;No Religioso;65
+2020-08-05;Otros;142
+2020-08-05;Religioso;131
+2020-08-06;No Religioso;116
+2020-08-06;Otros;238
+2020-08-06;Religioso;107
+2020-08-07;No Religioso;97
+2020-08-07;Otros;204
+2020-08-07;Religioso;187
+2020-08-08;No Religioso;130
+2020-08-08;Otros;231
+2020-08-08;Religioso;151
+2020-08-09;No Religioso;101
+2020-08-09;Otros;185
+2020-08-09;Religioso;132
+2020-08-10;No Religioso;141
+2020-08-10;Otros;270
+2020-08-10;Religioso;143
+2020-08-11;No Religioso;128
+2020-08-11;Otros;206
+2020-08-11;Religioso;124
+2020-08-12;No Religioso;135
+2020-08-12;Otros;213
+2020-08-12;Religioso;122
+2020-08-13;No Religioso;206
+2020-08-13;Otros;274
+2020-08-13;Religioso;184
+2020-08-14;No Religioso;158
+2020-08-14;Otros;265
+2020-08-14;Religioso;200
+2020-08-15;No Religioso;168
+2020-08-15;Otros;310
+2020-08-15;Religioso;166
+2020-08-16;No Religioso;173
+2020-08-16;Otros;250
+2020-08-16;Religioso;162
+2020-08-17;No Religioso;94
+2020-08-17;Otros;152
+2020-08-17;Religioso;78
+2020-08-18;No Religioso;113
+2020-08-18;Otros;142
+2020-08-18;Religioso;88
+2020-08-19;No Religioso;113
+2020-08-19;Otros;169
+2020-08-19;Religioso;78
+2020-08-20;No Religioso;126
+2020-08-20;Otros;185
+2020-08-20;Religioso;125
+2020-08-21;No Religioso;120
+2020-08-21;Otros;268
+2020-08-21;Religioso;240
+2020-08-22;No Religioso;173
+2020-08-22;Otros;224
+2020-08-22;Religioso;204
+2020-08-23;No Religioso;129
+2020-08-23;Otros;247
+2020-08-23;Religioso;148
+2020-08-24;No Religioso;169
+2020-08-24;Otros;254
+2020-08-24;Religioso;163
+2020-08-25;No Religioso;93
+2020-08-25;Otros;182
+2020-08-25;Religioso;117
+2020-08-26;No Religioso;118
+2020-08-26;Otros;174
+2020-08-26;Religioso;91
+2020-08-27;No Religioso;134
+2020-08-27;Otros;214
+2020-08-27;Religioso;142
+2020-08-28;No Religioso;98
+2020-08-28;Otros;239
+2020-08-28;Religioso;187
+2020-08-29;No Religioso;151
+2020-08-29;Otros;281
+2020-08-29;Religioso;214
+2020-08-30;No Religioso;80
+2020-08-30;Otros;201
+2020-08-30;Religioso;170
+2020-08-31;No Religioso;59
+2020-08-31;Otros;117
+2020-08-31;Religioso;58
+2020-09-01;No Religioso;50
+2020-09-01;Otros;92
+2020-09-01;Religioso;46
+2020-09-02;No Religioso;61
+2020-09-02;Otros;111
+2020-09-02;Religioso;48
+2020-09-03;No Religioso;87
+2020-09-03;Otros;115
+2020-09-03;Religioso;79
+2020-09-04;No Religioso;71
+2020-09-04;Otros;156
+2020-09-04;Religioso;82
+2020-09-05;No Religioso;89
+2020-09-05;Otros;199
+2020-09-05;Religioso;141
+2020-09-06;No Religioso;102
+2020-09-06;Otros;157
+2020-09-06;Religioso;89
+2020-09-07;No Religioso;84
+2020-09-07;Otros;118
+2020-09-07;Religioso;62
+2020-09-08;No Religioso;60
+2020-09-08;Otros;104
+2020-09-08;Religioso;83
+2020-09-09;No Religioso;80
+2020-09-09;Otros;122
+2020-09-09;Religioso;73
+2020-09-10;No Religioso;85
+2020-09-10;Otros;138
+2020-09-10;Religioso;73
+2020-09-11;No Religioso;98
+2020-09-11;Otros;170
+2020-09-11;Religioso;90
+2020-09-12;No Religioso;90
+2020-09-12;Otros;178
+2020-09-12;Religioso;104
+2020-09-13;No Religioso;64
+2020-09-13;Otros;132
+2020-09-13;Religioso;60
+2020-09-14;No Religioso;98
+2020-09-14;Otros;114
+2020-09-14;Religioso;53
+2020-09-15;No Religioso;77
+2020-09-15;Otros;100
+2020-09-15;Religioso;40
+2020-09-16;No Religioso;52
+2020-09-16;Otros;99
+2020-09-16;Religioso;26
+2020-09-17;No Religioso;87
+2020-09-17;Otros;113
+2020-09-17;Religioso;75
+2020-09-18;No Religioso;93
+2020-09-18;Otros;136
+2020-09-18;Religioso;65
+2020-09-19;No Religioso;79
+2020-09-19;Otros;133
+2020-09-19;Religioso;102
+2020-09-20;No Religioso;75
+2020-09-20;Otros;86
+2020-09-20;Religioso;67
+2020-09-21;No Religioso;59
+2020-09-21;Otros;65
+2020-09-21;Religioso;55
+2020-09-22;No Religioso;67
+2020-09-22;Otros;76
+2020-09-22;Religioso;54
+2020-09-23;No Religioso;82
+2020-09-23;Otros;105
+2020-09-23;Religioso;64
+2020-09-24;No Religioso;93
+2020-09-24;Otros;135
+2020-09-24;Religioso;62
+2020-09-25;No Religioso;99
+2020-09-25;Otros;161
+2020-09-25;Religioso;77
+2020-09-26;No Religioso;103
+2020-09-26;Otros;156
+2020-09-26;Religioso;90
+2020-09-27;No Religioso;80
+2020-09-27;Otros;125
+2020-09-27;Religioso;58
+2020-09-28;No Religioso;35
+2020-09-28;Otros;79
+2020-09-28;Religioso;26
+2020-09-29;No Religioso;70
+2020-09-29;Otros;64
+2020-09-29;Religioso;39
+2020-09-30;No Religioso;60
+2020-09-30;Otros;94
+2020-09-30;Religioso;60
+2020-10-01;No Religioso;63
+2020-10-01;Otros;105
+2020-10-01;Religioso;55
+2020-10-02;No Religioso;54
+2020-10-02;Otros;106
+2020-10-02;Religioso;59
+2020-10-03;No Religioso;54
+2020-10-03;Otros;132
+2020-10-03;Religioso;43
+2020-10-04;No Religioso;59
+2020-10-04;Otros;118
+2020-10-04;Religioso;42
+2020-10-05;No Religioso;64
+2020-10-05;Otros;106
+2020-10-05;Religioso;46
+2020-10-06;No Religioso;37
+2020-10-06;Otros;82
+2020-10-06;Religioso;45
+2020-10-07;No Religioso;76
+2020-10-07;Otros;83
+2020-10-07;Religioso;44
+2020-10-08;No Religioso;61
+2020-10-08;Otros;87
+2020-10-08;Religioso;61
+2020-10-09;No Religioso;56
+2020-10-09;Otros;115
+2020-10-09;Religioso;51
+2020-10-10;No Religioso;62
+2020-10-10;Otros;119
+2020-10-10;Religioso;50
+2020-10-11;No Religioso;78
+2020-10-11;Otros;143
+2020-10-11;Religioso;62
+2020-10-12;No Religioso;59
+2020-10-12;Otros;122
+2020-10-12;Religioso;61
+2020-10-13;No Religioso;55
+2020-10-13;Otros;71
+2020-10-13;Religioso;41
+2020-10-14;No Religioso;49
+2020-10-14;Otros;93
+2020-10-14;Religioso;37
+2020-10-15;No Religioso;63
+2020-10-15;Otros;90
+2020-10-15;Religioso;46
+2020-10-16;No Religioso;76
+2020-10-16;Otros;109
+2020-10-16;Religioso;53
+2020-10-17;No Religioso;78
+2020-10-17;Otros;96
+2020-10-17;Religioso;59
+2020-10-18;No Religioso;60
+2020-10-18;Otros;84
+2020-10-18;Religioso;44
+2020-10-19;No Religioso;31
+2020-10-19;Otros;67
+2020-10-19;Religioso;30
+2020-10-20;No Religioso;29
+2020-10-20;Otros;49
+2020-10-20;Religioso;11
+2020-10-21;No Religioso;33
+2020-10-21;Otros;43
+2020-10-21;Religioso;13
+2020-10-22;No Religioso;37
+2020-10-22;Otros;61
+2020-10-22;Religioso;47
+2020-10-23;No Religioso;48
+2020-10-23;Otros;51
+2020-10-23;Religioso;50
+2020-10-24;No Religioso;33
+2020-10-24;Otros;69
+2020-10-24;Religioso;19
+2020-10-25;No Religioso;36
+2020-10-25;Otros;64
+2020-10-25;Religioso;18
+2020-10-26;No Religioso;24
+2020-10-26;Otros;39
+2020-10-26;Religioso;21
+2020-10-27;No Religioso;33
+2020-10-27;Otros;27
+2020-10-27;Religioso;10
+2020-10-28;No Religioso;19
+2020-10-28;Otros;37
+2020-10-28;Religioso;17
+2020-10-29;No Religioso;31
+2020-10-29;Otros;56
+2020-10-29;Religioso;19
+2020-10-30;No Religioso;25
+2020-10-30;Otros;41
+2020-10-30;Religioso;26
+2020-10-31;No Religioso;18
+2020-10-31;Otros;38
+2020-10-31;Religioso;16
+2020-11-01;No Religioso;12
+2020-11-01;Otros;26
+2020-11-01;Religioso;10
+2020-11-02;No Religioso;13
+2020-11-02;Otros;19
+2020-11-02;Religioso;12
+2020-11-03;No Religioso;7
+2020-11-03;Otros;22
+2020-11-03;Religioso;11
+2020-11-04;No Religioso;17
+2020-11-04;Otros;33
+2020-11-04;Religioso;9
+2020-11-05;No Religioso;12
+2020-11-05;Otros;27
+2020-11-05;Religioso;13
+2020-11-06;No Religioso;13
+2020-11-06;Otros;21
+2020-11-06;Religioso;12
+2020-11-07;No Religioso;4
+2020-11-07;Otros;7
+2020-11-07;Religioso;4
+2020-11-08;No Religioso;14
+2020-11-08;Otros;14
+2020-11-08;Religioso;5
+2020-11-09;No Religioso;5
+2020-11-09;Otros;13
+2020-11-09;Religioso;4
+2020-11-10;No Religioso;5
+2020-11-10;Otros;11
+2020-11-10;Religioso;7
+2020-11-11;No Religioso;8
+2020-11-11;Otros;9
+2020-11-11;Religioso;3
+2020-11-12;No Religioso;2
+2020-11-12;Otros;8
+2020-11-12;Religioso;4
+2020-11-13;No Religioso;6
+2020-11-13;Otros;5
+2020-11-13;Religioso;7
+2020-11-14;No Religioso;16
+2020-11-14;Otros;17
+2020-11-14;Religioso;7
+2020-11-15;No Religioso;5
+2020-11-15;Otros;3
+2020-11-15;Religioso;3
+2020-11-16;Otros;6
+2020-11-16;Religioso;1
+2020-11-17;No Religioso;3
+2020-11-17;Otros;5
+2020-11-18;No Religioso;5
+2020-11-18;Otros;5
+2020-11-18;Religioso;1
+2020-11-19;No Religioso;3
+2020-11-19;Otros;8
+2020-11-20;No Religioso;1
+2020-11-20;Otros;7
+2020-11-20;Religioso;1
+2020-11-21;No Religioso;2
+2020-11-22;No Religioso;2
+2020-11-22;Otros;2
+2020-11-23;No Religioso;1
+2020-11-23;Otros;4
+2020-11-23;Religioso;1
+2020-11-24;Otros;1
+2020-11-25;Otros;5
+2020-11-26;No Religioso;3
+2020-11-26;Religioso;2
+2020-11-27;No Religioso;1
+2020-11-27;Otros;2
+2020-11-27;Religioso;4
+2020-11-28;Otros;2
+2020-11-28;Religioso;1
+2020-11-29;Otros;1
+2020-11-29;Religioso;1
+2020-11-30;No Religioso;1
+2020-11-30;Otros;2
+2020-11-30;Religioso;1
+2020-12-01;No Religioso;1
+2020-12-01;Otros;7
+2020-12-01;Religioso;2
+2020-12-03;No Religioso;1
+2020-12-03;Otros;1
+2020-12-03;Religioso;1
+2020-12-04;Otros;2
+2020-12-05;Otros;2
+2020-12-08;Otros;1
+2020-12-09;Otros;1
+2020-12-11;No Religioso;5
+2020-12-11;Otros;5
+2020-12-11;Religioso;5
+2020-12-12;No Religioso;1
+2020-12-12;Religioso;3
+2020-12-14;Religioso;1
+2020-12-15;No Religioso;2
+2020-12-15;Religioso;5
+2020-12-16;Otros;2
+2020-12-17;Otros;1
+2020-12-18;No Religioso;1
+2020-12-18;Religioso;2
+2020-12-19;No Religioso;1
+2020-12-19;Otros;2
+2020-12-20;No Religioso;1
+2020-12-22;No Religioso;1
+2020-12-23;No Religioso;1
+2020-12-23;Otros;3
+2020-12-24;Otros;2
+2020-12-24;Religioso;1
+2020-12-25;No Religioso;1
+2020-12-25;Otros;1
+2020-12-27;No Religioso;1
+2020-12-27;Otros;8
+2020-12-27;Religioso;3
+2020-12-28;No Religioso;1
+2020-12-28;Otros;1
+2020-12-29;Religioso;2
+2020-12-30;Otros;3
+2020-12-30;Religioso;1
+2020-12-31;Otros;3
+2020-12-31;Religioso;1

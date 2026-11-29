@@ -1,0 +1,1422 @@
+datum;medio;pilger
+2025-01-02;A Pie;139
+2025-01-02;Bicicleta;5
+2025-01-02;Desconocido;15
+2025-01-03;A Pie;88
+2025-01-03;Desconocido;9
+2025-01-04;A Pie;119
+2025-01-04;Desconocido;6
+2025-01-05;A Caballo;1
+2025-01-05;A Pie;63
+2025-01-05;Bicicleta;1
+2025-01-05;Desconocido;6
+2025-01-06;A Pie;80
+2025-01-06;Desconocido;1
+2025-01-07;A Pie;64
+2025-01-07;Bicicleta;2
+2025-01-07;Desconocido;2
+2025-01-08;A Caballo;1
+2025-01-08;A Pie;60
+2025-01-08;Desconocido;6
+2025-01-09;A Pie;89
+2025-01-09;Bicicleta;1
+2025-01-09;Desconocido;5
+2025-01-10;A Pie;47
+2025-01-10;Bicicleta;1
+2025-01-10;Desconocido;2
+2025-01-11;A Pie;85
+2025-01-11;Bicicleta;1
+2025-01-11;Desconocido;1
+2025-01-12;A Pie;99
+2025-01-12;Bicicleta;7
+2025-01-13;A Pie;110
+2025-01-13;Bicicleta;1
+2025-01-13;Desconocido;1
+2025-01-14;A Pie;84
+2025-01-14;Bicicleta;2
+2025-01-14;Desconocido;5
+2025-01-15;A Pie;57
+2025-01-15;Bicicleta;1
+2025-01-16;A Pie;61
+2025-01-16;Bicicleta;3
+2025-01-16;Desconocido;2
+2025-01-17;A Pie;126
+2025-01-17;Desconocido;4
+2025-01-18;A Caballo;1
+2025-01-18;A Pie;128
+2025-01-18;Desconocido;7
+2025-01-18;Silla de Ruedas;1
+2025-01-19;A Pie;92
+2025-01-19;Desconocido;2
+2025-01-20;A Pie;93
+2025-01-20;Bicicleta;1
+2025-01-20;Desconocido;2
+2025-01-21;A Pie;73
+2025-01-21;Bicicleta;4
+2025-01-21;Desconocido;3
+2025-01-22;A Pie;77
+2025-01-22;Bicicleta;2
+2025-01-22;Desconocido;2
+2025-01-23;A Pie;74
+2025-01-23;Desconocido;3
+2025-01-24;A Pie;94
+2025-01-24;Bicicleta;3
+2025-01-24;Desconocido;3
+2025-01-25;A Pie;111
+2025-01-25;Bicicleta;1
+2025-01-25;Desconocido;7
+2025-01-26;A Pie;80
+2025-01-26;Bicicleta;3
+2025-01-26;Desconocido;5
+2025-01-27;A Caballo;1
+2025-01-27;A Pie;70
+2025-01-27;Bicicleta;2
+2025-01-27;Desconocido;6
+2025-01-28;A Pie;73
+2025-01-28;Desconocido;4
+2025-01-29;A Pie;96
+2025-01-29;Bicicleta;2
+2025-01-29;Desconocido;5
+2025-01-30;A Caballo;1
+2025-01-30;A Pie;100
+2025-01-30;Bicicleta;2
+2025-01-30;Desconocido;5
+2025-01-30;Silla de Ruedas;1
+2025-01-30;Vela;1
+2025-01-31;A Pie;190
+2025-01-31;Bicicleta;2
+2025-01-31;Desconocido;11
+2025-02-01;A Pie;89
+2025-02-01;Bicicleta;2
+2025-02-01;Desconocido;5
+2025-02-02;A Caballo;1
+2025-02-02;A Pie;90
+2025-02-02;Bicicleta;7
+2025-02-02;Desconocido;2
+2025-02-03;A Pie;54
+2025-02-03;Bicicleta;1
+2025-02-04;A Caballo;2
+2025-02-04;A Pie;70
+2025-02-04;Bicicleta;2
+2025-02-04;Desconocido;3
+2025-02-05;A Pie;63
+2025-02-05;Desconocido;4
+2025-02-06;A Pie;154
+2025-02-06;Bicicleta;3
+2025-02-06;Desconocido;3
+2025-02-07;A Pie;160
+2025-02-07;Bicicleta;1
+2025-02-07;Desconocido;8
+2025-02-08;A Pie;169
+2025-02-08;Bicicleta;3
+2025-02-08;Desconocido;7
+2025-02-09;A Caballo;1
+2025-02-09;A Pie;94
+2025-02-09;Bicicleta;3
+2025-02-09;Desconocido;3
+2025-02-10;A Pie;53
+2025-02-10;Desconocido;4
+2025-02-11;A Pie;57
+2025-02-11;Desconocido;1
+2025-02-11;Silla de Ruedas;1
+2025-02-12;A Caballo;1
+2025-02-12;A Pie;90
+2025-02-12;Bicicleta;2
+2025-02-12;Desconocido;3
+2025-02-12;Vela;1
+2025-02-13;A Pie;127
+2025-02-13;Desconocido;1
+2025-02-13;Vela;1
+2025-02-14;A Pie;144
+2025-02-14;Bicicleta;2
+2025-02-14;Desconocido;5
+2025-02-15;A Caballo;1
+2025-02-15;A Pie;154
+2025-02-15;Bicicleta;1
+2025-02-15;Desconocido;5
+2025-02-16;A Pie;115
+2025-02-16;Bicicleta;2
+2025-02-16;Desconocido;2
+2025-02-17;A Pie;88
+2025-02-17;Bicicleta;1
+2025-02-17;Desconocido;2
+2025-02-18;A Pie;87
+2025-02-18;Bicicleta;1
+2025-02-18;Desconocido;4
+2025-02-19;A Pie;99
+2025-02-19;Desconocido;4
+2025-02-20;A Pie;105
+2025-02-20;Bicicleta;3
+2025-02-20;Desconocido;7
+2025-02-21;A Pie;175
+2025-02-21;Bicicleta;2
+2025-02-21;Desconocido;4
+2025-02-21;Vela;4
+2025-02-22;A Pie;141
+2025-02-22;Bicicleta;1
+2025-02-22;Desconocido;59
+2025-02-23;A Caballo;1
+2025-02-23;A Pie;201
+2025-02-23;Bicicleta;1
+2025-02-23;Desconocido;2
+2025-02-24;A Pie;84
+2025-02-24;Bicicleta;3
+2025-02-24;Desconocido;4
+2025-02-25;A Pie;105
+2025-02-25;Bicicleta;4
+2025-02-25;Desconocido;4
+2025-02-26;A Pie;128
+2025-02-26;Bicicleta;3
+2025-02-26;Desconocido;3
+2025-02-27;A Caballo;1
+2025-02-27;A Pie;119
+2025-02-27;Bicicleta;5
+2025-02-27;Desconocido;3
+2025-02-28;A Pie;293
+2025-02-28;Bicicleta;3
+2025-02-28;Desconocido;6
+2025-03-01;A Pie;208
+2025-03-01;Bicicleta;4
+2025-03-01;Desconocido;7
+2025-03-02;A Pie;127
+2025-03-02;Bicicleta;4
+2025-03-02;Desconocido;3
+2025-03-03;A Caballo;2
+2025-03-03;A Pie;217
+2025-03-03;Bicicleta;43
+2025-03-03;Desconocido;4
+2025-03-04;A Pie;415
+2025-03-04;Bicicleta;7
+2025-03-04;Desconocido;11
+2025-03-04;Vela;1
+2025-03-05;A Pie;313
+2025-03-05;Bicicleta;2
+2025-03-05;Desconocido;6
+2025-03-06;A Pie;390
+2025-03-06;Bicicleta;5
+2025-03-06;Desconocido;8
+2025-03-07;A Pie;389
+2025-03-07;Bicicleta;8
+2025-03-07;Desconocido;7
+2025-03-08;A Pie;326
+2025-03-08;Bicicleta;5
+2025-03-08;Desconocido;10
+2025-03-09;A Pie;219
+2025-03-09;Bicicleta;7
+2025-03-09;Desconocido;8
+2025-03-10;A Pie;214
+2025-03-10;Bicicleta;2
+2025-03-10;Desconocido;13
+2025-03-10;Vela;1
+2025-03-11;A Caballo;1
+2025-03-11;A Pie;196
+2025-03-11;Bicicleta;1
+2025-03-11;Desconocido;10
+2025-03-11;Vela;1
+2025-03-12;A Pie;210
+2025-03-12;Bicicleta;2
+2025-03-12;Desconocido;8
+2025-03-13;A Pie;702
+2025-03-13;Bicicleta;4
+2025-03-13;Desconocido;13
+2025-03-13;Silla de Ruedas;1
+2025-03-14;A Caballo;1
+2025-03-14;A Pie;419
+2025-03-14;Bicicleta;7
+2025-03-14;Desconocido;5
+2025-03-15;A Caballo;2
+2025-03-15;A Pie;409
+2025-03-15;Bicicleta;5
+2025-03-15;Desconocido;6
+2025-03-16;A Pie;299
+2025-03-16;Bicicleta;13
+2025-03-16;Desconocido;6
+2025-03-17;A Pie;246
+2025-03-17;Bicicleta;2
+2025-03-17;Desconocido;5
+2025-03-17;Silla de Ruedas;1
+2025-03-18;A Caballo;2
+2025-03-18;A Pie;260
+2025-03-18;Bicicleta;7
+2025-03-18;Desconocido;9
+2025-03-19;A Caballo;1
+2025-03-19;A Pie;344
+2025-03-19;Bicicleta;10
+2025-03-19;Desconocido;10
+2025-03-20;A Pie;427
+2025-03-20;Bicicleta;6
+2025-03-20;Desconocido;23
+2025-03-21;A Caballo;1
+2025-03-21;A Pie;615
+2025-03-21;Bicicleta;8
+2025-03-21;Desconocido;28
+2025-03-22;A Pie;629
+2025-03-22;Bicicleta;4
+2025-03-22;Desconocido;17
+2025-03-22;Silla de Ruedas;10
+2025-03-23;A Pie;461
+2025-03-23;Bicicleta;6
+2025-03-23;Desconocido;13
+2025-03-24;A Pie;472
+2025-03-24;Bicicleta;3
+2025-03-24;Desconocido;8
+2025-03-25;A Pie;474
+2025-03-25;Bicicleta;13
+2025-03-25;Desconocido;8
+2025-03-26;A Caballo;5
+2025-03-26;A Pie;488
+2025-03-26;Bicicleta;12
+2025-03-26;Desconocido;19
+2025-03-27;A Pie;947
+2025-03-27;Bicicleta;5
+2025-03-27;Desconocido;29
+2025-03-28;A Pie;984
+2025-03-28;Bicicleta;19
+2025-03-28;Desconocido;24
+2025-03-28;Vela;1
+2025-03-29;A Pie;932
+2025-03-29;Bicicleta;30
+2025-03-29;Desconocido;29
+2025-03-30;A Pie;579
+2025-03-30;Bicicleta;22
+2025-03-30;Desconocido;26
+2025-03-31;A Caballo;1
+2025-03-31;A Pie;456
+2025-03-31;Bicicleta;13
+2025-03-31;Desconocido;17
+2025-04-01;A Caballo;2
+2025-04-01;A Pie;569
+2025-04-01;Bicicleta;10
+2025-04-01;Desconocido;19
+2025-04-02;A Pie;533
+2025-04-02;Bicicleta;8
+2025-04-02;Desconocido;18
+2025-04-02;Silla de Ruedas;1
+2025-04-03;A Pie;664
+2025-04-03;Bicicleta;11
+2025-04-03;Desconocido;17
+2025-04-04;A Pie;1465
+2025-04-04;Bicicleta;11
+2025-04-04;Desconocido;17
+2025-04-04;Silla de Ruedas;1
+2025-04-05;A Pie;1085
+2025-04-05;Bicicleta;24
+2025-04-05;Desconocido;21
+2025-04-06;A Pie;818
+2025-04-06;Bicicleta;14
+2025-04-06;Desconocido;25
+2025-04-06;Silla de Ruedas;1
+2025-04-07;A Caballo;1
+2025-04-07;A Pie;982
+2025-04-07;Bicicleta;15
+2025-04-07;Desconocido;26
+2025-04-08;A Caballo;1
+2025-04-08;A Pie;956
+2025-04-08;Bicicleta;41
+2025-04-08;Desconocido;22
+2025-04-09;A Pie;1370
+2025-04-09;Bicicleta;37
+2025-04-09;Desconocido;29
+2025-04-10;A Caballo;1
+2025-04-10;A Pie;1962
+2025-04-10;Bicicleta;16
+2025-04-10;Desconocido;33
+2025-04-11;A Pie;1743
+2025-04-11;Bicicleta;42
+2025-04-11;Desconocido;46
+2025-04-12;A Caballo;1
+2025-04-12;A Pie;1246
+2025-04-12;Bicicleta;38
+2025-04-12;Desconocido;57
+2025-04-13;A Caballo;1
+2025-04-13;A Pie;1252
+2025-04-13;Bicicleta;26
+2025-04-13;Desconocido;34
+2025-04-14;A Caballo;1
+2025-04-14;A Pie;1012
+2025-04-14;Bicicleta;26
+2025-04-14;Desconocido;33
+2025-04-14;Vela;1
+2025-04-15;A Pie;1416
+2025-04-15;Bicicleta;58
+2025-04-15;Desconocido;45
+2025-04-16;A Pie;2381
+2025-04-16;Bicicleta;38
+2025-04-16;Desconocido;37
+2025-04-17;A Caballo;8
+2025-04-17;A Pie;3241
+2025-04-17;Bicicleta;86
+2025-04-17;Desconocido;48
+2025-04-17;Silla de Ruedas;1
+2025-04-18;A Caballo;4
+2025-04-18;A Pie;3615
+2025-04-18;Bicicleta;86
+2025-04-18;Desconocido;81
+2025-04-19;A Caballo;23
+2025-04-19;A Pie;3260
+2025-04-19;Bicicleta;62
+2025-04-19;Desconocido;77
+2025-04-19;Silla de Ruedas;1
+2025-04-20;A Caballo;13
+2025-04-20;A Pie;2808
+2025-04-20;Bicicleta;71
+2025-04-20;Desconocido;65
+2025-04-21;A Pie;1712
+2025-04-21;Bicicleta;45
+2025-04-21;Desconocido;38
+2025-04-21;Vela;1
+2025-04-22;A Caballo;2
+2025-04-22;A Pie;1650
+2025-04-22;Bicicleta;59
+2025-04-22;Desconocido;44
+2025-04-22;Vela;1
+2025-04-23;A Caballo;1
+2025-04-23;A Pie;1577
+2025-04-23;Bicicleta;64
+2025-04-23;Desconocido;22
+2025-04-24;A Caballo;3
+2025-04-24;A Pie;1541
+2025-04-24;Bicicleta;58
+2025-04-24;Desconocido;37
+2025-04-24;Vela;1
+2025-04-25;A Caballo;1
+2025-04-25;A Pie;2307
+2025-04-25;Bicicleta;64
+2025-04-25;Desconocido;53
+2025-04-26;A Caballo;4
+2025-04-26;A Pie;2770
+2025-04-26;Bicicleta;200
+2025-04-26;Desconocido;170
+2025-04-27;A Caballo;3
+2025-04-27;A Pie;2247
+2025-04-27;Bicicleta;277
+2025-04-27;Desconocido;30
+2025-04-27;Vela;1
+2025-04-28;A Pie;421
+2025-04-28;Bicicleta;21
+2025-04-28;Desconocido;6
+2025-04-29;A Caballo;1
+2025-04-29;A Pie;2810
+2025-04-29;Bicicleta;67
+2025-04-29;Desconocido;54
+2025-04-29;Vela;2
+2025-04-30;A Caballo;4
+2025-04-30;A Pie;2279
+2025-04-30;Bicicleta;45
+2025-04-30;Desconocido;38
+2025-04-30;Silla de Ruedas;1
+2025-05-01;A Caballo;13
+2025-05-01;A Pie;2913
+2025-05-01;Bicicleta;141
+2025-05-01;Desconocido;76
+2025-05-01;Silla de Ruedas;1
+2025-05-02;A Caballo;20
+2025-05-02;A Pie;3067
+2025-05-02;Bicicleta;124
+2025-05-02;Desconocido;50
+2025-05-02;Silla de Ruedas;1
+2025-05-03;A Caballo;3
+2025-05-03;A Pie;2836
+2025-05-03;Bicicleta;426
+2025-05-03;Desconocido;51
+2025-05-04;A Caballo;6
+2025-05-04;A Pie;2898
+2025-05-04;Bicicleta;264
+2025-05-04;Desconocido;55
+2025-05-05;A Pie;2199
+2025-05-05;Bicicleta;51
+2025-05-05;Desconocido;72
+2025-05-05;Silla de Ruedas;1
+2025-05-05;Vela;1
+2025-05-06;A Caballo;1
+2025-05-06;A Pie;2033
+2025-05-06;Bicicleta;64
+2025-05-06;Desconocido;49
+2025-05-07;A Caballo;2
+2025-05-07;A Pie;1813
+2025-05-07;Bicicleta;58
+2025-05-07;Desconocido;34
+2025-05-07;Silla de Ruedas;1
+2025-05-07;Vela;2
+2025-05-08;A Caballo;4
+2025-05-08;A Pie;2205
+2025-05-08;Bicicleta;77
+2025-05-08;Desconocido;42
+2025-05-08;Silla de Ruedas;1
+2025-05-08;Vela;2
+2025-05-09;A Caballo;11
+2025-05-09;A Pie;2320
+2025-05-09;Bicicleta;126
+2025-05-09;Desconocido;56
+2025-05-09;Vela;1
+2025-05-10;A Caballo;1
+2025-05-10;A Pie;2301
+2025-05-10;Bicicleta;170
+2025-05-10;Desconocido;63
+2025-05-10;Vela;1
+2025-05-11;A Caballo;1
+2025-05-11;A Pie;2019
+2025-05-11;Bicicleta;93
+2025-05-11;Desconocido;116
+2025-05-12;A Caballo;7
+2025-05-12;A Pie;1805
+2025-05-12;Bicicleta;56
+2025-05-12;Desconocido;31
+2025-05-13;A Pie;1740
+2025-05-13;Bicicleta;97
+2025-05-13;Desconocido;43
+2025-05-13;Vela;1
+2025-05-14;A Caballo;2
+2025-05-14;A Pie;1814
+2025-05-14;Bicicleta;98
+2025-05-14;Desconocido;60
+2025-05-15;A Caballo;2
+2025-05-15;A Pie;2277
+2025-05-15;Bicicleta;83
+2025-05-15;Desconocido;71
+2025-05-15;Silla de Ruedas;1
+2025-05-16;A Caballo;2
+2025-05-16;A Pie;2644
+2025-05-16;Bicicleta;90
+2025-05-16;Desconocido;81
+2025-05-17;A Caballo;2
+2025-05-17;A Pie;2494
+2025-05-17;Bicicleta;95
+2025-05-17;Desconocido;59
+2025-05-17;Silla de Ruedas;1
+2025-05-17;Vela;1
+2025-05-18;A Caballo;4
+2025-05-18;A Pie;2117
+2025-05-18;Bicicleta;115
+2025-05-18;Desconocido;64
+2025-05-19;A Caballo;5
+2025-05-19;A Pie;1985
+2025-05-19;Bicicleta;85
+2025-05-19;Desconocido;71
+2025-05-19;Vela;1
+2025-05-20;A Pie;2089
+2025-05-20;Bicicleta;81
+2025-05-20;Desconocido;80
+2025-05-20;Silla de Ruedas;11
+2025-05-21;A Caballo;1
+2025-05-21;A Pie;1960
+2025-05-21;Bicicleta;112
+2025-05-21;Desconocido;63
+2025-05-22;A Caballo;3
+2025-05-22;A Pie;2477
+2025-05-22;Bicicleta;103
+2025-05-22;Desconocido;117
+2025-05-22;Vela;6
+2025-05-23;A Caballo;8
+2025-05-23;A Pie;2754
+2025-05-23;Bicicleta;203
+2025-05-23;Desconocido;67
+2025-05-23;Vela;1
+2025-05-24;A Caballo;13
+2025-05-24;A Pie;2587
+2025-05-24;Bicicleta;142
+2025-05-24;Desconocido;111
+2025-05-24;Silla de Ruedas;1
+2025-05-24;Vela;5
+2025-05-25;A Caballo;2
+2025-05-25;A Pie;2299
+2025-05-25;Bicicleta;128
+2025-05-25;Desconocido;68
+2025-05-25;Silla de Ruedas;1
+2025-05-25;Vela;3
+2025-05-26;A Caballo;3
+2025-05-26;A Pie;2085
+2025-05-26;Bicicleta;114
+2025-05-26;Desconocido;110
+2025-05-26;Silla de Ruedas;2
+2025-05-26;Vela;2
+2025-05-27;A Pie;2084
+2025-05-27;Bicicleta;72
+2025-05-27;Desconocido;74
+2025-05-28;A Caballo;1
+2025-05-28;A Pie;2219
+2025-05-28;Bicicleta;99
+2025-05-28;Desconocido;80
+2025-05-28;Vela;2
+2025-05-29;A Caballo;2
+2025-05-29;A Pie;2361
+2025-05-29;Bicicleta;134
+2025-05-29;Desconocido;88
+2025-05-29;Silla de Ruedas;1
+2025-05-29;Vela;2
+2025-05-30;A Caballo;2
+2025-05-30;A Pie;3184
+2025-05-30;Bicicleta;214
+2025-05-30;Desconocido;94
+2025-05-30;Silla de Ruedas;1
+2025-05-31;A Caballo;1
+2025-05-31;A Pie;2796
+2025-05-31;Bicicleta;200
+2025-05-31;Desconocido;83
+2025-05-31;Silla de Ruedas;2
+2025-06-01;A Caballo;7
+2025-06-01;A Pie;1961
+2025-06-01;Bicicleta;124
+2025-06-01;Desconocido;66
+2025-06-02;A Caballo;1
+2025-06-02;A Pie;1796
+2025-06-02;Bicicleta;113
+2025-06-02;Desconocido;104
+2025-06-02;Silla de Ruedas;1
+2025-06-02;Vela;2
+2025-06-03;A Pie;1948
+2025-06-03;Bicicleta;105
+2025-06-03;Desconocido;54
+2025-06-04;A Caballo;2
+2025-06-04;A Pie;1815
+2025-06-04;Bicicleta;74
+2025-06-04;Desconocido;68
+2025-06-05;A Caballo;10
+2025-06-05;A Pie;2061
+2025-06-05;Bicicleta;145
+2025-06-05;Desconocido;41
+2025-06-05;Silla de Ruedas;32
+2025-06-05;Vela;1
+2025-06-06;A Caballo;2
+2025-06-06;A Pie;2760
+2025-06-06;Bicicleta;133
+2025-06-06;Desconocido;83
+2025-06-06;Silla de Ruedas;2
+2025-06-07;A Caballo;4
+2025-06-07;A Pie;2638
+2025-06-07;Bicicleta;197
+2025-06-07;Desconocido;110
+2025-06-07;Vela;1
+2025-06-08;A Caballo;1
+2025-06-08;A Pie;2043
+2025-06-08;Bicicleta;148
+2025-06-08;Desconocido;68
+2025-06-08;Silla de Ruedas;2
+2025-06-09;A Caballo;1
+2025-06-09;A Pie;1753
+2025-06-09;Bicicleta;260
+2025-06-09;Desconocido;62
+2025-06-09;Silla de Ruedas;8
+2025-06-10;A Caballo;1
+2025-06-10;A Pie;2049
+2025-06-10;Bicicleta;328
+2025-06-10;Desconocido;55
+2025-06-11;A Caballo;1
+2025-06-11;A Pie;1995
+2025-06-11;Bicicleta;154
+2025-06-11;Desconocido;51
+2025-06-12;A Caballo;3
+2025-06-12;A Pie;2109
+2025-06-12;Bicicleta;127
+2025-06-12;Desconocido;78
+2025-06-12;Vela;6
+2025-06-13;A Caballo;4
+2025-06-13;A Pie;2552
+2025-06-13;Bicicleta;186
+2025-06-13;Desconocido;93
+2025-06-14;A Caballo;4
+2025-06-14;A Pie;2671
+2025-06-14;Bicicleta;161
+2025-06-14;Desconocido;57
+2025-06-14;Vela;1
+2025-06-15;A Caballo;1
+2025-06-15;A Pie;2416
+2025-06-15;Bicicleta;154
+2025-06-15;Desconocido;70
+2025-06-15;Silla de Ruedas;2
+2025-06-15;Vela;1
+2025-06-16;A Caballo;1
+2025-06-16;A Pie;2013
+2025-06-16;Bicicleta;99
+2025-06-16;Desconocido;77
+2025-06-16;Vela;1
+2025-06-17;A Caballo;2
+2025-06-17;A Pie;2203
+2025-06-17;Bicicleta;65
+2025-06-17;Desconocido;67
+2025-06-17;Silla de Ruedas;3
+2025-06-17;Vela;1
+2025-06-18;A Caballo;1
+2025-06-18;A Pie;2094
+2025-06-18;Bicicleta;153
+2025-06-18;Desconocido;60
+2025-06-18;Silla de Ruedas;1
+2025-06-19;A Caballo;1
+2025-06-19;A Pie;2548
+2025-06-19;Bicicleta;161
+2025-06-19;Desconocido;101
+2025-06-20;A Caballo;2
+2025-06-20;A Pie;3055
+2025-06-20;Bicicleta;157
+2025-06-20;Desconocido;83
+2025-06-20;Silla de Ruedas;1
+2025-06-20;Vela;1
+2025-06-21;A Caballo;20
+2025-06-21;A Pie;2630
+2025-06-21;Bicicleta;263
+2025-06-21;Desconocido;147
+2025-06-21;Silla de Ruedas;2
+2025-06-21;Vela;3
+2025-06-22;A Caballo;8
+2025-06-22;A Pie;2298
+2025-06-22;Bicicleta;194
+2025-06-22;Desconocido;84
+2025-06-23;A Caballo;9
+2025-06-23;A Pie;1858
+2025-06-23;Bicicleta;84
+2025-06-23;Desconocido;56
+2025-06-23;Vela;1
+2025-06-24;A Caballo;2
+2025-06-24;A Pie;1629
+2025-06-24;Bicicleta;88
+2025-06-24;Desconocido;42
+2025-06-24;Silla de Ruedas;1
+2025-06-24;Vela;1
+2025-06-25;A Caballo;1
+2025-06-25;A Pie;2150
+2025-06-25;Bicicleta;71
+2025-06-25;Desconocido;40
+2025-06-26;A Caballo;1
+2025-06-26;A Pie;2314
+2025-06-26;Bicicleta;76
+2025-06-26;Desconocido;117
+2025-06-26;Vela;2
+2025-06-27;A Caballo;9
+2025-06-27;A Pie;3191
+2025-06-27;Bicicleta;108
+2025-06-27;Desconocido;78
+2025-06-27;Silla de Ruedas;3
+2025-06-28;A Caballo;13
+2025-06-28;A Pie;2814
+2025-06-28;Bicicleta;126
+2025-06-28;Desconocido;67
+2025-06-29;A Caballo;5
+2025-06-29;A Pie;2231
+2025-06-29;Bicicleta;143
+2025-06-29;Desconocido;69
+2025-06-29;Silla de Ruedas;2
+2025-06-29;Vela;1
+2025-06-30;A Pie;1761
+2025-06-30;Bicicleta;85
+2025-06-30;Desconocido;57
+2025-07-01;A Caballo;1
+2025-07-01;A Pie;1558
+2025-07-01;Bicicleta;74
+2025-07-01;Desconocido;48
+2025-07-01;Vela;49
+2025-07-02;A Pie;1397
+2025-07-02;Bicicleta;56
+2025-07-02;Desconocido;30
+2025-07-03;A Caballo;2
+2025-07-03;A Pie;2007
+2025-07-03;Bicicleta;59
+2025-07-03;Desconocido;82
+2025-07-04;A Caballo;2
+2025-07-04;A Pie;2373
+2025-07-04;Bicicleta;129
+2025-07-04;Desconocido;52
+2025-07-05;A Caballo;5
+2025-07-05;A Pie;2482
+2025-07-05;Bicicleta;115
+2025-07-05;Desconocido;65
+2025-07-05;Vela;106
+2025-07-06;A Caballo;1
+2025-07-06;A Pie;2243
+2025-07-06;Bicicleta;109
+2025-07-06;Desconocido;70
+2025-07-06;Vela;2
+2025-07-07;A Caballo;12
+2025-07-07;A Pie;1954
+2025-07-07;Bicicleta;83
+2025-07-07;Desconocido;68
+2025-07-08;A Caballo;6
+2025-07-08;A Pie;2300
+2025-07-08;Bicicleta;72
+2025-07-08;Desconocido;57
+2025-07-09;A Caballo;3
+2025-07-09;A Pie;1915
+2025-07-09;Bicicleta;67
+2025-07-09;Desconocido;46
+2025-07-10;A Caballo;3
+2025-07-10;A Pie;2324
+2025-07-10;Bicicleta;75
+2025-07-10;Desconocido;105
+2025-07-10;Vela;1
+2025-07-11;A Caballo;1
+2025-07-11;A Pie;2240
+2025-07-11;Bicicleta;82
+2025-07-11;Desconocido;55
+2025-07-12;A Caballo;2
+2025-07-12;A Pie;2746
+2025-07-12;Bicicleta;80
+2025-07-12;Desconocido;71
+2025-07-12;Silla de Ruedas;2
+2025-07-13;A Caballo;1
+2025-07-13;A Pie;1827
+2025-07-13;Bicicleta;74
+2025-07-13;Desconocido;28
+2025-07-13;Vela;9
+2025-07-14;A Pie;1505
+2025-07-14;Bicicleta;73
+2025-07-14;Desconocido;27
+2025-07-15;A Pie;1377
+2025-07-15;Bicicleta;61
+2025-07-15;Desconocido;39
+2025-07-15;Silla de Ruedas;2
+2025-07-16;A Caballo;2
+2025-07-16;A Pie;1286
+2025-07-16;Bicicleta;51
+2025-07-16;Desconocido;32
+2025-07-16;Silla de Ruedas;1
+2025-07-17;A Caballo;2
+2025-07-17;A Pie;1795
+2025-07-17;Bicicleta;102
+2025-07-17;Desconocido;46
+2025-07-18;A Caballo;7
+2025-07-18;A Pie;2366
+2025-07-18;Bicicleta;83
+2025-07-18;Desconocido;39
+2025-07-18;Silla de Ruedas;5
+2025-07-19;A Pie;2173
+2025-07-19;Bicicleta;69
+2025-07-19;Desconocido;37
+2025-07-20;A Pie;1887
+2025-07-20;Bicicleta;82
+2025-07-20;Desconocido;45
+2025-07-21;A Caballo;1
+2025-07-21;A Pie;1611
+2025-07-21;Bicicleta;55
+2025-07-21;Desconocido;65
+2025-07-21;Silla de Ruedas;1
+2025-07-22;A Caballo;41
+2025-07-22;A Pie;1795
+2025-07-22;Bicicleta;63
+2025-07-22;Desconocido;53
+2025-07-22;Silla de Ruedas;1
+2025-07-23;A Caballo;1
+2025-07-23;A Pie;1911
+2025-07-23;Bicicleta;61
+2025-07-23;Desconocido;40
+2025-07-24;A Pie;2929
+2025-07-24;Bicicleta;67
+2025-07-24;Desconocido;110
+2025-07-25;A Caballo;2
+2025-07-25;A Pie;2883
+2025-07-25;Bicicleta;92
+2025-07-25;Desconocido;86
+2025-07-25;Vela;2
+2025-07-26;A Caballo;3
+2025-07-26;A Pie;2756
+2025-07-26;Bicicleta;75
+2025-07-26;Desconocido;47
+2025-07-27;A Caballo;2
+2025-07-27;A Pie;1948
+2025-07-27;Bicicleta;95
+2025-07-27;Desconocido;43
+2025-07-27;Vela;15
+2025-07-28;A Pie;1615
+2025-07-28;Bicicleta;46
+2025-07-28;Desconocido;42
+2025-07-28;Silla de Ruedas;1
+2025-07-29;A Caballo;2
+2025-07-29;A Pie;1709
+2025-07-29;Bicicleta;48
+2025-07-29;Desconocido;26
+2025-07-30;A Pie;2130
+2025-07-30;Bicicleta;57
+2025-07-30;Desconocido;33
+2025-07-30;Vela;4
+2025-07-31;A Caballo;1
+2025-07-31;A Pie;1673
+2025-07-31;Bicicleta;100
+2025-07-31;Desconocido;49
+2025-07-31;Vela;3
+2025-08-01;A Caballo;6
+2025-08-01;A Pie;2140
+2025-08-01;Bicicleta;79
+2025-08-01;Desconocido;60
+2025-08-01;Silla de Ruedas;3
+2025-08-02;A Caballo;2
+2025-08-02;A Pie;1860
+2025-08-02;Bicicleta;52
+2025-08-02;Desconocido;50
+2025-08-03;A Pie;1550
+2025-08-03;Bicicleta;65
+2025-08-03;Desconocido;57
+2025-08-03;Silla de Ruedas;1
+2025-08-03;Vela;1
+2025-08-04;A Caballo;4
+2025-08-04;A Pie;1338
+2025-08-04;Bicicleta;83
+2025-08-04;Desconocido;42
+2025-08-05;A Caballo;4
+2025-08-05;A Pie;1249
+2025-08-05;Bicicleta;62
+2025-08-05;Desconocido;23
+2025-08-05;Silla de Ruedas;1
+2025-08-06;A Caballo;3
+2025-08-06;A Pie;1820
+2025-08-06;Bicicleta;98
+2025-08-06;Desconocido;53
+2025-08-07;A Caballo;1
+2025-08-07;A Pie;2678
+2025-08-07;Bicicleta;104
+2025-08-07;Desconocido;170
+2025-08-08;A Caballo;13
+2025-08-08;A Pie;3361
+2025-08-08;Bicicleta;105
+2025-08-08;Desconocido;141
+2025-08-08;Vela;1
+2025-08-09;A Pie;3416
+2025-08-09;Bicicleta;76
+2025-08-09;Desconocido;201
+2025-08-10;A Pie;2653
+2025-08-10;Bicicleta;116
+2025-08-10;Desconocido;149
+2025-08-10;Silla de Ruedas;1
+2025-08-10;Vela;13
+2025-08-11;A Pie;2309
+2025-08-11;Bicicleta;106
+2025-08-11;Desconocido;39
+2025-08-12;A Caballo;2
+2025-08-12;A Pie;1905
+2025-08-12;Bicicleta;87
+2025-08-12;Desconocido;68
+2025-08-12;Silla de Ruedas;1
+2025-08-13;A Caballo;4
+2025-08-13;A Pie;2102
+2025-08-13;Bicicleta;102
+2025-08-13;Desconocido;59
+2025-08-14;A Caballo;2
+2025-08-14;A Pie;2426
+2025-08-14;Bicicleta;113
+2025-08-14;Desconocido;80
+2025-08-14;Silla de Ruedas;1
+2025-08-15;A Pie;2898
+2025-08-15;Bicicleta;106
+2025-08-15;Desconocido;79
+2025-08-16;A Caballo;1
+2025-08-16;A Pie;2671
+2025-08-16;Bicicleta;120
+2025-08-16;Desconocido;79
+2025-08-16;Silla de Ruedas;1
+2025-08-17;A Pie;1931
+2025-08-17;Bicicleta;163
+2025-08-17;Desconocido;78
+2025-08-18;A Pie;1802
+2025-08-18;Bicicleta;89
+2025-08-18;Desconocido;70
+2025-08-19;A Caballo;3
+2025-08-19;A Pie;1645
+2025-08-19;Bicicleta;59
+2025-08-19;Desconocido;46
+2025-08-20;A Caballo;2
+2025-08-20;A Pie;2046
+2025-08-20;Bicicleta;90
+2025-08-20;Desconocido;60
+2025-08-20;Silla de Ruedas;2
+2025-08-21;A Caballo;3
+2025-08-21;A Pie;2682
+2025-08-21;Bicicleta;103
+2025-08-21;Desconocido;94
+2025-08-22;A Caballo;10
+2025-08-22;A Pie;2967
+2025-08-22;Bicicleta;100
+2025-08-22;Desconocido;107
+2025-08-22;Silla de Ruedas;5
+2025-08-22;Vela;1
+2025-08-23;A Caballo;1
+2025-08-23;A Pie;3296
+2025-08-23;Bicicleta;135
+2025-08-23;Desconocido;79
+2025-08-24;A Caballo;1
+2025-08-24;A Pie;2806
+2025-08-24;Bicicleta;92
+2025-08-24;Desconocido;71
+2025-08-24;Silla de Ruedas;2
+2025-08-25;A Caballo;1
+2025-08-25;A Pie;1918
+2025-08-25;Bicicleta;99
+2025-08-25;Desconocido;50
+2025-08-25;Vela;1
+2025-08-26;A Pie;2202
+2025-08-26;Bicicleta;67
+2025-08-26;Desconocido;78
+2025-08-26;Silla de Ruedas;2
+2025-08-27;A Caballo;2
+2025-08-27;A Pie;2020
+2025-08-27;Bicicleta;81
+2025-08-27;Desconocido;40
+2025-08-27;Vela;1
+2025-08-28;A Pie;2457
+2025-08-28;Bicicleta;113
+2025-08-28;Desconocido;41
+2025-08-28;Silla de Ruedas;9
+2025-08-28;Vela;1
+2025-08-29;A Caballo;11
+2025-08-29;A Pie;2972
+2025-08-29;Bicicleta;113
+2025-08-29;Desconocido;84
+2025-08-30;A Caballo;11
+2025-08-30;A Pie;2904
+2025-08-30;Bicicleta;111
+2025-08-30;Desconocido;91
+2025-08-31;A Pie;1600
+2025-08-31;Bicicleta;60
+2025-08-31;Desconocido;46
+2025-08-31;Silla de Ruedas;2
+2025-09-01;A Pie;1441
+2025-09-01;Bicicleta;52
+2025-09-01;Desconocido;29
+2025-09-02;A Pie;1331
+2025-09-02;Bicicleta;61
+2025-09-02;Desconocido;38
+2025-09-03;A Caballo;3
+2025-09-03;A Pie;1591
+2025-09-03;Bicicleta;69
+2025-09-03;Desconocido;36
+2025-09-03;Silla de Ruedas;2
+2025-09-03;Vela;1
+2025-09-04;A Caballo;2
+2025-09-04;A Pie;2261
+2025-09-04;Bicicleta;69
+2025-09-04;Desconocido;56
+2025-09-05;A Caballo;2
+2025-09-05;A Pie;3397
+2025-09-05;Bicicleta;134
+2025-09-05;Desconocido;99
+2025-09-05;Silla de Ruedas;2
+2025-09-06;A Caballo;9
+2025-09-06;A Pie;3653
+2025-09-06;Bicicleta;157
+2025-09-06;Desconocido;143
+2025-09-07;A Caballo;4
+2025-09-07;A Pie;2530
+2025-09-07;Bicicleta;146
+2025-09-07;Desconocido;76
+2025-09-08;A Caballo;3
+2025-09-08;A Pie;2354
+2025-09-08;Bicicleta;88
+2025-09-08;Desconocido;111
+2025-09-08;Silla de Ruedas;1
+2025-09-09;A Caballo;1
+2025-09-09;A Pie;2056
+2025-09-09;Bicicleta;88
+2025-09-09;Desconocido;34
+2025-09-09;Silla de Ruedas;1
+2025-09-10;A Caballo;6
+2025-09-10;A Pie;1977
+2025-09-10;Bicicleta;99
+2025-09-10;Desconocido;54
+2025-09-10;Silla de Ruedas;64
+2025-09-10;Vela;1
+2025-09-11;A Caballo;7
+2025-09-11;A Pie;2372
+2025-09-11;Bicicleta;95
+2025-09-11;Desconocido;65
+2025-09-12;A Pie;3318
+2025-09-12;Bicicleta;143
+2025-09-12;Desconocido;41
+2025-09-12;Vela;1
+2025-09-13;A Caballo;1
+2025-09-13;A Pie;2963
+2025-09-13;Bicicleta;158
+2025-09-13;Desconocido;44
+2025-09-13;Vela;1
+2025-09-14;A Caballo;13
+2025-09-14;A Pie;2308
+2025-09-14;Bicicleta;134
+2025-09-14;Desconocido;58
+2025-09-14;Silla de Ruedas;1
+2025-09-15;A Pie;2204
+2025-09-15;Bicicleta;99
+2025-09-15;Desconocido;38
+2025-09-15;Vela;1
+2025-09-16;A Caballo;1
+2025-09-16;A Pie;2073
+2025-09-16;Bicicleta;96
+2025-09-16;Desconocido;32
+2025-09-17;A Caballo;4
+2025-09-17;A Pie;2011
+2025-09-17;Bicicleta;91
+2025-09-17;Desconocido;59
+2025-09-17;Silla de Ruedas;1
+2025-09-18;A Caballo;3
+2025-09-18;A Pie;2712
+2025-09-18;Bicicleta;121
+2025-09-18;Desconocido;67
+2025-09-18;Silla de Ruedas;3
+2025-09-19;A Caballo;5
+2025-09-19;A Pie;3260
+2025-09-19;Bicicleta;131
+2025-09-19;Desconocido;71
+2025-09-20;A Caballo;2
+2025-09-20;A Pie;2929
+2025-09-20;Bicicleta;140
+2025-09-20;Desconocido;50
+2025-09-20;Silla de Ruedas;12
+2025-09-21;A Caballo;7
+2025-09-21;A Pie;2745
+2025-09-21;Bicicleta;150
+2025-09-21;Desconocido;99
+2025-09-21;Silla de Ruedas;1
+2025-09-21;Vela;2
+2025-09-22;A Caballo;1
+2025-09-22;A Pie;2438
+2025-09-22;Bicicleta;94
+2025-09-22;Desconocido;63
+2025-09-23;A Caballo;2
+2025-09-23;A Pie;2357
+2025-09-23;Bicicleta;67
+2025-09-23;Desconocido;96
+2025-09-23;Vela;2
+2025-09-24;A Caballo;1
+2025-09-24;A Pie;2425
+2025-09-24;Bicicleta;105
+2025-09-24;Desconocido;45
+2025-09-24;Silla de Ruedas;4
+2025-09-25;A Pie;2915
+2025-09-25;Bicicleta;117
+2025-09-25;Desconocido;77
+2025-09-25;Silla de Ruedas;3
+2025-09-26;A Caballo;9
+2025-09-26;A Pie;3599
+2025-09-26;Bicicleta;122
+2025-09-26;Desconocido;68
+2025-09-26;Vela;1
+2025-09-27;A Caballo;4
+2025-09-27;A Pie;3740
+2025-09-27;Bicicleta;116
+2025-09-27;Desconocido;75
+2025-09-27;Vela;3
+2025-09-28;A Caballo;6
+2025-09-28;A Pie;2828
+2025-09-28;Bicicleta;141
+2025-09-28;Desconocido;53
+2025-09-28;Vela;1
+2025-09-29;A Caballo;2
+2025-09-29;A Pie;2217
+2025-09-29;Bicicleta;89
+2025-09-29;Desconocido;70
+2025-09-30;A Pie;2158
+2025-09-30;Bicicleta;90
+2025-09-30;Desconocido;51
+2025-09-30;Silla de Ruedas;1
+2025-09-30;Vela;1
+2025-10-01;A Pie;2110
+2025-10-01;Bicicleta;75
+2025-10-01;Desconocido;34
+2025-10-01;Silla de Ruedas;1
+2025-10-01;Vela;2
+2025-10-02;A Pie;2422
+2025-10-02;Bicicleta;66
+2025-10-02;Desconocido;56
+2025-10-02;Vela;1
+2025-10-03;A Caballo;2
+2025-10-03;A Pie;3500
+2025-10-03;Bicicleta;155
+2025-10-03;Desconocido;74
+2025-10-03;Silla de Ruedas;1
+2025-10-04;A Caballo;2
+2025-10-04;A Pie;2857
+2025-10-04;Bicicleta;73
+2025-10-04;Desconocido;36
+2025-10-04;Vela;2
+2025-10-05;A Caballo;13
+2025-10-05;A Pie;2599
+2025-10-05;Bicicleta;149
+2025-10-05;Desconocido;44
+2025-10-05;Silla de Ruedas;2
+2025-10-06;A Caballo;2
+2025-10-06;A Pie;2085
+2025-10-06;Bicicleta;71
+2025-10-06;Desconocido;48
+2025-10-07;A Caballo;2
+2025-10-07;A Pie;2228
+2025-10-07;Bicicleta;57
+2025-10-07;Desconocido;112
+2025-10-08;A Caballo;1
+2025-10-08;A Pie;2180
+2025-10-08;Bicicleta;79
+2025-10-08;Desconocido;133
+2025-10-09;A Caballo;2
+2025-10-09;A Pie;2131
+2025-10-09;Bicicleta;118
+2025-10-09;Desconocido;161
+2025-10-10;A Pie;2924
+2025-10-10;Bicicleta;108
+2025-10-10;Desconocido;151
+2025-10-10;Silla de Ruedas;1
+2025-10-10;Vela;1
+2025-10-11;A Caballo;5
+2025-10-11;A Pie;2793
+2025-10-11;Bicicleta;105
+2025-10-11;Desconocido;115
+2025-10-11;Vela;2
+2025-10-12;A Caballo;9
+2025-10-12;A Pie;2261
+2025-10-12;Bicicleta;89
+2025-10-12;Desconocido;173
+2025-10-12;Silla de Ruedas;1
+2025-10-13;A Caballo;10
+2025-10-13;A Pie;1694
+2025-10-13;Bicicleta;51
+2025-10-13;Desconocido;141
+2025-10-14;A Pie;1688
+2025-10-14;Bicicleta;82
+2025-10-14;Desconocido;133
+2025-10-15;A Pie;1572
+2025-10-15;Bicicleta;35
+2025-10-15;Desconocido;178
+2025-10-16;A Caballo;1
+2025-10-16;A Pie;1847
+2025-10-16;Bicicleta;54
+2025-10-16;Desconocido;103
+2025-10-16;Silla de Ruedas;1
+2025-10-16;Vela;1
+2025-10-17;A Caballo;3
+2025-10-17;A Pie;2191
+2025-10-17;Bicicleta;82
+2025-10-17;Desconocido;119
+2025-10-17;Vela;1
+2025-10-18;A Caballo;1
+2025-10-18;A Pie;2328
+2025-10-18;Bicicleta;91
+2025-10-18;Desconocido;131
+2025-10-19;A Caballo;1
+2025-10-19;A Pie;1415
+2025-10-19;Bicicleta;57
+2025-10-19;Desconocido;97
+2025-10-20;A Caballo;5
+2025-10-20;A Pie;1449
+2025-10-20;Bicicleta;40
+2025-10-20;Desconocido;150
+2025-10-21;A Pie;1226
+2025-10-21;Bicicleta;24
+2025-10-21;Desconocido;88
+2025-10-22;A Pie;1169
+2025-10-22;Bicicleta;25
+2025-10-22;Desconocido;136
+2025-10-23;A Caballo;2
+2025-10-23;A Pie;1704
+2025-10-23;Bicicleta;69
+2025-10-23;Desconocido;214
+2025-10-24;A Caballo;1
+2025-10-24;A Pie;1875
+2025-10-24;Bicicleta;46
+2025-10-24;Desconocido;116
+2025-10-24;Silla de Ruedas;1
+2025-10-25;A Caballo;2
+2025-10-25;A Pie;1659
+2025-10-25;Bicicleta;41
+2025-10-25;Desconocido;73
+2025-10-25;Vela;1
+2025-10-26;A Caballo;2
+2025-10-26;A Pie;990
+2025-10-26;Bicicleta;38
+2025-10-26;Desconocido;118
+2025-10-26;Silla de Ruedas;1
+2025-10-27;A Pie;941
+2025-10-27;Bicicleta;27
+2025-10-27;Desconocido;67
+2025-10-28;A Pie;861
+2025-10-28;Bicicleta;15
+2025-10-28;Desconocido;60
+2025-10-29;A Pie;896
+2025-10-29;Bicicleta;17
+2025-10-29;Desconocido;81
+2025-10-29;Silla de Ruedas;1
+2025-10-30;A Caballo;1
+2025-10-30;A Pie;851
+2025-10-30;Bicicleta;25
+2025-10-30;Desconocido;27
+2025-10-30;Vela;1
+2025-10-31;A Caballo;2
+2025-10-31;A Pie;1027
+2025-10-31;Bicicleta;18
+2025-10-31;Desconocido;141
+2025-11-01;A Caballo;1
+2025-11-01;A Pie;761
+2025-11-01;Bicicleta;27
+2025-11-01;Desconocido;49
+2025-11-02;A Pie;617
+2025-11-02;Bicicleta;11
+2025-11-02;Desconocido;31
+2025-11-03;A Pie;496
+2025-11-03;Bicicleta;13
+2025-11-03;Desconocido;28
+2025-11-04;A Pie;443
+2025-11-04;Bicicleta;14
+2025-11-04;Desconocido;19
+2025-11-05;A Caballo;1
+2025-11-05;A Pie;315
+2025-11-05;Bicicleta;12
+2025-11-05;Desconocido;16
+2025-11-06;A Caballo;1
+2025-11-06;A Pie;394
+2025-11-06;Bicicleta;3
+2025-11-06;Desconocido;51
+2025-11-07;A Caballo;1
+2025-11-07;A Pie;480
+2025-11-07;Bicicleta;13
+2025-11-07;Desconocido;61
+2025-11-08;A Caballo;3
+2025-11-08;A Pie;633
+2025-11-08;Bicicleta;12
+2025-11-08;Desconocido;28
+2025-11-09;A Caballo;1
+2025-11-09;A Pie;470
+2025-11-09;Bicicleta;6
+2025-11-09;Desconocido;21
+2025-11-10;A Pie;353
+2025-11-10;Bicicleta;4
+2025-11-10;Desconocido;31
+2025-11-10;Vela;1
+2025-11-11;A Pie;341
+2025-11-11;Bicicleta;15
+2025-11-11;Desconocido;31
+2025-11-12;A Pie;239
+2025-11-12;Bicicleta;2
+2025-11-12;Desconocido;28
+2025-11-13;A Caballo;2
+2025-11-13;A Pie;330
+2025-11-13;Bicicleta;3
+2025-11-13;Desconocido;31
+2025-11-14;A Caballo;1
+2025-11-14;A Pie;352
+2025-11-14;Bicicleta;15
+2025-11-14;Desconocido;29
+2025-11-15;A Pie;417
+2025-11-15;Bicicleta;2
+2025-11-15;Desconocido;29
+2025-11-16;A Caballo;1
+2025-11-16;A Pie;393
+2025-11-16;Bicicleta;11
+2025-11-16;Desconocido;24
+2025-11-17;A Pie;257
+2025-11-17;Bicicleta;2
+2025-11-17;Desconocido;26
+2025-11-18;A Caballo;1
+2025-11-18;A Pie;200
+2025-11-18;Bicicleta;4
+2025-11-18;Desconocido;15
+2025-11-19;A Caballo;1
+2025-11-19;A Pie;202
+2025-11-19;Bicicleta;17
+2025-11-19;Desconocido;12
+2025-11-20;A Pie;245
+2025-11-20;Bicicleta;7
+2025-11-20;Desconocido;18
+2025-11-21;A Pie;343
+2025-11-21;Bicicleta;4
+2025-11-21;Desconocido;8
+2025-11-22;A Caballo;1
+2025-11-22;A Pie;352
+2025-11-22;Bicicleta;17
+2025-11-22;Desconocido;15
+2025-11-23;A Caballo;1
+2025-11-23;A Pie;285
+2025-11-23;Bicicleta;7
+2025-11-23;Desconocido;27
+2025-11-24;A Pie;133
+2025-11-24;Bicicleta;7
+2025-11-24;Desconocido;18
+2025-11-25;A Pie;142
+2025-11-25;Bicicleta;3
+2025-11-25;Desconocido;11
+2025-11-26;A Pie;131
+2025-11-26;Bicicleta;2
+2025-11-26;Desconocido;15
+2025-11-27;A Pie;192
+2025-11-27;Bicicleta;2
+2025-11-27;Desconocido;11
+2025-11-28;A Pie;212
+2025-11-28;Bicicleta;5
+2025-11-28;Desconocido;21
+2025-11-29;A Pie;166
+2025-11-29;Bicicleta;3
+2025-11-29;Desconocido;61
+2025-11-30;A Pie;133
+2025-11-30;Bicicleta;3
+2025-11-30;Desconocido;17
+2025-12-01;A Caballo;1
+2025-12-01;A Pie;133
+2025-12-01;Bicicleta;1
+2025-12-01;Desconocido;10
+2025-12-02;A Pie;96
+2025-12-02;Desconocido;6
+2025-12-03;A Pie;72
+2025-12-03;Desconocido;6
+2025-12-04;A Pie;91
+2025-12-04;Desconocido;9
+2025-12-05;A Pie;125
+2025-12-05;Bicicleta;4
+2025-12-05;Desconocido;9
+2025-12-06;A Pie;108
+2025-12-06;Bicicleta;7
+2025-12-06;Desconocido;12
+2025-12-07;A Pie;154
+2025-12-07;Bicicleta;2
+2025-12-07;Desconocido;12
+2025-12-08;A Pie;136
+2025-12-08;Bicicleta;5
+2025-12-08;Desconocido;5
+2025-12-09;A Pie;112
+2025-12-09;Bicicleta;1
+2025-12-09;Desconocido;3
+2025-12-10;A Pie;88
+2025-12-10;Desconocido;6
+2025-12-11;A Pie;98
+2025-12-11;Desconocido;9
+2025-12-12;A Pie;57
+2025-12-12;Desconocido;1
+2025-12-13;A Pie;127
+2025-12-13;Bicicleta;2
+2025-12-13;Desconocido;6
+2025-12-14;A Pie;92
+2025-12-14;Bicicleta;2
+2025-12-14;Desconocido;6
+2025-12-15;A Pie;57
+2025-12-15;Desconocido;4
+2025-12-16;A Pie;90
+2025-12-16;Bicicleta;1
+2025-12-16;Desconocido;4
+2025-12-17;A Pie;48
+2025-12-17;Desconocido;1
+2025-12-18;A Pie;72
+2025-12-18;Bicicleta;2
+2025-12-18;Desconocido;4
+2025-12-19;A Pie;78
+2025-12-19;Desconocido;10
+2025-12-20;A Pie;85
+2025-12-20;Bicicleta;2
+2025-12-20;Desconocido;3
+2025-12-21;A Caballo;2
+2025-12-21;A Pie;100
+2025-12-21;Desconocido;6
+2025-12-22;A Pie;78
+2025-12-22;Desconocido;5
+2025-12-23;A Pie;86
+2025-12-23;Bicicleta;2
+2025-12-23;Desconocido;5
+2025-12-24;A Pie;66
+2025-12-24;Desconocido;3
+2025-12-26;A Pie;92
+2025-12-26;Bicicleta;3
+2025-12-26;Desconocido;2
+2025-12-27;A Pie;68
+2025-12-27;Bicicleta;1
+2025-12-27;Desconocido;3
+2025-12-28;A Caballo;1
+2025-12-28;A Pie;69
+2025-12-28;Bicicleta;7
+2025-12-28;Desconocido;1
+2025-12-29;A Pie;90
+2025-12-29;Desconocido;2
+2025-12-30;A Caballo;3
+2025-12-30;A Pie;256
+2025-12-30;Bicicleta;6
+2025-12-30;Desconocido;14
+2025-12-31;A Pie;241
+2025-12-31;Bicicleta;1
+2025-12-31;Desconocido;15
