@@ -1,0 +1,43 @@
+camino;edad;pilger
+Camino Francés;Entre 18 y 45;22412
+Camino Francés;Entre 46 y 65;20322
+Camino Francés;Mayor a 65;5140
+Camino Francés;Menor de 18;2421
+Camino Inglés;Entre 18 y 45;4494
+Camino Inglés;Entre 46 y 65;4943
+Camino Inglés;Mayor a 65;1049
+Camino Inglés;Menor de 18;494
+Camino Portugués;Entre 18 y 45;16301
+Camino Portugués;Entre 46 y 65;13565
+Camino Portugués;Mayor a 65;2610
+Camino Portugués;Menor de 18;1772
+Camino Portugués por la Costa;Entre 18 y 45;4041
+Camino Portugués por la Costa;Entre 46 y 65;2993
+Camino Portugués por la Costa;Mayor a 65;638
+Camino Portugués por la Costa;Menor de 18;270
+Camino Primitivo;Entre 18 y 45;5013
+Camino Primitivo;Entre 46 y 65;3931
+Camino Primitivo;Mayor a 65;799
+Camino Primitivo;Menor de 18;400
+Camino de Geira - Arrieros;Entre 18 y 45;1
+Camino de Invierno;Entre 18 y 45;247
+Camino de Invierno;Entre 46 y 65;506
+Camino de Invierno;Mayor a 65;154
+Camino de Invierno;Menor de 18;25
+Camino de Muros - Noia;Entre 46 y 65;3
+Camino del Norte;Entre 18 y 45;5246
+Camino del Norte;Entre 46 y 65;3143
+Camino del Norte;Mayor a 65;861
+Camino del Norte;Menor de 18;344
+Muxía - Finisterre;Entre 18 y 45;270
+Muxía - Finisterre;Entre 46 y 65;364
+Muxía - Finisterre;Mayor a 65;120
+Muxía - Finisterre;Menor de 18;54
+Otros Caminos;Entre 18 y 45;889
+Otros Caminos;Entre 46 y 65;831
+Otros Caminos;Mayor a 65;238
+Otros Caminos;Menor de 18;167
+Vía de la Plata;Entre 18 y 45;1328
+Vía de la Plata;Entre 46 y 65;1828
+Vía de la Plata;Mayor a 65;599
+Vía de la Plata;Menor de 18;291

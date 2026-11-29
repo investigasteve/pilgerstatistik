@@ -23,31 +23,13 @@
       "nr": 4,
       "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
       "status": 200,
-      "bytes": 1967,
-      "tabellen": [
-        1
-      ]
-    },
-    {
-      "nr": 5,
-      "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
-      "status": 200,
-      "bytes": 2079,
-      "tabellen": [
-        1
-      ]
-    },
-    {
-      "nr": 6,
-      "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
-      "status": 200,
       "bytes": 2880,
       "tabellen": [
         29
       ]
     },
     {
-      "nr": 7,
+      "nr": 5,
       "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
       "status": 200,
       "bytes": 3004,
@@ -57,17 +39,7 @@
       ]
     },
     {
-      "nr": 8,
-      "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
-      "status": 200,
-      "bytes": 6974,
-      "tabellen": [
-        1,
-        199
-      ]
-    },
-    {
-      "nr": 9,
+      "nr": 6,
       "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
       "status": 200,
       "bytes": 21525,
@@ -77,7 +49,17 @@
       ]
     },
     {
-      "nr": 10,
+      "nr": 7,
+      "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
+      "status": 200,
+      "bytes": 6974,
+      "tabellen": [
+        1,
+        199
+      ]
+    },
+    {
+      "nr": 8,
       "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
       "status": 200,
       "bytes": 9992,
@@ -87,7 +69,7 @@
       ]
     },
     {
-      "nr": 11,
+      "nr": 9,
       "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
       "status": 200,
       "bytes": 2285,
@@ -96,7 +78,7 @@
       ]
     },
     {
-      "nr": 12,
+      "nr": 10,
       "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
       "status": 200,
       "bytes": 1718,
@@ -105,21 +87,39 @@
       ]
     },
     {
+      "nr": 11,
+      "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
+      "status": 200,
+      "bytes": 1597,
+      "tabellen": [
+        1
+      ]
+    },
+    {
+      "nr": 12,
+      "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
+      "status": 200,
+      "bytes": 2080,
+      "tabellen": [
+        1
+      ]
+    },
+    {
       "nr": 13,
       "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
       "status": 200,
-      "bytes": 1885,
+      "bytes": 1967,
       "tabellen": [
-        5
+        1
       ]
     },
     {
       "nr": 14,
       "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
       "status": 200,
-      "bytes": 1597,
+      "bytes": 1885,
       "tabellen": [
-        1
+        5
       ]
     },
     {
@@ -174,7 +174,7 @@
       "nr": 20,
       "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
       "status": 200,
-      "bytes": 1657,
+      "bytes": 1609,
       "tabellen": [
         1
       ]
@@ -183,7 +183,7 @@
       "nr": 21,
       "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
       "status": 200,
-      "bytes": 1609,
+      "bytes": 1657,
       "tabellen": [
         1
       ]
@@ -229,27 +229,27 @@
       "nr": 26,
       "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
       "status": 200,
-      "bytes": 1772,
+      "bytes": 2692,
       "tabellen": [
-        4
+        11
       ]
     },
     {
       "nr": 27,
       "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
       "status": 200,
-      "bytes": 1918,
+      "bytes": 1811,
       "tabellen": [
-        1,
-        4
+        2
       ]
     },
     {
       "nr": 28,
       "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
       "status": 200,
-      "bytes": 1863,
+      "bytes": 1915,
       "tabellen": [
+        1,
         4
       ]
     },
@@ -257,25 +257,25 @@
       "nr": 29,
       "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
       "status": 200,
-      "bytes": 2693,
+      "bytes": 1773,
       "tabellen": [
-        11
+        4
       ]
     },
     {
       "nr": 30,
       "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/querydata?synchronous=true",
       "status": 200,
-      "bytes": 1808,
+      "bytes": 1868,
       "tabellen": [
-        2
+        4
       ]
     }
   ],
   "seiten": [
     {
       "name": "seite-1",
-      "zeichen": 6587,
+      "zeichen": 4678,
       "titel": "Microsoft Power BI"
     },
     {
