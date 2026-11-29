@@ -121,6 +121,98 @@ Otros Caminos
 Pais
 Todas
 Peregrinos por Pais
+Desplazarse hacia arriba
+Desplazarse hacia abajo
+Desplazar a la izquierda
+Desplazar a la derecha
+Selección de fila
+Pais
+Peregrinos
+ 
+%
+Seleccionar fila
+España
+218.811
+38,36%
+Seleccionar fila
+Estados Unidos
+51.740
+9,07%
+Seleccionar fila
+Italia
+44.260
+7,76%
+Seleccionar fila
+Alemania
+24.481
+4,29%
+Seleccionar fila
+Portugal
+24.407
+4,28%
+Seleccionar fila
+Reino Unido
+15.437
+2,71%
+Seleccionar fila
+México
+14.186
+2,49%
+Seleccionar fila
+Desconocido
+13.118
+2,30%
+Seleccionar fila
+Irlanda
+10.638
+1,87%
+Seleccionar fila
+Polonia
+10.631
+1,86%
+Seleccionar fila
+Francia
+10.434
+1,83%
+Seleccionar fila
+Canadá
+9.677
+1,70%
+Seleccionar fila
+Brasil
+8.519
+1,49%
+Seleccionar fila
+Australia
+8.132
+1,43%
+Seleccionar fila
+Corea
+7.429
+1,30%
+Seleccionar fila
+Holanda
+7.205
+1,26%
+Seleccionar fila
+Colombia
+6.861
+1,20%
+Seleccionar fila
+Argentina
+6.830
+1,20%
+Seleccionar fila
+Taiwán
+5.790
+1,02%
+Seleccionar fila
+China
+5.473
+0,96%
+Total
+570.384
+100,00%
 GRÁFICO
 TABLA
 Borrar todos los Filtros
@@ -304,6 +396,102 @@ Extremadura
 Procedencia
 Todas
 Peregrinos por Procedencia
+Desplazarse hacia arriba
+Desplazarse hacia abajo
+Desplazar a la izquierda
+Desplazar a la derecha
+Selección de fila
+procedencia
+Peregrinos
+ 
+%
+Seleccionar fila
+Sarria
+167.497
+29,37%
+Seleccionar fila
+Tui
+46.368
+8,13%
+Seleccionar fila
+Ferrol
+30.708
+5,38%
+Seleccionar fila
+S. Jean P. Port
+30.136
+5,28%
+Seleccionar fila
+Oporto
+30.052
+5,27%
+Seleccionar fila
+Oporto Costa
+29.060
+5,10%
+Seleccionar fila
+Vigo
+27.116
+4,75%
+Seleccionar fila
+Porto (por Tui)
+24.991
+4,38%
+Seleccionar fila
+Valença do Minho
+22.706
+3,98%
+Seleccionar fila
+Oviedo - C.P.
+14.832
+2,60%
+Seleccionar fila
+Baiona
+12.256
+2,15%
+Seleccionar fila
+Lugo - C.P.
+8.433
+1,48%
+Seleccionar fila
+León
+8.221
+1,44%
+Seleccionar fila
+Irún
+5.281
+0,93%
+Seleccionar fila
+Ponferrada
+5.258
+0,92%
+Seleccionar fila
+Ourense
+5.097
+0,89%
+Seleccionar fila
+Cebreiro
+4.892
+0,86%
+Seleccionar fila
+Porriño
+4.476
+0,78%
+Seleccionar fila
+A Guarda
+3.730
+0,65%
+Seleccionar fila
+Roncesvalles
+3.627
+0,64%
+Seleccionar fila
+Astorga
+3.343
+0,59%
+Total
+570.350
+100,00%
 TABLA
 GRÁFICO
 2026
