@@ -61,6 +61,33 @@ kenn = collections.defaultdict(dict)
 for j, n, w in con.execute("SELECT jahr, name, wert FROM kennzahlen"):
     kenn[str(j)][n] = w
 
+# Laufender Monat: Das Pilgerbüro liefert Monatswerte erst nach Monatsende. Für den Monat des jüngsten Tagesstands
+# wird der Monatswert aus dem Jahresstand (Summe seit 1.1.) abzüglich der abgeschlossenen Monate abgeleitet,
+# damit Monatsauswahl und Monatsverlauf den laufenden Monat zeigen (nur wenn davor keine Lücke ist).
+if stand:
+    Y, M = stand[:4], int(stand[5:7])
+    fehlt = str(M) not in gesamt.get(Y, {}) and M > 1 and all(str(k) in gesamt.get(Y, {}) for k in range(1, M))
+    if fehlt:
+        tag = collections.defaultdict(lambda: collections.defaultdict(int))
+        for d, n, w in con.execute("SELECT dimension, name, wert FROM tagesstand WHERE stand=?", (stand,)):
+            n = kanon(d, n)
+            if n is not None: tag[d][n] += w
+        gj = con.execute("SELECT SUM(wert) FROM tagesstand WHERE stand=? AND dimension='weg'", (stand,)).fetchone()[0]
+        sp = sum(tag['region'].values())
+        vor = {'Pilger gesamt': 0, 'Spanier': 0, 'Ausländer': 0}
+        for k in range(1, M):
+            for n in vor: vor[n] += gesamt[Y][str(k)].get(n) or 0
+        kenn[Y] = {'Pilger gesamt': gj, 'Spanier': sp, 'Ausländer': gj - sp}
+        gesamt[Y][str(M)] = {'Pilger gesamt': gj - vor['Pilger gesamt'], 'Spanier': sp - vor['Spanier'],
+                             'Ausländer': (gj - sp) - vor['Ausländer']}
+        for d in list(msum):
+            if Y not in msum[d] or d not in tag: continue
+            rest = {}
+            for n, w in tag[d].items():
+                r = w - sum(msum[d][Y].get(str(k), {}).get(n, 0) for k in range(1, M))
+                if r > 0: rest[n] = r
+            monat.setdefault(d, {}).setdefault(Y, {})[str(M)] = [[idx(d, n), w] for n, w in sorted(rest.items(), key=lambda x: -x[1])]
+
 out = {'stand': stand, 'namen': namen, 'jahr': jahr, 'monat': monat, 'gesamt': gesamt,
        'sprache_land': sprache, 'kennzahlen': kenn}
 pfad = os.path.join(DATEN, 'statistik-voll.json')
