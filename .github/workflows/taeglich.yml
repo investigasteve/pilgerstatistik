@@ -26,6 +26,8 @@ jobs:
         run: python scripts/baue_datenbank.py
       - name: Gesamtstatistik für die Seite aktualisieren
         run: python scripts/baue_vollstatistik.py
+      - name: Statistik für die Sechseck-Karte bauen
+        run: python scripts/baue_sechsecke_statistik.py
       - name: Ergebnis speichern
         if: always()
         run: |
