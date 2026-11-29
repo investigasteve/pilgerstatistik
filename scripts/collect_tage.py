@@ -150,6 +150,16 @@ def main():
             for m in ("medio", "edad", "sexo", "motivo"):
                 lauf(f"tage_{m}_{j}", [TAG, MERKMALE[m]], j, ["datum", m, "pilger"], OUT / f"tage_{m}_{j}.csv")
 
+    # Jahreswerte je Camino (Merkmale und Startorte): Vergangenheit einmalig, laufendes Jahr jede Nacht
+    for j in VERGANGENE + [JAHR]:
+        for m in ("medio", "edad", "sexo", "motivo"):
+            pf = OUT / f"jahr_camino_{m}_{j}.csv"
+            if j == JAHR or not pf.exists():
+                lauf(f"jahr_camino_{m}_{j}", [CAMINO, MERKMALE[m]], j, ["camino", m, "pilger"], pf)
+        pf = OUT / f"jahr_startort_camino_{j}.csv"
+        if j == JAHR or not pf.exists():
+            lauf(f"jahr_startort_camino_{j}", [STARTORT, CAMINO], j, ["startort", "camino", "pilger"], pf, sortiere=lambda r: (-r[-1], str(r[0])))
+
     # Wochen- und Monatssummen je Camino aus allen vorhandenen Tagesdateien
     for f in sorted(OUT.glob("tage_camino_*.csv")):
         jahr = f.stem.split("_")[-1]
