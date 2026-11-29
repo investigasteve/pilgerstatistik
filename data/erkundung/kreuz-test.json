@@ -1,0 +1,342 @@
+{
+ "datum": "2026-11-29T21:20:03.275489Z",
+ "url": "https://wabi-spain-central-a-primary-api.analysis.windows.net/public/reports/que",
+ "versuche": [
+  {
+   "name": "A startorte_nur_frances",
+   "status": 200,
+   "fehler_im_ergebnis": [],
+   "tabellen": [
+    188
+   ],
+   "kopf": [
+    "G0",
+    "M0"
+   ],
+   "anfang": [
+    [
+     "Sarria",
+     "167468L"
+    ],
+    [
+     "S. Jean P. Port",
+     "30136L"
+    ],
+    [
+     "León",
+     "8052L"
+    ],
+    [
+     "Ponferrada",
+     "5258L"
+    ],
+    [
+     "Cebreiro",
+     "4892L"
+    ],
+    [
+     "Roncesvalles",
+     "3627L"
+    ],
+    [
+     "Astorga",
+     "3338L"
+    ]
+   ],
+   "ende": [
+    [
+     "Sant Felíu de Llobregat",
+     "1L"
+    ],
+    [
+     "Villafría",
+     "1L"
+    ],
+    [
+     "Villalval",
+     "1L"
+    ],
+    [
+     "Villatuerta",
+     "1L"
+    ]
+   ]
+  },
+  {
+   "name": "B startorte_x_camino_flach",
+   "status": 200,
+   "fehler_im_ergebnis": [],
+   "tabellen": [
+    576
+   ],
+   "kopf": [
+    "G0",
+    "G1",
+    "M0"
+   ],
+   "anfang": [
+    [
+     "Sarria",
+     "Camino Francés",
+     "167468L"
+    ],
+    [
+     "Tui",
+     "Camino Portugués",
+     "46368L"
+    ],
+    [
+     "Ferrol",
+     "Camino Inglés",
+     "30708L"
+    ],
+    [
+     "S. Jean P. Port",
+     "Camino Francés",
+     "30136L"
+    ],
+    [
+     "Oporto",
+     "Camino Portugués",
+     "30052L"
+    ],
+    [
+     "Oporto Costa",
+     "Camino Portugués por la Costa",
+     "29060L"
+    ],
+    [
+     "Vigo",
+     "Camino Portugués por la Costa",
+     "27116L"
+    ]
+   ],
+   "ende": [
+    [
+     "Villafranca del Bierzo",
+     "Camino Olvidado",
+     "1L"
+    ],
+    [
+     "Villafría",
+     "Camino Francés",
+     "1L"
+    ],
+    [
+     "Villalval",
+     "Camino Francés",
+     "1L"
+    ],
+    [
+     "Villatuerta",
+     "Camino Francés",
+     "1L"
+    ]
+   ]
+  },
+  {
+   "name": "C tage_gesamt",
+   "status": 200,
+   "fehler_im_ergebnis": [],
+   "tabellen": [
+    331
+   ],
+   "kopf": [
+    "G0",
+    "M0"
+   ],
+   "anfang": [
+    [
+     1790294400000,
+     "4519L"
+    ],
+    [
+     1786147200000,
+     "4278L"
+    ],
+    [
+     1787356800000,
+     "4167L"
+    ],
+    [
+     1790899200000,
+     "4149L"
+    ],
+    [
+     1786060800000,
+     "3971L"
+    ],
+    [
+     1789084800000,
+     "3784L"
+    ],
+    [
+     1790208000000,
+     "3777L"
+    ]
+   ],
+   "ende": [
+    [
+     1768780800000,
+     "52L"
+    ],
+    [
+     1767657600000,
+     "51L"
+    ],
+    [
+     1768176000000,
+     "47L"
+    ],
+    [
+     1768348800000,
+     "45L"
+    ]
+   ]
+  },
+  {
+   "name": "D tage_x_camino",
+   "status": 200,
+   "fehler_im_ergebnis": [],
+   "tabellen": [
+    4204
+   ],
+   "kopf": [
+    "G0",
+    "G1",
+    "M0"
+   ],
+   "anfang": [
+    [
+     1790294400000,
+     "Camino Francés",
+     "2097L"
+    ],
+    [
+     1787356800000,
+     "Camino Francés",
+     "1882L"
+    ],
+    [
+     1786147200000,
+     "Camino Francés",
+     "1848L"
+    ],
+    [
+     1781827200000,
+     "Camino Francés",
+     "1786L"
+    ],
+    [
+     1786060800000,
+     "Camino Francés",
+     "1678L"
+    ],
+    [
+     1790899200000,
+     "Camino Francés",
+     "1668L"
+    ],
+    [
+     1788480000000,
+     "Camino Francés",
+     "1645L"
+    ]
+   ],
+   "ende": [
+    [
+     1795564800000,
+     "Camino de Geira - Arrieros",
+     "1L"
+    ],
+    [
+     1795651200000,
+     "Camino Sureste - Alicante",
+     "1L"
+    ],
+    [
+     1795737600000,
+     "Vía de la Plata",
+     "1L"
+    ],
+    [
+     1795737600000,
+     "Otros Caminos",
+     "1L"
+    ]
+   ]
+  },
+  {
+   "name": "E tage_x_startort_sarria",
+   "status": 200,
+   "fehler_im_ergebnis": [],
+   "tabellen": [
+    331
+   ],
+   "kopf": [
+    "G0",
+    "G1",
+    "M0"
+   ],
+   "anfang": [
+    [
+     "Sarria",
+     1787356800000,
+     "1592L"
+    ],
+    [
+     "Sarria",
+     1790294400000,
+     "1570L"
+    ],
+    [
+     "Sarria",
+     1786147200000,
+     "1484L"
+    ],
+    [
+     "Sarria",
+     1788480000000,
+     "1356L"
+    ],
+    [
+     "Sarria",
+     1775174400000,
+     "1351L"
+    ],
+    [
+     "Sarria",
+     1781827200000,
+     "1331L"
+    ],
+    [
+     "Sarria",
+     1786060800000,
+     "1331L"
+    ]
+   ],
+   "ende": [
+    [
+     "Sarria",
+     1768176000000,
+     "9L"
+    ],
+    [
+     "Sarria",
+     1770595200000,
+     "9L"
+    ],
+    [
+     "Sarria",
+     1769904000000,
+     "7L"
+    ],
+    [
+     "Sarria",
+     1770163200000,
+     "5L"
+    ]
+   ]
+  }
+ ]
+}
