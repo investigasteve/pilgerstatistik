@@ -1,36 +1,36 @@
 startort;camino;pilger
-Sarria;Camino Francés;167517
-Tui;Camino Portugués;46379
-Ferrol;Camino Inglés;30715
-S. Jean P. Port;Camino Francés;30146
-Oporto;Camino Portugués;30064
-Oporto Costa;Camino Portugués por la Costa;29064
-Vigo;Camino Portugués por la Costa;27120
-Porto (por Tui);Camino Portugués por la Costa;24997
-Valença do Minho;Camino Portugués;22712
+Sarria;Camino Francés;167542
+Tui;Camino Portugués;46386
+Ferrol;Camino Inglés;30729
+S. Jean P. Port;Camino Francés;30158
+Oporto;Camino Portugués;30072
+Oporto Costa;Camino Portugués por la Costa;29075
+Vigo;Camino Portugués por la Costa;27123
+Porto (por Tui);Camino Portugués por la Costa;25000
+Valença do Minho;Camino Portugués;22725
 Oviedo - C.P.;Camino Primitivo;14839
-Baiona;Camino Portugués por la Costa;12256
+Baiona;Camino Portugués por la Costa;12259
 Lugo - C.P.;Camino Primitivo;8434
-León;Camino Francés;8054
-Irún;Camino del Norte;5282
-Ponferrada;Camino Francés;5258
+León;Camino Francés;8055
+Irún;Camino del Norte;5285
+Ponferrada;Camino Francés;5260
 Ourense;Vía de la Plata;5097
 Cebreiro;Camino Francés;4895
 Porriño;Camino Portugués;4477
 A Guarda;Camino Portugués por la Costa;3730
-Roncesvalles;Camino Francés;3627
-Astorga;Camino Francés;3339
-Viana do Castelo;Camino Portugués por la Costa;3119
+Roncesvalles;Camino Francés;3628
+Astorga;Camino Francés;3342
+Viana do Castelo;Camino Portugués por la Costa;3120
 Caminha;Camino Portugués por la Costa;2872
-Le Puy;Camino Francés;2868
-Lisboa;Camino Portugués;2606
+Le Puy;Camino Francés;2872
+Lisboa;Camino Portugués;2607
 Vilalba;Camino del Norte;2404
 Triacastela;Camino Francés;2361
 Ponte de Lima;Camino Portugués;2326
-Pamplona;Camino Francés;2285
-Burgos;Camino Francés;2053
-Ribadeo;Camino del Norte;1852
-Ponferrada. C.Inv.;Camino de Invierno;1739
+Pamplona;Camino Francés;2288
+Burgos;Camino Francés;2054
+Ribadeo;Camino del Norte;1854
+Ponferrada. C.Inv.;Camino de Invierno;1740
 Muxia;Muxía - Finisterre;1710
 Oia;Camino Portugués por la Costa;1618
 Sevilla;Vía de la Plata;1618
@@ -41,7 +41,7 @@ Samos;Camino Francés;1309
 Bilbao;Camino del Norte;1241
 Lisboa Costa;Camino Portugués por la Costa;1116
 Baamonde;Camino del Norte;1095
-Francia - C.F.;Camino Francés;1089
+Francia - C.F.;Camino Francés;1092
 Gijón;Camino del Norte;1019
 Esposende;Camino Portugués por la Costa;991
 San Sebastián;Camino del Norte;960
@@ -51,7 +51,7 @@ Santander;Camino del Norte;876
 Monforte de Lemos;Camino de Invierno;859
 Barbadelo;Camino Francés;811
 Braga C.G.A.;Camino de Geira - Arrieros;786
-Vila do Conde;Camino Portugués por la Costa;779
+Vila do Conde;Camino Portugués por la Costa;782
 Corrubedo;Camino del Barbanza;771
 Avilés;Camino del Norte;753
 Resto Galicia;Otros Caminos;749
@@ -64,7 +64,7 @@ Hendaya;Camino del Norte;599
 Ferreiros;Camino Francés;597
 Brea;Camino Francés;590
 Nigrán;Camino Portugués por la Costa;559
-Resto Portugal;Camino Portugués;494
+Resto Portugal;Camino Portugués;495
 Logroño;Camino Francés;479
 Braga;Camino Portugués;454
 Madrid - C.F.;Camino Francés;428
@@ -80,30 +80,30 @@ Ribeira;Camino del Barbanza;283
 Zamora;Vía de la Plata;281
 Grandas de Salime - C.P.;Camino Primitivo;273
 Cadavo;Camino Primitivo;265
-Rates;Camino Portugués;261
+Rates;Camino Portugués;262
 Lourenzá;Camino del Norte;256
 Tineo - C.P.;Camino Primitivo;256
 Oviedo - C.N.;Camino del Norte;251
-Alemania;Camino Francés;236
+Gudiña;Vía de la Plata;241
+Alemania;Camino Francés;238
 Francia - C.N;Camino del Norte;232
 Salamanca;Vía de la Plata;227
 Bélgica;Camino Francés;219
+La caridad;Camino del Norte;217
 Fatima;Camino Portugués;216
-La caridad;Camino del Norte;216
 Las Herrerías de Valcarce;Camino Francés;214
-Coimbra;Camino Portugués;209
+Coimbra;Camino Portugués;210
 Puebla de Sanabria;Vía de la Plata;207
 Allariz;Vía de la Plata;206
 Chantada;Camino de Invierno;202
 Fonfría;Camino Francés;198
-Gudiña;Vía de la Plata;197
 Marinhas;Camino Portugués por la Costa;195
 Somport;Camino Francés;191
 Chaves-Portugal;Vía de la Plata;190
+Guimaraes;Camino Portugués;185
 Italia;Camino Francés;185
 Lourdes;Camino Francés;185
 Cataluña - O.C.;Otros Caminos;183
-Guimaraes;Camino Portugués;183
 Sahagún;Camino Francés;175
 Porto do Son;Camino de Muros - Noia;174
 Vilanova de Cerveira;Camino Portugués;174
@@ -113,7 +113,7 @@ Valencia;Camino Levante;170
 León;Camino de San Salvador;169
 Vegadeo;Camino del Norte;168
 Barcelona;Camino Francés;165
-Granja de Moreruela;Vía de la Plata;163
+Granja de Moreruela;Vía de la Plata;165
 Rabanal del Camino;Camino Francés;161
 Santillana del mar;Camino del Norte;158
 Xunqueira de Ambia;Vía de la Plata;156
@@ -127,9 +127,9 @@ Cádiz;Vía de la Plata;135
 Holanda;Camino Francés;132
 París;Camino Francés;132
 Biarritz;Camino del Norte;131
+C.G.A resto de Portugal;Otros Caminos;128
 Laguna de Castilla;Camino Francés;128
 Vezelay;Camino Francés;128
-C.G.A resto de Portugal;Otros Caminos;126
 Almería;Camino Mozárabe;120
 Irlanda C. Ing;Camino Inglés;120
 Foncebadón;Camino Francés;114
@@ -151,7 +151,7 @@ Alicante;Camino Sureste - Alicante;91
 Mansilla de las Mulas;Camino Francés;91
 Laza;Vía de la Plata;89
 Zaragoza;Camino Francés;88
-Polonia;Camino Francés;86
+Polonia;Camino Francés;87
 Castilla la Mancha otros;Otros Caminos;85
 Portecelo;Camino Portugués por la Costa;85
 Portugalete;Camino del Norte;85
@@ -164,7 +164,7 @@ Hospital de Orbigo;Camino Francés;79
 Soto de Luiña;Camino del Norte;79
 Verín;Vía de la Plata;77
 Ponte das Febres;Camino Portugués;75
-Suiza;Camino Francés;73
+Suiza;Camino Francés;74
 Haarlem;Camino Francés;72
 Cudillero;Camino del Norte;71
 Estella;Camino Francés;71
