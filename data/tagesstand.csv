@@ -7208,3 +7208,804 @@ stand;dimension;name;wert
 2026-12-01;weg;Otros Caminos;1748
 2026-12-01;weg;Vía Céltica;13
 2026-12-01;weg;Vía de la Plata;9340
+2026-12-03;land;Afganistán;86
+2026-12-03;land;Albania;114
+2026-12-03;land;Alemania;24503
+2026-12-03;land;Andorra;214
+2026-12-03;land;Angola;36
+2026-12-03;land;Antigua y Barbuda;6
+2026-12-03;land;Antillas Holandesas;20
+2026-12-03;land;Arabia Saudita;24
+2026-12-03;land;Argelia;39
+2026-12-03;land;Argentina;6840
+2026-12-03;land;Armenia;60
+2026-12-03;land;Aruba;12
+2026-12-03;land;Australia;8134
+2026-12-03;land;Austria;2616
+2026-12-03;land;Azerbaiyán;56
+2026-12-03;land;Bahamas;8
+2026-12-03;land;Bahrein;7
+2026-12-03;land;Bangladesh;17
+2026-12-03;land;Barbados;13
+2026-12-03;land;Belice;23
+2026-12-03;land;Bermudas;10
+2026-12-03;land;Bhután;1
+2026-12-03;land;Bielorrusia;584
+2026-12-03;land;Bolivia;175
+2026-12-03;land;Bosnia;47
+2026-12-03;land;Botswana;3
+2026-12-03;land;Brasil;8534
+2026-12-03;land;Brunei;5
+2026-12-03;land;Bulgaria;1220
+2026-12-03;land;Burkina Faso;2
+2026-12-03;land;Bélgica;3669
+2026-12-03;land;Cabo Verde;15
+2026-12-03;land;Camboya;8
+2026-12-03;land;Camerún;7
+2026-12-03;land;Canadá;9680
+2026-12-03;land;Chad;1
+2026-12-03;land;Chile;1364
+2026-12-03;land;China;5490
+2026-12-03;land;Chipre;54
+2026-12-03;land;Colombia;6867
+2026-12-03;land;Comores;3
+2026-12-03;land;Congo;16
+2026-12-03;land;Corea;7442
+2026-12-03;land;Costa Rica;924
+2026-12-03;land;Costa de Marfil;8
+2026-12-03;land;Croacia;1498
+2026-12-03;land;Cuba;239
+2026-12-03;land;Desconocido;13118
+2026-12-03;land;Dinamarca;3246
+2026-12-03;land;Djibouti;4
+2026-12-03;land;Dominica;13
+2026-12-03;land;Ecuador;910
+2026-12-03;land;Egipto;33
+2026-12-03;land;El Salvador;326
+2026-12-03;land;Emiratos Arabes Unidos;11
+2026-12-03;land;Eritrea;7
+2026-12-03;land;Eslovaquia;1979
+2026-12-03;land;Eslovenia;972
+2026-12-03;land;España;218976
+2026-12-03;land;Estados Unidos;51764
+2026-12-03;land;Estonia;463
+2026-12-03;land;Etiopía;20
+2026-12-03;land;Fiji;4
+2026-12-03;land;Filipinas;1528
+2026-12-03;land;Finlandia;867
+2026-12-03;land;Francia;10448
+2026-12-03;land;Gabón;1
+2026-12-03;land;Gambia;9
+2026-12-03;land;Georgia;52
+2026-12-03;land;Ghana;5
+2026-12-03;land;Granada;7
+2026-12-03;land;Grecia;444
+2026-12-03;land;Groenlandia;1
+2026-12-03;land;Guadalupe;4
+2026-12-03;land;Guam;14
+2026-12-03;land;Guatemala;330
+2026-12-03;land;Guayana Francesa;1
+2026-12-03;land;Guinea;2
+2026-12-03;land;Guinea - Bissau;3
+2026-12-03;land;Guinea Ecuatorial;7
+2026-12-03;land;Guyana;2
+2026-12-03;land;Haití;10
+2026-12-03;land;Holanda;7210
+2026-12-03;land;Honduras;211
+2026-12-03;land;Hong Kong;1118
+2026-12-03;land;Hungría;2577
+2026-12-03;land;I. Reunión;13
+2026-12-03;land;India;306
+2026-12-03;land;Indonesia;694
+2026-12-03;land;Irak;67
+2026-12-03;land;Irlanda;10643
+2026-12-03;land;Irán;747
+2026-12-03;land;Islandia;112
+2026-12-03;land;Islas Caimán;2
+2026-12-03;land;Islas Feroe;16
+2026-12-03;land;Islas Malvinas;2
+2026-12-03;land;Islas Marshall;1
+2026-12-03;land;Islas Vírgenes;3
+2026-12-03;land;Israel;346
+2026-12-03;land;Italia;44288
+2026-12-03;land;Jamaica;12
+2026-12-03;land;Japón;1453
+2026-12-03;land;Jersey;29
+2026-12-03;land;Jordania;7
+2026-12-03;land;Kazajistán;185
+2026-12-03;land;Kenya;25
+2026-12-03;land;Kirguistán;13
+2026-12-03;land;Kiribati;1
+2026-12-03;land;Kosovo;14
+2026-12-03;land;Kuwait;3
+2026-12-03;land;Laos;2
+2026-12-03;land;Lesotho;8
+2026-12-03;land;Letonia;716
+2026-12-03;land;Liberia;1
+2026-12-03;land;Liechtensein;16
+2026-12-03;land;Lituania;965
+2026-12-03;land;Luxemburgo;170
+2026-12-03;land;Líbano;87
+2026-12-03;land;Macedonia;37
+2026-12-03;land;Madagascar;5
+2026-12-03;land;Malasia;905
+2026-12-03;land;Malawi;1
+2026-12-03;land;Maldivas;1
+2026-12-03;land;Mali;1
+2026-12-03;land;Malta;281
+2026-12-03;land;Marruecos;125
+2026-12-03;land;Martinica;10
+2026-12-03;land;Mauricio;20
+2026-12-03;land;Mauritania;1
+2026-12-03;land;Micronesia;2
+2026-12-03;land;Moldavia;211
+2026-12-03;land;Mongolia;36
+2026-12-03;land;Montenegro;13
+2026-12-03;land;Mozambique;8
+2026-12-03;land;Myanmar;6
+2026-12-03;land;México;14193
+2026-12-03;land;Mónaco;3
+2026-12-03;land;Namibia;42
+2026-12-03;land;Nepal;16
+2026-12-03;land;Nicaragua;119
+2026-12-03;land;Nigeria;21
+2026-12-03;land;Noruega;1234
+2026-12-03;land;Nueva Caledonia;8
+2026-12-03;land;Nueva Zelanda;1596
+2026-12-03;land;Omán;1
+2026-12-03;land;Pakistán;13
+2026-12-03;land;Palestina;26
+2026-12-03;land;Panamá;282
+2026-12-03;land;Papúa - Nueva Guinea;4
+2026-12-03;land;Paraguay;346
+2026-12-03;land;Perú;922
+2026-12-03;land;Polonia;10637
+2026-12-03;land;Portugal;24465
+2026-12-03;land;Puerto Rico;1438
+2026-12-03;land;Reino Unido;15441
+2026-12-03;land;Rep. Centroafricana;1
+2026-12-03;land;Rep. Dominicana;421
+2026-12-03;land;República Checa;4420
+2026-12-03;land;Rumania;2154
+2026-12-03;land;Rusia;2377
+2026-12-03;land;Rwanda;2
+2026-12-03;land;Samoa Occidental;6
+2026-12-03;land;San Cristóbal y Nevis;5
+2026-12-03;land;San Marino;49
+2026-12-03;land;San Pedro y Miquelón;1
+2026-12-03;land;Santa Lucía;5
+2026-12-03;land;Senegal;8
+2026-12-03;land;Serbia;247
+2026-12-03;land;Seychelles;4
+2026-12-03;land;Singapur;1089
+2026-12-03;land;Siria;15
+2026-12-03;land;Somalia;1
+2026-12-03;land;Sri Lanka;25
+2026-12-03;land;Sudáfrica;1516
+2026-12-03;land;Sudán;1
+2026-12-03;land;Suecia;1455
+2026-12-03;land;Suiza;2165
+2026-12-03;land;Surinam;2
+2026-12-03;land;Swazilandia;4
+2026-12-03;land;Tailandia;55
+2026-12-03;land;Taiwán;5792
+2026-12-03;land;Tanzania;6
+2026-12-03;land;Tayikistán;1
+2026-12-03;land;Timor Oriental;1
+2026-12-03;land;Togo;5
+2026-12-03;land;Tonga;1
+2026-12-03;land;Trinidad y Tobago;33
+2026-12-03;land;Turquía;326
+2026-12-03;land;Túnez;19
+2026-12-03;land;Ucrania;4570
+2026-12-03;land;Uganda;7
+2026-12-03;land;Urbekistán;12
+2026-12-03;land;Uruguay;1262
+2026-12-03;land;Vaticano;4
+2026-12-03;land;Venezuela;1896
+2026-12-03;land;Vietnam;52
+2026-12-03;land;Zaire;4
+2026-12-03;land;Zambia;6
+2026-12-03;land;Zimbabwe;15
+2026-12-03;motiv;Desconocido;41077
+2026-12-03;motiv;No Religioso;102695
+2026-12-03;motiv;Otros;174649
+2026-12-03;motiv;Religioso;252427
+2026-12-03;region;Andalucia;50388
+2026-12-03;region;Aragon;4162
+2026-12-03;region;Asturias;3009
+2026-12-03;region;Baleares;3943
+2026-12-03;region;Canarias;11086
+2026-12-03;region;Cantabria;1455
+2026-12-03;region;Castilla La Mancha;13404
+2026-12-03;region;Castilla León;9452
+2026-12-03;region;Cataluña;21003
+2026-12-03;region;Ceuta;324
+2026-12-03;region;Comunidad Valenciana;26347
+2026-12-03;region;Extremadura;6800
+2026-12-03;region;Galicia;12373
+2026-12-03;region;La Rioja;855
+2026-12-03;region;Madrid;39058
+2026-12-03;region;Melilla;264
+2026-12-03;region;Murcia;7739
+2026-12-03;region;Navarra;1358
+2026-12-03;region;País Vasco;4922
+2026-12-03;region;Residentes Extranjero;416
+2026-12-03;region;Sin autonomía;618
+2026-12-03;startort;A Alberguería;8
+2026-12-03;startort;A Barxa;3
+2026-12-03;startort;A Canda;7
+2026-12-03;startort;A Coruña;717
+2026-12-03;startort;A Degolada;14
+2026-12-03;startort;A Fontaneira;11
+2026-12-03;startort;A Guarda;3730
+2026-12-03;startort;A Lastra;19
+2026-12-03;startort;A Noia;4
+2026-12-03;startort;A Pobra de Burón;1
+2026-12-03;startort;A Rúa;28
+2026-12-03;startort;A barciela;2
+2026-12-03;startort;A calle;8
+2026-12-03;startort;A ponte;9
+2026-12-03;startort;A porbra do Brollon;14
+2026-12-03;startort;ARCOS DE VALDEVEZ.;1
+2026-12-03;startort;ARNOIA.;1
+2026-12-03;startort;Aachen- Aquisgrán;29
+2026-12-03;startort;Abadin;410
+2026-12-03;startort;Abla;2
+2026-12-03;startort;Abres;3
+2026-12-03;startort;Aguiada;4
+2026-12-03;startort;Aguila del campo;1
+2026-12-03;startort;Agés;9
+2026-12-03;startort;Alcalá la Real;3
+2026-12-03;startort;Alcuéscar;1
+2026-12-03;startort;Alcácer do Sal;10
+2026-12-03;startort;Aldeanueva del Camino;3
+2026-12-03;startort;Alemania;238
+2026-12-03;startort;Alemania. O.C.;96
+2026-12-03;startort;Alicante;92
+2026-12-03;startort;Allariz;206
+2026-12-03;startort;Almadén de la Plata;1
+2026-12-03;startort;Almería;120
+2026-12-03;startort;Alto do Acevo (por Pobra de Burón);16
+2026-12-03;startort;Alto do Acevo (por San Xoán de Padrón );37
+2026-12-03;startort;Ambasmestas;34
+2026-12-03;startort;Ameixoeira C.G.A;19
+2026-12-03;startort;Amsterdam;58
+2026-12-03;startort;Andorra;18
+2026-12-03;startort;Antequera;2
+2026-12-03;startort;Aragón;64
+2026-12-03;startort;Arles;146
+2026-12-03;startort;Arrés;1
+2026-12-03;startort;Artieda;1
+2026-12-03;startort;Astorga;3347
+2026-12-03;startort;Asturianos;12
+2026-12-03;startort;Atapuerca;3
+2026-12-03;startort;Australia;69
+2026-12-03;startort;Austria;30
+2026-12-03;startort;Aveiro;40
+2026-12-03;startort;Avilés;753
+2026-12-03;startort;Azofra;1
+2026-12-03;startort;Azoreira C.G.A;4
+2026-12-03;startort;Baamonde;1095
+2026-12-03;startort;Badajoz;2
+2026-12-03;startort;Baena;1
+2026-12-03;startort;Baiona;12259
+2026-12-03;startort;Barbadelo;811
+2026-12-03;startort;Barcelona;166
+2026-12-03;startort;Barcelos;1521
+2026-12-03;startort;Barreiros;2
+2026-12-03;startort;Batalha;1
+2026-12-03;startort;Bayonne;731
+2026-12-03;startort;Baños de Montemayor;5
+2026-12-03;startort;Belesar;3
+2026-12-03;startort;Belorado;30
+2026-12-03;startort;Benavente;27
+2026-12-03;startort;Bercianos del Real Camino;5
+2026-12-03;startort;Berducedo;66
+2026-12-03;startort;Berán C.G.A;17
+2026-12-03;startort;Betanzos;8
+2026-12-03;startort;Betharram;4
+2026-12-03;startort;Bexo;1
+2026-12-03;startort;Biarritz;131
+2026-12-03;startort;Biduedo (por Samos);1
+2026-12-03;startort;Biduedo (por San XII);1
+2026-12-03;startort;Bilbao;1339
+2026-12-03;startort;Boadilla del Camino;7
+2026-12-03;startort;Boiro;4
+2026-12-03;startort;Borres;33
+2026-12-03;startort;Braga;482
+2026-12-03;startort;Braga C.G.A.;807
+2026-12-03;startort;Brea;590
+2026-12-03;startort;Brujas;5
+2026-12-03;startort;Bulgaria;7
+2026-12-03;startort;Burdeos;44
+2026-12-03;startort;Burgos;2054
+2026-12-03;startort;Burguete;6
+2026-12-03;startort;Burlada;2
+2026-12-03;startort;Bustio;2
+2026-12-03;startort;Bélgica;219
+2026-12-03;startort;C.G.A resto de Portugal;128
+2026-12-03;startort;Cabo de Creus;4
+2026-12-03;startort;Cabo de Cruz;1
+2026-12-03;startort;Cacabelos;98
+2026-12-03;startort;Cadavelo;68
+2026-12-03;startort;Cadavo;265
+2026-12-03;startort;Caión;5
+2026-12-03;startort;Calzada de Béjar;6
+2026-12-03;startort;Calzada de Valdunciel;1
+2026-12-03;startort;Calzadilla de la Cueza;3
+2026-12-03;startort;Caminha;2872
+2026-12-03;startort;Campo;1
+2026-12-03;startort;Campo do Gerês C.G.A;25
+2026-12-03;startort;Campobecerros;3
+2026-12-03;startort;Camponaraya;25
+2026-12-03;startort;Canfranc;24
+2026-12-03;startort;Carballido;2
+2026-12-03;startort;Carcaboso;13
+2026-12-03;startort;Cardeñuela-Ríopico;1
+2026-12-03;startort;Carral;1
+2026-12-03;startort;Carreira;50
+2026-12-03;startort;Carrión de los Condes;79
+2026-12-03;startort;Casar de Cáceres;2
+2026-12-03;startort;Cast. la Mancha - C.F.;15
+2026-12-03;startort;Castiblanco de los Arroyos;1
+2026-12-03;startort;Castilla La Mancha VP;11
+2026-12-03;startort;Castilla la Mancha otros;85
+2026-12-03;startort;Castiñeiras;1
+2026-12-03;startort;Castro Leboreiro C.G.A;21
+2026-12-03;startort;Castro Urdiales;63
+2026-12-03;startort;Castrojeriz;32
+2026-12-03;startort;Castroverde;328
+2026-12-03;startort;Cataluña - C.F.;26
+2026-12-03;startort;Cataluña - O.C.;183
+2026-12-03;startort;Catedral de Palma;1
+2026-12-03;startort;Cathedral Basilica of St Augustine;28
+2026-12-03;startort;Cañaveral;5
+2026-12-03;startort;Cebreiro;4895
+2026-12-03;startort;Chantada;202
+2026-12-03;startort;Chaves-Portugal;190
+2026-12-03;startort;Citierna;3
+2026-12-03;startort;Coimbra;210
+2026-12-03;startort;Coimbra Costa;139
+2026-12-03;startort;Colombres;20
+2026-12-03;startort;Colonia;32
+2026-12-03;startort;Columbrianos;3
+2026-12-03;startort;Com. Valenciana - C.F.;45
+2026-12-03;startort;Com. Valenciana - O.C.;53
+2026-12-03;startort;Comillas;26
+2026-12-03;startort;Compostilla;4
+2026-12-03;startort;Congosto;1
+2026-12-03;startort;Corrubedo;771
+2026-12-03;startort;Cortegada C.G.A;14
+2026-12-03;startort;Coruxo;51
+2026-12-03;startort;Covelo;1
+2026-12-03;startort;Cruz de Ferro;137
+2026-12-03;startort;Cudillero;71
+2026-12-03;startort;Cáceres;36
+2026-12-03;startort;Cádiz;135
+2026-12-03;startort;Córdoba;11
+2026-12-03;startort;Dax;22
+2026-12-03;startort;Dean grande;1
+2026-12-03;startort;Deba;21
+2026-12-03;startort;Dinamarca;11
+2026-12-03;startort;Dortmund;13
+2026-12-03;startort;ENTRIMO.;3
+2026-12-03;startort;Egipto;2
+2026-12-03;startort;El Acebo;51
+2026-12-03;startort;El Carrascalejo;1
+2026-12-03;startort;El Cubo de la Tierra del Vino;4
+2026-12-03;startort;El Escamplero;4
+2026-12-03;startort;El Ganso;1
+2026-12-03;startort;El burgo Ranero;8
+2026-12-03;startort;Encinas Reales;1
+2026-12-03;startort;Entrimo C.G.A.;2
+2026-12-03;startort;Eslovaquia;5
+2026-12-03;startort;Espinosa de los monteros;3
+2026-12-03;startort;Espinosa del Camino;3
+2026-12-03;startort;Esposende;991
+2026-12-03;startort;Estella;71
+2026-12-03;startort;Faramontanos de Tábara;1
+2026-12-03;startort;Faro;104
+2026-12-03;startort;Fasgar;5
+2026-12-03;startort;Fatima;216
+2026-12-03;startort;Fazouro;9
+2026-12-03;startort;Feces;1
+2026-12-03;startort;Fene;16
+2026-12-03;startort;Ferreira;3
+2026-12-03;startort;Ferreiros;597
+2026-12-03;startort;Ferrol;30736
+2026-12-03;startort;Finisterra;933
+2026-12-03;startort;Finlandia;2
+2026-12-03;startort;Foncebadón;114
+2026-12-03;startort;Fonfría;198
+2026-12-03;startort;Fonfría (por Pobra de Burón);3
+2026-12-03;startort;Fonfría (por San Xoán de Padrón );3
+2026-12-03;startort;Fonsagrada - C.P.;744
+2026-12-03;startort;Francia - C.F.;1092
+2026-12-03;startort;Francia - C.N;232
+2026-12-03;startort;Frómista;103
+2026-12-03;startort;Fuente de Cantos;1
+2026-12-03;startort;Fuenterroble de Salvatierra;2
+2026-12-03;startort;Galisteo;14
+2026-12-03;startort;Gernika-Lumo;7
+2026-12-03;startort;Gerês C.G.A.;1
+2026-12-03;startort;Gijón;1019
+2026-12-03;startort;Ginebra;35
+2026-12-03;startort;Giuadix;7
+2026-12-03;startort;Golegã;15
+2026-12-03;startort;Gondan;13
+2026-12-03;startort;Grado;84
+2026-12-03;startort;Granada;29
+2026-12-03;startort;Grandas de Salime - C.P.;273
+2026-12-03;startort;Granja de Moreruela;165
+2026-12-03;startort;Grañón;1
+2026-12-03;startort;Grândola;2
+2026-12-03;startort;Grecia;3
+2026-12-03;startort;Grândola;3
+2026-12-03;startort;Gudiña;241
+2026-12-03;startort;Guemes;5
+2026-12-03;startort;Guillena;5
+2026-12-03;startort;Guimaraes;185
+2026-12-03;startort;Gándara;2
+2026-12-03;startort;Haarlem;72
+2026-12-03;startort;Hendaya;599
+2026-12-03;startort;Hinojosa del Duque;1
+2026-12-03;startort;Holanda;132
+2026-12-03;startort;Hontanas;5
+2026-12-03;startort;Hornillos del Camino;6
+2026-12-03;startort;Hospital;4
+2026-12-03;startort;Hospital da Condesa (por Samos);3
+2026-12-03;startort;Hospital da Condesa (por San XII);5
+2026-12-03;startort;Hospital de Montouto;2
+2026-12-03;startort;Hospital de Orbigo;79
+2026-12-03;startort;Huelva;8
+2026-12-03;startort;Hungría;12
+2026-12-03;startort;Igueña;1
+2026-12-03;startort;Inglaterra C.F.;1
+2026-12-03;startort;Irlanda C. Ing;120
+2026-12-03;startort;Irlanda C.F.;19
+2026-12-03;startort;Irún;5285
+2026-12-03;startort;Italia;185
+2026-12-03;startort;Jaca;63
+2026-12-03;startort;Jaén;14
+2026-12-03;startort;Jerusalem;3
+2026-12-03;startort;Konstanz;14
+2026-12-03;startort;La Bañeza;6
+2026-12-03;startort;La Faba;63
+2026-12-03;startort;La Mesa;18
+2026-12-03;startort;La Portela de Valcarce;12
+2026-12-03;startort;La Rioja;31
+2026-12-03;startort;La Robla;7
+2026-12-03;startort;La caridad;217
+2026-12-03;startort;La casquita;4
+2026-12-03;startort;La virgen del Camino;29
+2026-12-03;startort;Labruge;317
+2026-12-03;startort;Lagos;34
+2026-12-03;startort;Laguna de Castilla;128
+2026-12-03;startort;Lalín;6
+2026-12-03;startort;Laredo;63
+2026-12-03;startort;Las Herrerías de Valcarce;214
+2026-12-03;startort;Las Médulas;22
+2026-12-03;startort;Laza;89
+2026-12-03;startort;Le Puy;2872
+2026-12-03;startort;Leiria;4
+2026-12-03;startort;Leyre;1
+2026-12-03;startort;Lezama;2
+2026-12-03;startort;León;8227
+2026-12-03;startort;Lires;33
+2026-12-03;startort;Lisboa;2612
+2026-12-03;startort;Lisboa Costa;1116
+2026-12-03;startort;Liñares (por Samos);9
+2026-12-03;startort;Liñares (por San XII);11
+2026-12-03;startort;Llanes;172
+2026-12-03;startort;Lluc;5
+2026-12-03;startort;Lobios;1
+2026-12-03;startort;Lobios C.G.A;2
+2026-12-03;startort;Logroño;480
+2026-12-03;startort;Lorca;4
+2026-12-03;startort;Los Arcos;18
+2026-12-03;startort;Los Santos de Maimona;1
+2026-12-03;startort;Lourdes;185
+2026-12-03;startort;Lourenzá;256
+2026-12-03;startort;Luarca;417
+2026-12-03;startort;Lubián;23
+2026-12-03;startort;Lucena;1
+2026-12-03;startort;Lugo - C.P.;8434
+2026-12-03;startort;Luxemburgo;3
+2026-12-03;startort;Lédigos;2
+2026-12-03;startort;MELGAÇO.;3
+2026-12-03;startort;MONÇAO.;3
+2026-12-03;startort;Madrid;339
+2026-12-03;startort;Madrid - C.F.;428
+2026-12-03;startort;Madrid - V.P.;38
+2026-12-03;startort;Malaga;64
+2026-12-03;startort;Malpica;4
+2026-12-03;startort;Manjarín;16
+2026-12-03;startort;Mansilla de las Mulas;91
+2026-12-03;startort;Marinhas;195
+2026-12-03;startort;Markina-Xemein;7
+2026-12-03;startort;Martos;2
+2026-12-03;startort;Medellín;1
+2026-12-03;startort;Mera (Ortigueira);1
+2026-12-03;startort;Mierchamps;1
+2026-12-03;startort;Miño;1
+2026-12-03;startort;Molinaseca;93
+2026-12-03;startort;Mombuey;10
+2026-12-03;startort;Mondoñedo;671
+2026-12-03;startort;Monesterio;3
+2026-12-03;startort;Monforte de Lemos;859
+2026-12-03;startort;Monreal;3
+2026-12-03;startort;Mont st. Michel;33
+2026-12-03;startort;Montamarta;1
+2026-12-03;startort;Monterrey;1
+2026-12-03;startort;Monterrubio de la Serena;1
+2026-12-03;startort;Montserrat;31
+2026-12-03;startort;Morgade;140
+2026-12-03;startort;Murcia;21
+2026-12-03;startort;Murias de Rechivaldo;18
+2026-12-03;startort;Muros;671
+2026-12-03;startort;Muros de nalon;152
+2026-12-03;startort;Muruzábal;1
+2026-12-03;startort;Muxia;1715
+2026-12-03;startort;Muxía;1
+2026-12-03;startort;Mérida;79
+2026-12-03;startort;Naron;55
+2026-12-03;startort;Navarra;43
+2026-12-03;startort;Navarrete;8
+2026-12-03;startort;Neda;58
+2026-12-03;startort;Nigrán;559
+2026-12-03;startort;Nocedo;4
+2026-12-03;startort;Noruega;3
+2026-12-03;startort;Nájera;34
+2026-12-03;startort;O Barco de Valdeorras;25
+2026-12-03;startort;O burgo;1
+2026-12-03;startort;Oia;1618
+2026-12-03;startort;Oostkapelle;4
+2026-12-03;startort;Oporto;30082
+2026-12-03;startort;Oporto Costa;29081
+2026-12-03;startort;Orbaneja-Ríopico;1
+2026-12-03;startort;Orisson;8
+2026-12-03;startort;Ortigueira;1
+2026-12-03;startort;Otero de Sanabria;6
+2026-12-03;startort;Otur;12
+2026-12-03;startort;Ourense;5100
+2026-12-03;startort;Oviedo;10
+2026-12-03;startort;Oviedo - C.N.;251
+2026-12-03;startort;Oviedo - C.P.;14843
+2026-12-03;startort;Padornelo;97
+2026-12-03;startort;Padornelo (por Samos);5
+2026-12-03;startort;Padornelo (por San Xil);3
+2026-12-03;startort;Pajares;1
+2026-12-03;startort;Palacios de Sanabria;1
+2026-12-03;startort;Palmeira;57
+2026-12-03;startort;Pamplona;2292
+2026-12-03;startort;Pandorado;1
+2026-12-03;startort;Paradanova (por Pobra de Burón);1
+2026-12-03;startort;Paradavella;26
+2026-12-03;startort;París;132
+2026-12-03;startort;Pascais (por Samos);3
+2026-12-03;startort;Pastoriza;3
+2026-12-03;startort;Pereiras;3
+2026-12-03;startort;Pereje;5
+2026-12-03;startort;Pobeña;16
+2026-12-03;startort;Pola de Allande;82
+2026-12-03;startort;Pola de siero;27
+2026-12-03;startort;Polonia;87
+2026-12-03;startort;Ponferrada;5262
+2026-12-03;startort;Ponferrada. C.Inv.;1742
+2026-12-03;startort;Ponte das Febres;75
+2026-12-03;startort;Ponte de Lima;2326
+2026-12-03;startort;Ponte de sa;3
+2026-12-03;startort;Ponte do Porto;3
+2026-12-03;startort;Ponte do Porto (Mañón);3
+2026-12-03;startort;Pontedeume;7
+2026-12-03;startort;Pontepedra;16
+2026-12-03;startort;Porriño;4477
+2026-12-03;startort;Portecelo;85
+2026-12-03;startort;Portela do Homem C.G.A;3
+2026-12-03;startort;Portimão;99
+2026-12-03;startort;Portimão;24
+2026-12-03;startort;Porto (por Tui);25004
+2026-12-03;startort;Porto Camba;1
+2026-12-03;startort;Porto do Cabo (Cedeira);25
+2026-12-03;startort;Porto do Son;174
+2026-12-03;startort;Portugalete;85
+2026-12-03;startort;Povoa de Varzim;1323
+2026-12-03;startort;Priesca;2
+2026-12-03;startort;Puebla de Sanabria;207
+2026-12-03;startort;Puente Villarente;7
+2026-12-03;startort;Puente de Domingo Flórez;3
+2026-12-03;startort;Puente la Reina;68
+2026-12-03;startort;Puerto de Béjar;4
+2026-12-03;startort;Puerto del Acebo;2
+2026-12-03;startort;Quiroga;51
+2026-12-03;startort;R. Castilla León C.Inv;14
+2026-12-03;startort;R.Pais Vasco C.F.;31
+2026-12-03;startort;RESTO DE PORTUGAL C.G.A;25
+2026-12-03;startort;RIBADAVIA.;7
+2026-12-03;startort;Rabanal del Camino;161
+2026-12-03;startort;Ramallosa;399
+2026-12-03;startort;Rates;262
+2026-12-03;startort;Realejo Alto;44
+2026-12-03;startort;Rebordondo;1
+2026-12-03;startort;Reino Unido C.F.;8
+2026-12-03;startort;Reino Unido C.Ing;98
+2026-12-03;startort;Reliegos;5
+2026-12-03;startort;Republica Checa;21
+2026-12-03;startort;Requejo de Sanabria;4
+2026-12-03;startort;Resto Andalucia;3
+2026-12-03;startort;Resto Asturias - C.N;50
+2026-12-03;startort;Resto Asturias - C.P.;10
+2026-12-03;startort;Resto C. León;26
+2026-12-03;startort;Resto C. León - V.P.;17
+2026-12-03;startort;Resto C. León C.F.;14
+2026-12-03;startort;Resto Cantabria;5
+2026-12-03;startort;Resto Europa;63
+2026-12-03;startort;Resto Europa C. Ing.;10
+2026-12-03;startort;Resto Galicia;752
+2026-12-03;startort;Resto País Vasco - C.N.;7
+2026-12-03;startort;Resto Portugal;495
+2026-12-03;startort;Resto de Andalucia;34
+2026-12-03;startort;Resto de Europa;83
+2026-12-03;startort;Resto de Extremadura;3
+2026-12-03;startort;Resto de Galicia;927
+2026-12-03;startort;Resto de Portugal;380
+2026-12-03;startort;Resto de Portugal C.M.R.;1
+2026-12-03;startort;Ribadavia C.G.A;8
+2026-12-03;startort;Ribadeo;1854
+2026-12-03;startort;Ribadeo C. del Mar;170
+2026-12-03;startort;Ribadesella;96
+2026-12-03;startort;Ribeira;283
+2026-12-03;startort;Riego de Ambrós;3
+2026-12-03;startort;Rioja;2
+2026-12-03;startort;Rionegro del Puente;2
+2026-12-03;startort;Roermond;19
+2026-12-03;startort;Roma;20
+2026-12-03;startort;Roncesvalles;3628
+2026-12-03;startort;Rubiães;318
+2026-12-03;startort;Ruesta;1
+2026-12-03;startort;Ruitelán;11
+2026-12-03;startort;Rusia;2
+2026-12-03;startort;Rábade;3
+2026-12-03;startort;S. Jean P. Port;30169
+2026-12-03;startort;SISTELO.;1
+2026-12-03;startort;Sahagún;175
+2026-12-03;startort;Saint Palais;29
+2026-12-03;startort;Salamanca;227
+2026-12-03;startort;Salas;99
+2026-12-03;startort;Samos;1309
+2026-12-03;startort;San Andrés de Teixido;3
+2026-12-03;startort;San Ciprián (Cervo);1
+2026-12-03;startort;San Juan de Ortega;70
+2026-12-03;startort;San Pedro da Torre;4
+2026-12-03;startort;San Pedro de Mérida;1
+2026-12-03;startort;San Sebastián;961
+2026-12-03;startort;San Vicente de la Barquera;70
+2026-12-03;startort;San XII;10
+2026-12-03;startort;San martín del Camino;24
+2026-12-03;startort;San miguel del Camino;1
+2026-12-03;startort;Sandiás;7
+2026-12-03;startort;Sangüesa;7
+2026-12-03;startort;Sant Felíu de Llobregat;1
+2026-12-03;startort;Santa Catalina de Somoza;6
+2026-12-03;startort;Santa Cruz;6
+2026-12-03;startort;Santa Marta de Tara;9
+2026-12-03;startort;Santa María de Gondar;6
+2026-12-03;startort;Santander;876
+2026-12-03;startort;Santarém;53
+2026-12-03;startort;Santillana del mar;158
+2026-12-03;startort;Santiponce;3
+2026-12-03;startort;Sarandos;2
+2026-12-03;startort;Sarria;167581
+2026-12-03;startort;Setúbal;2
+2026-12-03;startort;Sevilla;1677
+2026-12-03;startort;Sigueiro;1
+2026-12-03;startort;Silleiro;1
+2026-12-03;startort;Sintra;3
+2026-12-03;startort;Sobradelo;2
+2026-12-03;startort;Somport;192
+2026-12-03;startort;Soto de Luiña;79
+2026-12-03;startort;St Pauls Catholic Church;4
+2026-12-03;startort;Sta Maria;1
+2026-12-03;startort;Sto. Domingo de la Calzada;110
+2026-12-03;startort;Suecia;10
+2026-12-03;startort;Suiza;74
+2026-12-03;startort;Tapia de Casariego;53
+2026-12-03;startort;Tavira;4
+2026-12-03;startort;Terradillos de los Templarios;4
+2026-12-03;startort;Terras de Bouro C.G.A;1
+2026-12-03;startort;Tineo - C.P.;256
+2026-12-03;startort;Tomar;97
+2026-12-03;startort;Tosantos;3
+2026-12-03;startort;Toulouse;46
+2026-12-03;startort;Tours;61
+2026-12-03;startort;Trabada;3
+2026-12-03;startort;Trabadelo;43
+2026-12-03;startort;Triacastela;2361
+2026-12-03;startort;Trobajo del Camino;3
+2026-12-03;startort;Tui;46394
+2026-12-03;startort;Tábara;28
+2026-12-03;startort;Unquera;21
+2026-12-03;startort;Uterga;3
+2026-12-03;startort;Valcarlos;21
+2026-12-03;startort;Valencia;170
+2026-12-03;startort;Valencia O.C.;37
+2026-12-03;startort;Valença do Minho;22733
+2026-12-03;startort;Valladolid;38
+2026-12-03;startort;Valverde de Valdelacasa;1
+2026-12-03;startort;Valverde de la Virgen;5
+2026-12-03;startort;Vega de Valcarce;61
+2026-12-03;startort;Vegadeo;168
+2026-12-03;startort;Verín;77
+2026-12-03;startort;Vezelay;128
+2026-12-03;startort;Viana;14
+2026-12-03;startort;Viana do Castelo;3120
+2026-12-03;startort;Viena;4
+2026-12-03;startort;Vigo;27127
+2026-12-03;startort;Vila Nova Famalicão;56
+2026-12-03;startort;Vila do Conde;782
+2026-12-03;startort;Vila real;65
+2026-12-03;startort;Vilaflor de Chasna;2
+2026-12-03;startort;Vilafranca;83
+2026-12-03;startort;Vilalba;2404
+2026-12-03;startort;Vilalle;5
+2026-12-03;startort;Vilamartin Pequeño;1
+2026-12-03;startort;Vilanova de Cerveira;174
+2026-12-03;startort;Vilar de Barrio;15
+2026-12-03;startort;Vilarinho;114
+2026-12-03;startort;Vilela;6
+2026-12-03;startort;Villadangos del Páramo;7
+2026-12-03;startort;Villademoros;6
+2026-12-03;startort;Villafranca de Montes de Oca;4
+2026-12-03;startort;Villafranca del Bierzo;1441
+2026-12-03;startort;Villafría;1
+2026-12-03;startort;Villalcázar de Sirga;23
+2026-12-03;startort;Villalval;1
+2026-12-03;startort;Villares de Órbigo;5
+2026-12-03;startort;Villarmentero de Campos;5
+2026-12-03;startort;Villatuerta;1
+2026-12-03;startort;Villaviciosa;56
+2026-12-03;startort;Vincios;33
+2026-12-03;startort;Viseu;151
+2026-12-03;startort;Viveiro;6
+2026-12-03;startort;Xinzo de Limia;42
+2026-12-03;startort;Xubia;6
+2026-12-03;startort;Xunqueira de Ambia;156
+2026-12-03;startort;Zabaldika;3
+2026-12-03;startort;Zafra;9
+2026-12-03;startort;Zamora;281
+2026-12-03;startort;Zaragoza;88
+2026-12-03;startort;Zarautz;34
+2026-12-03;startort;Zubiri;25
+2026-12-03;startort;almeria;9
+2026-12-03;startort;Águeda;92
+2026-12-03;startort;Óbanos;2
+2026-12-03;weg;(ohne Angabe);30
+2026-12-03;weg;Camino Francés;245558
+2026-12-03;weg;Camino Inglés;31741
+2026-12-03;weg;Camino Levante;170
+2026-12-03;weg;Camino Mozárabe;251
+2026-12-03;weg;Camino Olvidado;149
+2026-12-03;weg;Camino Portugués;114339
+2026-12-03;weg;Camino Portugués por la Costa;111271
+2026-12-03;weg;Camino Primitivo;25719
+2026-12-03;weg;Camino Sureste - Alicante;92
+2026-12-03;weg;Camino de Geira - Arrieros;925
+2026-12-03;weg;Camino de Invierno;3001
+2026-12-03;weg;Camino de Las Américas;32
+2026-12-03;weg;Camino de Lluc;7
+2026-12-03;weg;Camino de Muros - Noia;845
+2026-12-03;weg;Camino de San Rosendo;10
+2026-12-03;weg;Camino de San Salvador;181
+2026-12-03;weg;Camino de Tenerife Norte;44
+2026-12-03;weg;Camino de Tenerife Sur;2
+2026-12-03;weg;Camino del Barbanza;1169
+2026-12-03;weg;Camino del Mar;220
+2026-12-03;weg;Camino del Norte;21137
+2026-12-03;weg;Miñoto Ribeiro;39
+2026-12-03;weg;Muxía - Finisterre;2681
+2026-12-03;weg;O Vello Camino de Santiago (A Coruña-Santiago);121
+2026-12-03;weg;O Vello Camino de Santiago (Betanzos-Santiago);9
+2026-12-03;weg;Otros Caminos;1748
+2026-12-03;weg;Vía Céltica;13
+2026-12-03;weg;Vía de la Plata;9344

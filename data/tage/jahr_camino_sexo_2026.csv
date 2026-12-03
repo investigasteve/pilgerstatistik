@@ -1,33 +1,34 @@
 camino;sexo;pilger
-Camino Francés;Hombre;114678
-Camino Francés;Mujer;130844
-Camino Inglés;Hombre;15244
-Camino Inglés;Mujer;16490
+Camino Francés;Hombre;114698
+Camino Francés;Mujer;130860
+Camino Inglés;Hombre;15249
+Camino Inglés;Mujer;16492
 Camino Levante;Hombre;127
 Camino Levante;Mujer;43
 Camino Mozárabe;Hombre;194
 Camino Mozárabe;Mujer;57
-Camino Olvidado;Hombre;101
+Camino Olvidado;Hombre;102
 Camino Olvidado;Mujer;47
-Camino Portugués;Hombre;50461
-Camino Portugués;Mujer;63847
-Camino Portugués por la Costa;Hombre;42442
-Camino Portugués por la Costa;Mujer;68815
-Camino Primitivo;Hombre;14394
-Camino Primitivo;Mujer;11320
+Camino Portugués;Hombre;50477
+Camino Portugués;Mujer;63862
+Camino Portugués por la Costa;Hombre;42451
+Camino Portugués por la Costa;Mujer;68820
+Camino Primitivo;Hombre;14396
+Camino Primitivo;Mujer;11323
 Camino Sureste - Alicante;Hombre;82
-Camino Sureste - Alicante;Mujer;9
+Camino Sureste - Alicante;Mujer;10
 Camino de Geira - Arrieros;Hombre;604
 Camino de Geira - Arrieros;Mujer;321
-Camino de Invierno;Hombre;1755
-Camino de Invierno;Mujer;1244
+Camino de Invierno;Hombre;1756
+Camino de Invierno;Mujer;1245
 Camino de Las Américas;Hombre;10
 Camino de Las Américas;Mujer;22
 Camino de Lluc;Hombre;5
 Camino de Lluc;Mujer;2
 Camino de Muros - Noia;Hombre;382
 Camino de Muros - Noia;Mujer;463
-Camino de San Rosendo;Mujer;1
+Camino de San Rosendo;Hombre;3
+Camino de San Rosendo;Mujer;7
 Camino de San Salvador;Hombre;118
 Camino de San Salvador;Mujer;63
 Camino de Tenerife Norte;Hombre;28
@@ -38,11 +39,11 @@ Camino del Barbanza;Mujer;727
 Camino del Mar;Hombre;117
 Camino del Mar;Mujer;103
 Camino del Norte;Hombre;11760
-Camino del Norte;Mujer;9375
+Camino del Norte;Mujer;9377
 Miñoto Ribeiro;Hombre;30
 Miñoto Ribeiro;Mujer;9
-Muxía - Finisterre;Hombre;1319
-Muxía - Finisterre;Mujer;1356
+Muxía - Finisterre;Hombre;1324
+Muxía - Finisterre;Mujer;1357
 ;Hombre;14
 ;Mujer;16
 O Vello Camino de Santiago (A Coruña-Santiago);Hombre;39
@@ -53,5 +54,5 @@ Otros Caminos;Hombre;1091
 Otros Caminos;Mujer;657
 Vía Céltica;Hombre;10
 Vía Céltica;Mujer;3
-Vía de la Plata;Hombre;5406
-Vía de la Plata;Mujer;3934
+Vía de la Plata;Hombre;5409
+Vía de la Plata;Mujer;3935
