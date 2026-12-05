@@ -1,45 +1,45 @@
 camino;edad;pilger
-Camino Francés;Entre 18 y 45;97731
-Camino Francés;Entre 46 y 65;89045
-Camino Francés;Mayor a 65;26476
-Camino Francés;Menor de 18;32359
-Camino Inglés;Entre 18 y 45;12383
-Camino Inglés;Entre 46 y 65;13298
+Camino Francés;Entre 18 y 45;97794
+Camino Francés;Entre 46 y 65;89072
+Camino Francés;Mayor a 65;26479
+Camino Francés;Menor de 18;32382
+Camino Inglés;Entre 18 y 45;12387
+Camino Inglés;Entre 46 y 65;13303
 Camino Inglés;Mayor a 65;3842
 Camino Inglés;Menor de 18;2220
 Camino Levante;Entre 18 y 45;23
 Camino Levante;Entre 46 y 65;83
 Camino Levante;Mayor a 65;63
 Camino Levante;Menor de 18;1
-Camino Mozárabe;Entre 18 y 45;42
-Camino Mozárabe;Entre 46 y 65;132
+Camino Mozárabe;Entre 18 y 45;45
+Camino Mozárabe;Entre 46 y 65;133
 Camino Mozárabe;Mayor a 65;78
 Camino Olvidado;Entre 18 y 45;23
 Camino Olvidado;Entre 46 y 65;74
 Camino Olvidado;Mayor a 65;49
 Camino Olvidado;Menor de 18;3
-Camino Portugués;Entre 18 y 45;47399
-Camino Portugués;Entre 46 y 65;43264
-Camino Portugués;Mayor a 65;12205
+Camino Portugués;Entre 18 y 45;47421
+Camino Portugués;Entre 46 y 65;43275
+Camino Portugués;Mayor a 65;12207
 Camino Portugués;Menor de 18;11486
-Camino Portugués por la Costa;Entre 18 y 45;49458
-Camino Portugués por la Costa;Entre 46 y 65;42389
-Camino Portugués por la Costa;Mayor a 65;13318
+Camino Portugués por la Costa;Entre 18 y 45;49475
+Camino Portugués por la Costa;Entre 46 y 65;42393
+Camino Portugués por la Costa;Mayor a 65;13320
 Camino Portugués por la Costa;Menor de 18;6111
-Camino Primitivo;Entre 18 y 45;11462
-Camino Primitivo;Entre 46 y 65;10231
+Camino Primitivo;Entre 18 y 45;11464
+Camino Primitivo;Entre 46 y 65;10233
 Camino Primitivo;Mayor a 65;2819
 Camino Primitivo;Menor de 18;1210
 Camino Sureste - Alicante;Entre 18 y 45;21
-Camino Sureste - Alicante;Entre 46 y 65;45
+Camino Sureste - Alicante;Entre 46 y 65;46
 Camino Sureste - Alicante;Mayor a 65;25
 Camino Sureste - Alicante;Menor de 18;1
-Camino de Geira - Arrieros;Entre 18 y 45;235
+Camino de Geira - Arrieros;Entre 18 y 45;237
 Camino de Geira - Arrieros;Entre 46 y 65;533
 Camino de Geira - Arrieros;Mayor a 65;120
 Camino de Geira - Arrieros;Menor de 18;37
-Camino de Invierno;Entre 18 y 45;676
-Camino de Invierno;Entre 46 y 65;1295
+Camino de Invierno;Entre 18 y 45;679
+Camino de Invierno;Entre 46 y 65;1304
 Camino de Invierno;Mayor a 65;568
 Camino de Invierno;Menor de 18;462
 Camino de Las Américas;Entre 18 y 45;4
@@ -59,7 +59,7 @@ Camino de San Salvador;Entre 46 y 65;82
 Camino de San Salvador;Mayor a 65;40
 Camino de San Salvador;Menor de 18;5
 Camino de Tenerife Norte;Entre 18 y 45;16
-Camino de Tenerife Norte;Entre 46 y 65;14
+Camino de Tenerife Norte;Entre 46 y 65;15
 Camino de Tenerife Norte;Mayor a 65;14
 Camino de Tenerife Sur;Entre 18 y 45;2
 Camino del Barbanza;Entre 18 y 45;445
@@ -70,8 +70,8 @@ Camino del Mar;Entre 18 y 45;44
 Camino del Mar;Entre 46 y 65;130
 Camino del Mar;Mayor a 65;45
 Camino del Mar;Menor de 18;1
-Camino del Norte;Entre 18 y 45;8464
-Camino del Norte;Entre 46 y 65;7814
+Camino del Norte;Entre 18 y 45;8470
+Camino del Norte;Entre 46 y 65;7819
 Camino del Norte;Mayor a 65;3073
 Camino del Norte;Menor de 18;1788
 Miñoto Ribeiro;Entre 18 y 45;14
@@ -79,7 +79,7 @@ Miñoto Ribeiro;Entre 46 y 65;19
 Miñoto Ribeiro;Mayor a 65;6
 Muxía - Finisterre;Entre 18 y 45;773
 Muxía - Finisterre;Entre 46 y 65;1247
-Muxía - Finisterre;Mayor a 65;372
+Muxía - Finisterre;Mayor a 65;373
 Muxía - Finisterre;Menor de 18;289
 ;Entre 18 y 45;10
 ;Entre 46 y 65;15
@@ -91,12 +91,12 @@ O Vello Camino de Santiago (A Coruña-Santiago);Menor de 18;4
 O Vello Camino de Santiago (Betanzos-Santiago);Entre 18 y 45;3
 O Vello Camino de Santiago (Betanzos-Santiago);Entre 46 y 65;6
 Otros Caminos;Entre 18 y 45;520
-Otros Caminos;Entre 46 y 65;813
+Otros Caminos;Entre 46 y 65;815
 Otros Caminos;Mayor a 65;311
 Otros Caminos;Menor de 18;107
 Vía Céltica;Entre 46 y 65;9
 Vía Céltica;Mayor a 65;4
-Vía de la Plata;Entre 18 y 45;2753
-Vía de la Plata;Entre 46 y 65;3758
+Vía de la Plata;Entre 18 y 45;2754
+Vía de la Plata;Entre 46 y 65;3760
 Vía de la Plata;Mayor a 65;1650
 Vía de la Plata;Menor de 18;1185

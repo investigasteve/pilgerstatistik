@@ -1,21 +1,21 @@
 camino;medio;pilger
 Camino Francés;A Caballo;458
-Camino Francés;A Pie;225876
+Camino Francés;A Pie;225989
 Camino Francés;Bicicleta;8331
-Camino Francés;Desconocido;10814
+Camino Francés;Desconocido;10817
 Camino Francés;Silla de Ruedas;91
 Camino Francés;Vela;41
 Camino Inglés;A Caballo;19
-Camino Inglés;A Pie;30643
+Camino Inglés;A Pie;30651
 Camino Inglés;Bicicleta;23
-Camino Inglés;Desconocido;1033
+Camino Inglés;Desconocido;1034
 Camino Inglés;Silla de Ruedas;7
 Camino Inglés;Vela;18
 Camino Levante;A Pie;112
 Camino Levante;Bicicleta;49
 Camino Levante;Desconocido;9
 Camino Mozárabe;A Caballo;1
-Camino Mozárabe;A Pie;180
+Camino Mozárabe;A Pie;184
 Camino Mozárabe;Bicicleta;67
 Camino Mozárabe;Desconocido;4
 Camino Olvidado;A Caballo;6
@@ -23,34 +23,34 @@ Camino Olvidado;A Pie;130
 Camino Olvidado;Bicicleta;9
 Camino Olvidado;Desconocido;4
 Camino Portugués;A Caballo;167
-Camino Portugués;A Pie;104582
+Camino Portugués;A Pie;104616
 Camino Portugués;Bicicleta;3196
-Camino Portugués;Desconocido;6291
+Camino Portugués;Desconocido;6292
 Camino Portugués;Silla de Ruedas;30
 Camino Portugués;Vela;88
 Camino Portugués por la Costa;A Caballo;86
-Camino Portugués por la Costa;A Pie;101603
-Camino Portugués por la Costa;Bicicleta;4533
+Camino Portugués por la Costa;A Pie;101625
+Camino Portugués por la Costa;Bicicleta;4534
 Camino Portugués por la Costa;Desconocido;4987
 Camino Portugués por la Costa;Silla de Ruedas;21
 Camino Portugués por la Costa;Vela;46
 Camino Primitivo;A Caballo;50
-Camino Primitivo;A Pie;24117
+Camino Primitivo;A Pie;24121
 Camino Primitivo;Bicicleta;607
 Camino Primitivo;Desconocido;939
 Camino Primitivo;Silla de Ruedas;7
 Camino Primitivo;Vela;2
-Camino Sureste - Alicante;A Pie;45
+Camino Sureste - Alicante;A Pie;46
 Camino Sureste - Alicante;Bicicleta;40
 Camino Sureste - Alicante;Desconocido;7
 Camino de Geira - Arrieros;A Caballo;2
-Camino de Geira - Arrieros;A Pie;751
+Camino de Geira - Arrieros;A Pie;753
 Camino de Geira - Arrieros;Bicicleta;135
 Camino de Geira - Arrieros;Desconocido;36
 Camino de Geira - Arrieros;Silla de Ruedas;1
 Camino de Invierno;A Caballo;2
-Camino de Invierno;A Pie;2731
-Camino de Invierno;Bicicleta;107
+Camino de Invierno;A Pie;2738
+Camino de Invierno;Bicicleta;112
 Camino de Invierno;Desconocido;158
 Camino de Invierno;Silla de Ruedas;2
 Camino de Invierno;Vela;1
@@ -67,7 +67,7 @@ Camino de San Rosendo;A Pie;10
 Camino de San Salvador;A Pie;162
 Camino de San Salvador;Bicicleta;8
 Camino de San Salvador;Desconocido;11
-Camino de Tenerife Norte;A Pie;40
+Camino de Tenerife Norte;A Pie;41
 Camino de Tenerife Norte;Bicicleta;3
 Camino de Tenerife Norte;Desconocido;1
 Camino de Tenerife Sur;A Pie;2
@@ -81,7 +81,7 @@ Camino del Mar;Bicicleta;29
 Camino del Mar;Desconocido;26
 Camino del Mar;Vela;11
 Camino del Norte;A Caballo;16
-Camino del Norte;A Pie;18071
+Camino del Norte;A Pie;18082
 Camino del Norte;Bicicleta;2076
 Camino del Norte;Desconocido;932
 Camino del Norte;Silla de Ruedas;15
@@ -89,7 +89,7 @@ Camino del Norte;Vela;29
 Miñoto Ribeiro;A Pie;28
 Miñoto Ribeiro;Bicicleta;11
 Muxía - Finisterre;A Caballo;1
-Muxía - Finisterre;A Pie;2551
+Muxía - Finisterre;A Pie;2552
 Muxía - Finisterre;Bicicleta;8
 Muxía - Finisterre;Desconocido;118
 Muxía - Finisterre;Silla de Ruedas;2
@@ -102,14 +102,14 @@ O Vello Camino de Santiago (A Coruña-Santiago);Desconocido;7
 O Vello Camino de Santiago (A Coruña-Santiago);Silla de Ruedas;1
 O Vello Camino de Santiago (Betanzos-Santiago);A Pie;9
 Otros Caminos;A Caballo;3
-Otros Caminos;A Pie;1298
+Otros Caminos;A Pie;1300
 Otros Caminos;Bicicleta;288
 Otros Caminos;Desconocido;109
 Otros Caminos;Silla de Ruedas;4
 Otros Caminos;Vela;49
 Vía Céltica;A Pie;13
 Vía de la Plata;A Caballo;7
-Vía de la Plata;A Pie;7983
+Vía de la Plata;A Pie;7986
 Vía de la Plata;Bicicleta;974
 Vía de la Plata;Desconocido;379
 Vía de la Plata;Silla de Ruedas;2
