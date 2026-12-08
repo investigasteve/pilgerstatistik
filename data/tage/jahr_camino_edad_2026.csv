@@ -1,32 +1,32 @@
 camino;edad;pilger
-Camino Francés;Entre 18 y 45;97866
-Camino Francés;Entre 46 y 65;89148
-Camino Francés;Mayor a 65;26510
-Camino Francés;Menor de 18;32382
-Camino Inglés;Entre 18 y 45;12393
-Camino Inglés;Entre 46 y 65;13314
+Camino Francés;Entre 18 y 45;97920
+Camino Francés;Entre 46 y 65;89180
+Camino Francés;Mayor a 65;26515
+Camino Francés;Menor de 18;32383
+Camino Inglés;Entre 18 y 45;12399
+Camino Inglés;Entre 46 y 65;13315
 Camino Inglés;Mayor a 65;3843
-Camino Inglés;Menor de 18;2220
+Camino Inglés;Menor de 18;2221
 Camino Levante;Entre 18 y 45;23
 Camino Levante;Entre 46 y 65;83
 Camino Levante;Mayor a 65;63
 Camino Levante;Menor de 18;1
 Camino Mozárabe;Entre 18 y 45;45
 Camino Mozárabe;Entre 46 y 65;135
-Camino Mozárabe;Mayor a 65;78
+Camino Mozárabe;Mayor a 65;80
 Camino Olvidado;Entre 18 y 45;23
 Camino Olvidado;Entre 46 y 65;74
 Camino Olvidado;Mayor a 65;49
 Camino Olvidado;Menor de 18;3
-Camino Portugués;Entre 18 y 45;47451
-Camino Portugués;Entre 46 y 65;43308
+Camino Portugués;Entre 18 y 45;47477
+Camino Portugués;Entre 46 y 65;43314
 Camino Portugués;Mayor a 65;12210
-Camino Portugués;Menor de 18;11486
-Camino Portugués por la Costa;Entre 18 y 45;49488
-Camino Portugués por la Costa;Entre 46 y 65;42416
+Camino Portugués;Menor de 18;11488
+Camino Portugués por la Costa;Entre 18 y 45;49503
+Camino Portugués por la Costa;Entre 46 y 65;42423
 Camino Portugués por la Costa;Mayor a 65;13322
 Camino Portugués por la Costa;Menor de 18;6111
-Camino Primitivo;Entre 18 y 45;11465
+Camino Primitivo;Entre 18 y 45;11471
 Camino Primitivo;Entre 46 y 65;10236
 Camino Primitivo;Mayor a 65;2819
 Camino Primitivo;Menor de 18;1210
@@ -70,7 +70,7 @@ Camino del Mar;Entre 18 y 45;44
 Camino del Mar;Entre 46 y 65;130
 Camino del Mar;Mayor a 65;45
 Camino del Mar;Menor de 18;1
-Camino del Norte;Entre 18 y 45;8477
+Camino del Norte;Entre 18 y 45;8478
 Camino del Norte;Entre 46 y 65;7825
 Camino del Norte;Mayor a 65;3073
 Camino del Norte;Menor de 18;1788
@@ -91,13 +91,13 @@ O Vello Camino de Santiago (A Coruña-Santiago);Menor de 18;4
 O Vello Camino de Santiago (Betanzos-Santiago);Entre 18 y 45;3
 O Vello Camino de Santiago (Betanzos-Santiago);Entre 46 y 65;17
 O Vello Camino de Santiago (Betanzos-Santiago);Menor de 18;6
-Otros Caminos;Entre 18 y 45;520
-Otros Caminos;Entre 46 y 65;817
+Otros Caminos;Entre 18 y 45;522
+Otros Caminos;Entre 46 y 65;819
 Otros Caminos;Mayor a 65;311
 Otros Caminos;Menor de 18;107
 Vía Céltica;Entre 46 y 65;9
 Vía Céltica;Mayor a 65;4
-Vía de la Plata;Entre 18 y 45;2756
-Vía de la Plata;Entre 46 y 65;3763
+Vía de la Plata;Entre 18 y 45;2760
+Vía de la Plata;Entre 46 y 65;3766
 Vía de la Plata;Mayor a 65;1650
 Vía de la Plata;Menor de 18;1185
