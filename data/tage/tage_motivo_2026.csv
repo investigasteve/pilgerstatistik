@@ -1280,7 +1280,7 @@ datum;motivo;pilger
 2026-11-17;Otros;96
 2026-11-17;Religioso;74
 2026-11-18;Desconocido;13
-2026-11-18;No Religioso;39
+2026-11-18;No Religioso;38
 2026-11-18;Otros;85
 2026-11-18;Religioso;138
 2026-11-19;Desconocido;11
@@ -1358,4 +1358,8 @@ datum;motivo;pilger
 2026-12-07;Desconocido;10
 2026-12-07;No Religioso;24
 2026-12-07;Otros;70
-2026-12-07;Religioso;73
+2026-12-07;Religioso;72
+2026-12-08;Desconocido;7
+2026-12-08;No Religioso;51
+2026-12-08;Otros;101
+2026-12-08;Religioso;156
