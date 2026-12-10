@@ -87,15 +87,33 @@ for r in ts:
     if n in DROP: continue
     ytd[r['dimension']][n] += int(r['wert'])
 bekannt = {d: monate[d].get(sd.year, {}) for d in ytd}
-if all(sd.month not in bekannt[d] and (sd.month == 1 or max(bekannt[d], default=0) == sd.month - 1) for d in ytd):
-    for d in ytd:
-        vor = collections.defaultdict(int)
-        for m, l in bekannt[d].items():
-            for n, v in l.items(): vor[n] += v
-        for n, v in ytd[d].items():
-            rest = v - vor.get(n, 0)
-            if rest > 0: monate[d][sd.year][sd.month][n] = rest
-    TEIL = dict(jahr=sd.year, monat=sd.month, tag=sd.day, tage=calendar.monthrange(sd.year, sd.month)[1])
+# Stände aller Tage (kumuliertes Jahr bis zum Stichtag) je Dimension, für abgeschlossene Monate ohne Monatswerte
+snap = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(int)))
+for r in ts:
+    if r['dimension'] not in DIMS: continue
+    n = canon(r['dimension'], r['name'])
+    if n in DROP: continue
+    snap[r['stand']][r['dimension']][n] += int(r['wert'])
+def monatsende(mo): return datetime.date(sd.year, mo, calendar.monthrange(sd.year, mo)[1]).isoformat()
+letzte = {max(bekannt[d], default=0) for d in ytd}
+LUECKE = []
+if len(letzte) == 1 and all(sd.month not in bekannt[d] for d in ytd):
+    l0 = next(iter(letzte))
+    LUECKE = list(range(l0 + 1, sd.month))   # abgeschlossene Monate ohne Monatswerte (Oficina liefert sie verspätet)
+    if all(monatsende(mo) in snap for mo in LUECKE):
+        for d in ytd:
+            prev = collections.defaultdict(int)
+            for m, l in bekannt[d].items():
+                for n, v in l.items(): prev[n] += v
+            schritte = [(mo, snap[monatsende(mo)][d]) for mo in LUECKE] + [(sd.month, ytd[d])]
+            for mo, cum in schritte:
+                for n, v in cum.items():
+                    rest = v - prev.get(n, 0)
+                    if rest > 0: monate[d][sd.year][mo][n] = rest
+                prev = cum
+        TEIL = dict(jahr=sd.year, monat=sd.month, tag=sd.day, tage=calendar.monthrange(sd.year, sd.month)[1])
+    else:
+        print('Hinweis: Monatsende-Stand fehlt für', [m for m in LUECKE if monatsende(m) not in snap], '– Monat aus Tagesstand nicht ableitbar, übersprungen')
 else:
     print('Hinweis: Monat aus Tagesstand nicht ableitbar (Lücke in den Monatsdaten) – übersprungen')
 
@@ -217,6 +235,10 @@ kz_monat = {y: {m: dict(g=v.get('Pilger gesamt'), s=v.get('Spanier'), a=v.get('A
 if TEIL:  # laufendes Jahr: Kennzahlen aus dem neuesten Tagesstand (Spanier = Summe der spanischen Regionen)
     g = gesamt_jahr.get(TEIL['jahr']); sp = sum(jahre['region'].get(TEIL['jahr'], {}).values())
     if g and sp: kz_jahr[str(TEIL['jahr'])] = dict(g=g, s=sp, a=g - sp)
+if TEIL:  # abgeleitete abgeschlossene Monate: Kennzahlen aus den abgeleiteten Monatswerten (Spanier = Summe der spanischen Regionen)
+    for mo in LUECKE:
+        g = sum(monate['weg'][TEIL['jahr']].get(mo, {}).values()); sp = sum(monate['region'][TEIL['jahr']].get(mo, {}).values())
+        if g and sp: kz_monat.setdefault(str(TEIL['jahr']), {}).setdefault(str(mo), dict(g=g, s=sp, a=g - sp))
 letzter = {}
 for y, ms in monate['weg'].items(): letzter[str(y)] = max(ms)
 WD = {w: {d: {str(y): sorted([[idx[d][n], v] for n, v in l.items() if v], key=lambda t: -t[1]) for y, l in sorted(ds[d].items())} for d in ds} for w, ds in wegdim.items()}
