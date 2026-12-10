@@ -32741,3 +32741,379 @@ jahr;monat;dimension;name;wert
 2026;10;startort;Vilamartin Pequeño;1
 2026;10;startort;Vilela;1
 2026;10;startort;Viveiro;1
+2026;11;motiv;Religioso;4741
+2026;11;motiv;Otros;4362
+2026;11;motiv;No Religioso;1920
+2026;11;motiv;Desconocido;631
+2026;11;weg;(ohne Angabe);3
+2026;11;weg;Camino Francés;5968
+2026;11;weg;Camino Portugués;2129
+2026;11;weg;Camino Portugués por la Costa;1603
+2026;11;weg;Camino Inglés;470
+2026;11;weg;Camino Primitivo;453
+2026;11;weg;Camino del Norte;471
+2026;11;weg;Vía de la Plata;269
+2026;11;weg;Otros Caminos;81
+2026;11;weg;Camino de Invierno;89
+2026;11;weg;Muxía - Finisterre;35
+2026;11;weg;Camino de Muros - Noia;6
+2026;11;weg;Camino del Barbanza;17
+2026;11;weg;Camino de Geira - Arrieros;10
+2026;11;weg;Miñoto Ribeiro;1
+2026;11;weg;Camino del Mar;2
+2026;11;weg;Vía Céltica;5
+2026;11;weg;Camino de San Salvador;4
+2026;11;weg;Camino Olvidado;7
+2026;11;weg;O Vello Camino de Santiago (Betanzos-Santiago);1
+2026;11;weg;O Vello Camino de Santiago (A Coruña-Santiago);2
+2026;11;weg;Camino Levante;7
+2026;11;weg;Camino Sureste - Alicante;6
+2026;11;weg;Camino Mozárabe;15
+2026;11;region;Andalucia;791
+2026;11;region;Baleares;526
+2026;11;region;Madrid;526
+2026;11;region;Galicia;468
+2026;11;region;Cataluña;459
+2026;11;region;Comunidad Valenciana;396
+2026;11;region;Canarias;271
+2026;11;region;Castilla La Mancha;118
+2026;11;region;Murcia;117
+2026;11;region;Castilla León;101
+2026;11;region;País Vasco;73
+2026;11;region;Extremadura;72
+2026;11;region;Asturias;71
+2026;11;region;Aragon;66
+2026;11;region;Cantabria;40
+2026;11;region;Navarra;13
+2026;11;region;Ceuta;5
+2026;11;region;Sin autonomía;5
+2026;11;region;La Rioja;4
+2026;11;region;Residentes Extranjero;4
+2026;11;region;Melilla;2
+2026;11;land;España;4128
+2026;11;land;Estados Unidos;1011
+2026;11;land;Italia;661
+2026;11;land;Corea;529
+2026;11;land;Alemania;432
+2026;11;land;Francia;430
+2026;11;land;México;376
+2026;11;land;Portugal;343
+2026;11;land;Brasil;287
+2026;11;land;Canadá;251
+2026;11;land;Colombia;238
+2026;11;land;China;233
+2026;11;land;Argentina;221
+2026;11;land;Reino Unido;220
+2026;11;land;Australia;199
+2026;11;land;Taiwán;170
+2026;11;land;Holanda;154
+2026;11;land;Polonia;137
+2026;11;land;Bélgica;120
+2026;11;land;Ucrania;107
+2026;11;land;República Checa;87
+2026;11;land;Irlanda;76
+2026;11;land;Rusia;72
+2026;11;land;Suiza;63
+2026;11;land;Filipinas;58
+2026;11;land;Hungría;57
+2026;11;land;Indonesia;57
+2026;11;land;Dinamarca;53
+2026;11;land;Japón;53
+2026;11;land;Austria;45
+2026;11;land;Perú;45
+2026;11;land;Venezuela;45
+2026;11;land;Singapur;42
+2026;11;land;Chile;41
+2026;11;land;Hong Kong;39
+2026;11;land;Croacia;38
+2026;11;land;Nueva Zelanda;36
+2026;11;land;Malasia;32
+2026;11;land;Rumania;31
+2026;11;land;Suecia;29
+2026;11;land;Uruguay;29
+2026;11;land;Eslovaquia;24
+2026;11;land;Lituania;23
+2026;11;land;Eslovenia;22
+2026;11;land;Guatemala;22
+2026;11;land;Costa Rica;20
+2026;11;land;Puerto Rico;20
+2026;11;land;Letonia;18
+2026;11;land;Finlandia;17
+2026;11;land;Sudáfrica;15
+2026;11;land;Ecuador;14
+2026;11;land;Paraguay;14
+2026;11;land;Bulgaria;12
+2026;11;land;Bielorrusia;11
+2026;11;land;Cuba;10
+2026;11;land;Estonia;9
+2026;11;land;Grecia;9
+2026;11;land;Honduras;7
+2026;11;land;Kazajistán;7
+2026;11;land;Luxemburgo;7
+2026;11;land;Noruega;6
+2026;11;land;Rep. Dominicana;6
+2026;11;land;Bolivia;5
+2026;11;land;Moldavia;5
+2026;11;land;Panamá;5
+2026;11;land;Armenia;4
+2026;11;land;Chipre;4
+2026;11;land;Irán;4
+2026;11;land;Malta;4
+2026;11;land;Nicaragua;4
+2026;11;land;Turquía;4
+2026;11;land;Bosnia;3
+2026;11;land;El Salvador;3
+2026;11;land;Vietnam;3
+2026;11;land;Albania;2
+2026;11;land;Andorra;2
+2026;11;land;Arabia Saudita;2
+2026;11;land;Georgia;2
+2026;11;land;Guam;2
+2026;11;land;India;2
+2026;11;land;Líbano;2
+2026;11;land;Marruecos;2
+2026;11;land;Pakistán;2
+2026;11;land;Tailandia;2
+2026;11;land;Urbekistán;2
+2026;11;land;Afganistán;1
+2026;11;land;Antillas Holandesas;1
+2026;11;land;Argelia;1
+2026;11;land;Etiopía;1
+2026;11;land;Ghana;1
+2026;11;land;Guadalupe;1
+2026;11;land;Israel;1
+2026;11;land;Jersey;1
+2026;11;land;Kosovo;1
+2026;11;land;Nepal;1
+2026;11;land;Palestina;1
+2026;11;land;Serbia;1
+2026;11;land;Sri Lanka;1
+2026;11;land;Surinam;1
+2026;11;land;Tanzania;1
+2026;11;land;Trinidad y Tobago;1
+2026;11;startort;Sarria;3283
+2026;11;startort;S. Jean P. Port;1563
+2026;11;startort;Tui;804
+2026;11;startort;Oporto;685
+2026;11;startort;Oporto Costa;453
+2026;11;startort;Ferrol;444
+2026;11;startort;Porto (por Tui);389
+2026;11;startort;Valença do Minho;369
+2026;11;startort;Vigo;327
+2026;11;startort;Oviedo - C.P.;311
+2026;11;startort;Le Puy;177
+2026;11;startort;Irún;170
+2026;11;startort;León;170
+2026;11;startort;Baiona;150
+2026;11;startort;Lugo - C.P.;112
+2026;11;startort;Lisboa;96
+2026;11;startort;Ponferrada;96
+2026;11;startort;Ourense;85
+2026;11;startort;Cebreiro;83
+2026;11;startort;Sevilla;78
+2026;11;startort;Roncesvalles;74
+2026;11;startort;Pamplona;68
+2026;11;startort;Francia - C.F.;63
+2026;11;startort;Ponferrada. C.Inv.;59
+2026;11;startort;A Guarda;57
+2026;11;startort;Ribadeo;56
+2026;11;startort;Viana do Castelo;56
+2026;11;startort;Portecelo;46
+2026;11;startort;Gudiña;45
+2026;11;startort;Ponte de Lima;45
+2026;11;startort;Astorga;44
+2026;11;startort;Burgos;44
+2026;11;startort;Resto Galicia;42
+2026;11;startort;Barcelos;36
+2026;11;startort;Caminha;35
+2026;11;startort;Triacastela;35
+2026;11;startort;Bayonne;33
+2026;11;startort;Bilbao;31
+2026;11;startort;Lisboa Costa;30
+2026;11;startort;Porriño;30
+2026;11;startort;Vilalba;28
+2026;11;startort;Baamonde;22
+2026;11;startort;Monforte de Lemos;21
+2026;11;startort;San Sebastián;19
+2026;11;startort;Fatima;17
+2026;11;startort;Finisterra;17
+2026;11;startort;Muxia;17
+2026;11;startort;Alemania;16
+2026;11;startort;Corrubedo;16
+2026;11;startort;Logroño;16
+2026;11;startort;Madrid - C.F.;16
+2026;11;startort;Povoa de Varzim;16
+2026;11;startort;Villafranca del Bierzo;16
+2026;11;startort;Avilés;15
+2026;11;startort;Suiza;15
+2026;11;startort;Fonsagrada - C.P.;14
+2026;11;startort;Arles;13
+2026;11;startort;A Coruña;12
+2026;11;startort;Madrid;12
+2026;11;startort;Vezelay;12
+2026;11;startort;Vila do Conde;12
+2026;11;startort;Zamora;12
+2026;11;startort;Almería;11
+2026;11;startort;Francia - C.N;11
+2026;11;startort;Resto de Galicia;10
+2026;11;startort;Somport;10
+2026;11;startort;Braga C.G.A.;9
+2026;11;startort;Samos;9
+2026;11;startort;Cádiz;8
+2026;11;startort;Grandas de Salime - C.P.;8
+2026;11;startort;Granja de Moreruela;8
+2026;11;startort;Hendaya;8
+2026;11;startort;Lourdes;8
+2026;11;startort;Oviedo - C.N.;8
+2026;11;startort;Resto de Portugal;8
+2026;11;startort;Aragón;7
+2026;11;startort;Cataluña - O.C.;7
+2026;11;startort;Naron;7
+2026;11;startort;París;7
+2026;11;startort;Polonia;7
+2026;11;startort;Salamanca;7
+2026;11;startort;Santander;7
+2026;11;startort;Valencia;7
+2026;11;startort;Alicante;6
+2026;11;startort;Cudillero;6
+2026;11;startort;Gijón;6
+2026;11;startort;Luarca;6
+2026;11;startort;Mont st. Michel;6
+2026;11;startort;Muros;6
+2026;11;startort;Puebla de Sanabria;6
+2026;11;startort;Republica Checa;6
+2026;11;startort;Resto Portugal;6
+2026;11;startort;Bélgica;5
+2026;11;startort;C.G.A resto de Portugal;5
+2026;11;startort;Coimbra;5
+2026;11;startort;Com. Valenciana - O.C.;5
+2026;11;startort;Laguna de Castilla;5
+2026;11;startort;Resto de Europa;5
+2026;11;startort;Ribadesella;5
+2026;11;startort;Alemania. O.C.;4
+2026;11;startort;Ambasmestas;4
+2026;11;startort;Barcelona;4
+2026;11;startort;Caión;4
+2026;11;startort;Chantada;4
+2026;11;startort;Esposende;4
+2026;11;startort;Faro;4
+2026;11;startort;La caridad;4
+2026;11;startort;Mondoñedo;4
+2026;11;startort;Nigrán;4
+2026;11;startort;Reino Unido C.Ing;4
+2026;11;startort;Sahagún;4
+2026;11;startort;San Vicente de la Barquera;4
+2026;11;startort;Tours;4
+2026;11;startort;Vilanova de Cerveira;4
+2026;11;startort;Villaviciosa;4
+2026;11;startort;Australia;3
+2026;11;startort;Biarritz;3
+2026;11;startort;Burdeos;3
+2026;11;startort;Canfranc;3
+2026;11;startort;Castrojeriz;3
+2026;11;startort;Castroverde;3
+2026;11;startort;Coimbra Costa;3
+2026;11;startort;Com. Valenciana - C.F.;3
+2026;11;startort;Estella;3
+2026;11;startort;Ferreiros;3
+2026;11;startort;Ginebra;3
+2026;11;startort;Guimaraes;3
+2026;11;startort;Italia;3
+2026;11;startort;Labruge;3
+2026;11;startort;Las Herrerías de Valcarce;3
+2026;11;startort;Las Médulas;3
+2026;11;startort;Llanes;3
+2026;11;startort;Malaga;3
+2026;11;startort;Montserrat;3
+2026;11;startort;Oia;3
+2026;11;startort;Rabanal del Camino;3
+2026;11;startort;Resto de Andalucia;3
+2026;11;startort;Rubiães;3
+2026;11;startort;Sto. Domingo de la Calzada;3
+2026;11;startort;Tomar;3
+2026;11;startort;Vilafranca;3
+2026;11;startort;Vilar de Barrio;3
+2026;11;startort;Aveiro;2
+2026;11;startort;Braga;2
+2026;11;startort;Carrión de los Condes;2
+2026;11;startort;Castilla la Mancha otros;2
+2026;11;startort;Comillas;2
+2026;11;startort;Dax;2
+2026;11;startort;Foncebadón;2
+2026;11;startort;Gernika-Lumo;2
+2026;11;startort;Holanda;2
+2026;11;startort;Laredo;2
+2026;11;startort;Laza;2
+2026;11;startort;Lourenzá;2
+2026;11;startort;Luxemburgo;2
+2026;11;startort;Mérida;2
+2026;11;startort;Nájera;2
+2026;11;startort;Ponte das Febres;2
+2026;11;startort;Pontedeume;2
+2026;11;startort;Pontepedra;2
+2026;11;startort;Portugalete;2
+2026;11;startort;Puente la Reina;2
+2026;11;startort;Ruitelán;2
+2026;11;startort;San Juan de Ortega;2
+2026;11;startort;Santillana del mar;2
+2026;11;startort;Toulouse;2
+2026;11;startort;Vega de Valcarce;2
+2026;11;startort;Verín;2
+2026;11;startort;Vilarinho;2
+2026;11;startort;Viseu;2
+2026;11;startort;Viveiro;2
+2026;11;startort;Xinzo de Limia;2
+2026;11;startort;Xunqueira de Ambia;2
+2026;11;startort;Zarautz;2
+2026;11;startort;Zubiri;2
+2026;11;startort;A Alberguería;1
+2026;11;startort;A Degolada;1
+2026;11;startort;A Noia;1
+2026;11;startort;A porbra do Brollon;1
+2026;11;startort;Águeda;1
+2026;11;startort;Aldeanueva del Camino;1
+2026;11;startort;almeria;1
+2026;11;startort;Amsterdam;1
+2026;11;startort;ARCOS DE VALDEVEZ.;1
+2026;11;startort;Austria;1
+2026;11;startort;Baños de Montemayor;1
+2026;11;startort;Berán C.G.A;1
+2026;11;startort;Borres;1
+2026;11;startort;Cacabelos;1
+2026;11;startort;Cáceres;1
+2026;11;startort;Cadavelo;1
+2026;11;startort;Camponaraya;1
+2026;11;startort;Cast. la Mancha - C.F.;1
+2026;11;startort;Chaves-Portugal;1
+2026;11;startort;El burgo Ranero;1
+2026;11;startort;Fonfría (por San Xoán de Padrón );1
+2026;11;startort;Granada;1
+2026;11;startort;Guemes;1
+2026;11;startort;Guillena;1
+2026;11;startort;Haarlem;1
+2026;11;startort;Inglaterra C.F.;1
+2026;11;startort;Irlanda C. Ing;1
+2026;11;startort;Jaca;1
+2026;11;startort;La Portela de Valcarce;1
+2026;11;startort;Leiria;1
+2026;11;startort;Lires;1
+2026;11;startort;Marinhas;1
+2026;11;startort;Murcia;1
+2026;11;startort;Otero de Sanabria;1
+2026;11;startort;Ponte do Porto;1
+2026;11;startort;Portimão;1
+2026;11;startort;Porto do Cabo (Cedeira);1
+2026;11;startort;R.Pais Vasco C.F.;1
+2026;11;startort;Ramallosa;1
+2026;11;startort;Rates;1
+2026;11;startort;Resto C. León;1
+2026;11;startort;Resto Europa;1
+2026;11;startort;Ribadeo C. del Mar;1
+2026;11;startort;Ribeira;1
+2026;11;startort;Roermond;1
+2026;11;startort;Roma;1
+2026;11;startort;Saint Palais;1
+2026;11;startort;Salas;1
+2026;11;startort;Sintra;1
+2026;11;startort;Tineo - C.P.;1
+2026;11;startort;Villafranca de Montes de Oca;1
