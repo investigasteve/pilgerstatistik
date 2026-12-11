@@ -1,0 +1,665 @@
+Permite mostrar los métodos abreviados de teclado.
+Mostrar consejos para el lector de pantalla
+Pasar al contenido principal
+Informe de Power BI
+Información Estadística Oficina Peregrino  para 2026 hasta diciembre
+2026
+Peregrinos
+572.239
+Españoles
+219.648
+Extranjeros
+352.591
+Ultimo día : 10/12/2026
+118
+% Españoles
+38 %
+% Variación año anterior
+8 %
+Año
+2026
+Mes
+Todas
+Camino
+Todas
+Peregrinos por camino
+Camino Francés
+Camino Port…
+Camino Portugués por…
+Camino I…
+Camin…
+Camino …
+Vía…
+246.192
+114.667
+111.424
+31.818
+25.761
+21.177
+9.377
+GRÁFICO
+TABLA
+2026
+Borrar todos los Filtros
+Número Peregrinos por camino
+0,0 mill.
+0,1 mill.
+0,2 mill.
+camino
+Total Peregrinos
+(En blanco)
+Camino Francés
+Camino Portugués
+Camino Portugués …
+Camino Inglés
+Camino Primitivo
+Camino del Norte
+Vía de la Plata
+Otros Caminos
+Camino de Invierno
+Muxía - Finisterre
+Camino de Muros -…
+Camino del Barbanza
+Camino de Geira - …
+Miñoto Ribeiro
+Camino del Mar
+Camino de San Ros…
+Vía Céltica
+Camino de San Sal…
+Camino Olvidado
+Camino de Las Am…
+Camino de Tenerife…
+Camino de Tenerife…
+Camino de Lluc
+O Vello Camino de …
+O Vello Camino de …
+Camino Levante
+Camino Sureste - A…
+Camino Mozárabe
+30
+246.192
+114.667
+31.818
+21.177
+1.762
+2.683
+1.169
+39
+222
+10
+13
+181
+151
+32
+45
+2
+7
+26
+121
+171
+93
+263
+% Peregrinos por Camino
+43,02%
+20,04%
+19,47%
+5,56%
+4,5%
+3,7%
+0,47%
+Camino
+Camino Francés
+Camino Portugués
+Camino Portugués por…
+Camino Inglés
+Camino Primitivo
+Camino del Norte
+Vía de la Plata
+Camino de Invierno
+Muxía - Finisterre
+Otros Caminos
+Pais
+Todas
+Peregrinos por Pais
+Desplazarse hacia arriba
+Desplazarse hacia abajo
+Desplazar a la izquierda
+Desplazar a la derecha
+Selección de fila
+Pais
+Peregrinos
+ 
+%
+Seleccionar fila
+España
+219.648
+38,38%
+Seleccionar fila
+Estados Unidos
+51.820
+9,06%
+Seleccionar fila
+Italia
+44.365
+7,75%
+Seleccionar fila
+Portugal
+24.625
+4,30%
+Seleccionar fila
+Alemania
+24.535
+4,29%
+Seleccionar fila
+Reino Unido
+15.447
+2,70%
+Seleccionar fila
+México
+14.220
+2,48%
+Seleccionar fila
+Desconocido
+13.118
+2,29%
+Seleccionar fila
+Irlanda
+10.647
+1,86%
+Seleccionar fila
+Polonia
+10.646
+1,86%
+Seleccionar fila
+Francia
+10.508
+1,84%
+Seleccionar fila
+Canadá
+9.698
+1,69%
+Seleccionar fila
+Brasil
+8.552
+1,49%
+Seleccionar fila
+Australia
+8.152
+1,42%
+Seleccionar fila
+Corea
+7.491
+1,31%
+Seleccionar fila
+Holanda
+7.218
+1,26%
+Seleccionar fila
+Colombia
+6.890
+1,20%
+Seleccionar fila
+Argentina
+6.856
+1,20%
+Seleccionar fila
+Taiwán
+5.799
+1,01%
+Seleccionar fila
+China
+5.515
+0,96%
+Total
+572.239
+100,00%
+GRÁFICO
+TABLA
+Borrar todos los Filtros
+2026
+% Peregrinos por Pais
+38,38%
+9,06%
+7,75%
+4,3%
+4,29%
+2,7%
+2,48%
+2,29%
+1,86%
+1,86%
+1,69%
+1,42%
+1,26%
+1,2%
+0,77%
+0,33%
+0,16%
+Pais
+España
+Estados Unidos
+Italia
+Portugal
+Alemania
+Reino Unido
+México
+Desconocido
+Irlanda
+Polonia
+Número Peregrinos por País
+0,0 mill.
+0,1 mill.
+0,2 mill.
+Pais
+Número Peregrinos
+España
+Estados Un…
+Italia
+Portugal
+Alemania
+Reino Unido
+México
+Desconoci…
+Irlanda
+Polonia
+Francia
+Canadá
+Brasil
+Australia
+Corea
+Holanda
+Colombia
+Argentina
+Taiwán
+China
+Ucrania
+República …
+Bélgica
+Dinamarca
+Austria
+Hungría
+Rusia
+Suiza
+219.648
+51.820
+24.625
+15.447
+13.118
+10.646
+9.698
+8.152
+7.218
+6.856
+5.515
+4.423
+3.248
+2.580
+2.171
+Autonomía
+Todas
+% Peregrinos por Autonomia
+Andalucia
+Madrid
+Comunidad Valenci…
+Cataluña
+Castilla La Mancha
+Galicia
+Cana…
+Cas…
+Murcia
+Extremadu…
+País Vasco
+Ar…
+Ba…
+Ast…
+22,98%
+17,82%
+12,05%
+9,58%
+6,11%
+5,70%
+5,05%
+4,32%
+3,53%
+1,9…
+1,8…
+GRÁFICO
+TABLA
+2026
+Número Peregrinos por Autonomía
+0 mil
+20 mil
+40 mil
+60 mil
+Autonomia
+Número Peregrinos
+Andalucia
+Madrid
+Comunidad Valen…
+Cataluña
+Castilla La Mancha
+Galicia
+Canarias
+Castilla León
+Murcia
+Extremadura
+País Vasco
+Aragon
+Baleares
+Asturias
+Cantabria
+Navarra
+La Rioja
+Sin autonomía
+Residentes Extranj…
+Ceuta
+Melilla
+50.480
+39.141
+26.469
+21.048
+13.426
+11.103
+7.745
+4.932
+4.008
+1.458
+858
+619
+416
+324
+264
+% Peregrinos por Autonomia
+22,98%
+17,82%
+12,05%
+9,58%
+6,11%
+5,7%
+5,05%
+4,32%
+3,53%
+3,1%
+1,9%
+0,66%
+Autonomia
+Andalucia
+Madrid
+Comunidad Valenciana
+Cataluña
+Castilla La Mancha
+Galicia
+Canarias
+Castilla León
+Murcia
+Extremadura
+Procedencia
+Todas
+Peregrinos por Procedencia
+Desplazarse hacia arriba
+Desplazarse hacia abajo
+Desplazar a la izquierda
+Desplazar a la derecha
+Selección de fila
+procedencia
+Peregrinos
+ 
+%
+Seleccionar fila
+Sarria
+167.940
+29,35%
+Seleccionar fila
+Tui
+46.489
+8,12%
+Seleccionar fila
+Ferrol
+30.810
+5,38%
+Seleccionar fila
+S. Jean P. Port
+30.247
+5,29%
+Seleccionar fila
+Oporto
+30.148
+5,27%
+Seleccionar fila
+Oporto Costa
+29.128
+5,09%
+Seleccionar fila
+Vigo
+27.171
+4,75%
+Seleccionar fila
+Porto (por Tui)
+25.028
+4,37%
+Seleccionar fila
+Valença do Minho
+22.841
+3,99%
+Seleccionar fila
+Oviedo - C.P.
+14.860
+2,60%
+Seleccionar fila
+Baiona
+12.267
+2,14%
+Seleccionar fila
+Lugo - C.P.
+8.457
+1,48%
+Seleccionar fila
+León
+8.233
+1,44%
+Seleccionar fila
+Irún
+5.299
+0,93%
+Seleccionar fila
+Ponferrada
+5.277
+0,92%
+Seleccionar fila
+Ourense
+5.121
+0,89%
+Seleccionar fila
+Cebreiro
+4.968
+0,87%
+Seleccionar fila
+Porriño
+4.487
+0,78%
+Seleccionar fila
+A Guarda
+3.736
+0,65%
+Seleccionar fila
+Roncesvalles
+3.639
+0,64%
+Seleccionar fila
+Astorga
+3.357
+0,59%
+Total
+572.205
+100,00%
+TABLA
+GRÁFICO
+2026
+Borrar todos los Filtros
+Número Peregrinos por Procedencia
+0 mil
+50 mil
+100 mil
+150 mil
+200 mil
+Procedencia
+Número Peregrinos
+Sarria
+Tui
+Ferrol
+S. Jean P. P…
+Oporto
+Oporto Co…
+Vigo
+Porto (por …
+Valença do…
+Oviedo - C.P.
+Baiona
+Lugo - C.P.
+León
+Irún
+Ponferrada
+Ourense
+Cebreiro
+Porriño
+A Guarda
+Roncesvalles
+Astorga
+Viana do C…
+Le Puy
+Caminha
+Lisboa
+Vilalba
+Triacastela
+167.940
+46.489
+30.810
+30.148
+27.171
+22.841
+12.267
+8.233
+5.277
+4.968
+3.736
+3.357
+2.902
+2.633
+2.363
+% Peregrinos por Procedencia
+29,35%
+8,12%
+5,38%
+5,29%
+5,27%
+5,09%
+4,75%
+4,37%
+3,99%
+2,6%
+2,14%
+1,48%
+0,93%
+0,87%
+0,59%
+0,41%
+0,2%
+0,1%
+Procedencia
+Sarria
+Tui
+Ferrol
+S. Jean P. Port
+Oporto
+Oporto Costa
+Vigo
+Porto (por Tui)
+Valença do Minho
+Oviedo - C.P.
+Motivo
+Medio
+Edad
+Genero
+Mes
+% Peregrinos por Motivo
+Religioso
+Otros
+No Religioso
+Desconoci…
+44,23%
+30,60%
+17,98%
+7,19%
+GRÁFICO
+TABLA
+2026
+% Peregrinos por Motivo
+44,23%
+30,6%
+17,98%
+7,19%
+Motivo
+Religioso
+Otros
+No Religioso
+Desconocido
+Número Peregrinos por Motivo
+0,0 mill.
+0,1 mill.
+0,2 mill.
+0,3 mill.
+Motivo
+Número Peregrinos
+Religioso
+Otros
+No Religioso
+Desconocido
+253.075
+175.125
+102.904
+41.135
+Camino
+Nacional/Extranjero
+Genero
+% Peregrinos por Camino
+Otros
+99,99%
+2026
+Borrar todos los Filtros
+Número Peregrinos por Mes y Camino
+0 mil
+50 mil
+100 mil
+Mes
+Número Peregrinos
+enero
+febrero
+marzo
+abril
+mayo
+junio
+julio
+agosto
+septiembre
+octubre
+noviembre
+diciembre
+91.122
+80.034
+71.539
+17.823
+11.651
+79.396
+84.791
+56.213
+72.121
+Camino
+Otros
+Eje Temporal
+Año
+Mes
+-
++
+26 %
+Microsoft Power BI
+Informe ampliado a 26 %

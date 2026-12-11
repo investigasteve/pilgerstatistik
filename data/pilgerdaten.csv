@@ -9645,14 +9645,14 @@ jahr;dimension;name;wert;quelle
 2025;weg;Vía de la Plata;8833;powerbi-jahr
 2026;land;Afganistán;86;powerbi-tag
 2026;land;Albania;115;powerbi-tag
-2026;land;Alemania;24531;powerbi-tag
+2026;land;Alemania;24535;powerbi-tag
 2026;land;Andorra;214;powerbi-tag
 2026;land;Angola;36;powerbi-tag
 2026;land;Antigua y Barbuda;6;powerbi-tag
 2026;land;Antillas Holandesas;20;powerbi-tag
 2026;land;Arabia Saudita;24;powerbi-tag
 2026;land;Argelia;39;powerbi-tag
-2026;land;Argentina;6853;powerbi-tag
+2026;land;Argentina;6856;powerbi-tag
 2026;land;Armenia;60;powerbi-tag
 2026;land;Aruba;12;powerbi-tag
 2026;land;Australia;8152;powerbi-tag
@@ -9665,33 +9665,33 @@ jahr;dimension;name;wert;quelle
 2026;land;Belice;23;powerbi-tag
 2026;land;Bermudas;10;powerbi-tag
 2026;land;Bhután;1;powerbi-tag
-2026;land;Bielorrusia;584;powerbi-tag
+2026;land;Bielorrusia;585;powerbi-tag
 2026;land;Bolivia;175;powerbi-tag
 2026;land;Bosnia;47;powerbi-tag
 2026;land;Botswana;3;powerbi-tag
-2026;land;Brasil;8550;powerbi-tag
+2026;land;Brasil;8552;powerbi-tag
 2026;land;Brunei;5;powerbi-tag
 2026;land;Bulgaria;1223;powerbi-tag
 2026;land;Burkina Faso;2;powerbi-tag
-2026;land;Bélgica;3676;powerbi-tag
+2026;land;Bélgica;3680;powerbi-tag
 2026;land;Cabo Verde;15;powerbi-tag
 2026;land;Camboya;8;powerbi-tag
 2026;land;Camerún;7;powerbi-tag
-2026;land;Canadá;9696;powerbi-tag
+2026;land;Canadá;9698;powerbi-tag
 2026;land;Chad;1;powerbi-tag
-2026;land;Chile;1367;powerbi-tag
-2026;land;China;5512;powerbi-tag
+2026;land;Chile;1368;powerbi-tag
+2026;land;China;5515;powerbi-tag
 2026;land;Chipre;54;powerbi-tag
-2026;land;Colombia;6889;powerbi-tag
+2026;land;Colombia;6890;powerbi-tag
 2026;land;Comores;3;powerbi-tag
 2026;land;Congo;16;powerbi-tag
-2026;land;Corea;7487;powerbi-tag
+2026;land;Corea;7491;powerbi-tag
 2026;land;Costa Rica;925;powerbi-tag
 2026;land;Costa de Marfil;8;powerbi-tag
 2026;land;Croacia;1498;powerbi-tag
 2026;land;Cuba;239;powerbi-tag
 2026;land;Desconocido;13118;powerbi-tag
-2026;land;Dinamarca;3247;powerbi-tag
+2026;land;Dinamarca;3248;powerbi-tag
 2026;land;Djibouti;4;powerbi-tag
 2026;land;Dominica;13;powerbi-tag
 2026;land;Ecuador;912;powerbi-tag
@@ -9699,16 +9699,16 @@ jahr;dimension;name;wert;quelle
 2026;land;El Salvador;326;powerbi-tag
 2026;land;Emiratos Arabes Unidos;11;powerbi-tag
 2026;land;Eritrea;7;powerbi-tag
-2026;land;Eslovaquia;1980;powerbi-tag
+2026;land;Eslovaquia;1981;powerbi-tag
 2026;land;Eslovenia;972;powerbi-tag
-2026;land;España;219586;powerbi-tag
-2026;land;Estados Unidos;51817;powerbi-tag
+2026;land;España;219648;powerbi-tag
+2026;land;Estados Unidos;51820;powerbi-tag
 2026;land;Estonia;463;powerbi-tag
 2026;land;Etiopía;20;powerbi-tag
 2026;land;Fiji;4;powerbi-tag
 2026;land;Filipinas;1536;powerbi-tag
 2026;land;Finlandia;869;powerbi-tag
-2026;land;Francia;10501;powerbi-tag
+2026;land;Francia;10508;powerbi-tag
 2026;land;Gabón;1;powerbi-tag
 2026;land;Gambia;9;powerbi-tag
 2026;land;Georgia;52;powerbi-tag
@@ -9725,7 +9725,7 @@ jahr;dimension;name;wert;quelle
 2026;land;Guinea Ecuatorial;7;powerbi-tag
 2026;land;Guyana;2;powerbi-tag
 2026;land;Haití;10;powerbi-tag
-2026;land;Holanda;7216;powerbi-tag
+2026;land;Holanda;7218;powerbi-tag
 2026;land;Honduras;211;powerbi-tag
 2026;land;Hong Kong;1121;powerbi-tag
 2026;land;Hungría;2580;powerbi-tag
@@ -9742,7 +9742,7 @@ jahr;dimension;name;wert;quelle
 2026;land;Islas Marshall;1;powerbi-tag
 2026;land;Islas Vírgenes;3;powerbi-tag
 2026;land;Israel;346;powerbi-tag
-2026;land;Italia;44362;powerbi-tag
+2026;land;Italia;44365;powerbi-tag
 2026;land;Jamaica;12;powerbi-tag
 2026;land;Japón;1459;powerbi-tag
 2026;land;Jersey;29;powerbi-tag
@@ -9763,7 +9763,7 @@ jahr;dimension;name;wert;quelle
 2026;land;Líbano;87;powerbi-tag
 2026;land;Macedonia;37;powerbi-tag
 2026;land;Madagascar;5;powerbi-tag
-2026;land;Malasia;905;powerbi-tag
+2026;land;Malasia;906;powerbi-tag
 2026;land;Malawi;1;powerbi-tag
 2026;land;Maldivas;1;powerbi-tag
 2026;land;Mali;1;powerbi-tag
@@ -9778,7 +9778,7 @@ jahr;dimension;name;wert;quelle
 2026;land;Montenegro;13;powerbi-tag
 2026;land;Mozambique;8;powerbi-tag
 2026;land;Myanmar;6;powerbi-tag
-2026;land;México;14218;powerbi-tag
+2026;land;México;14220;powerbi-tag
 2026;land;Mónaco;3;powerbi-tag
 2026;land;Namibia;42;powerbi-tag
 2026;land;Nepal;16;powerbi-tag
@@ -9795,14 +9795,14 @@ jahr;dimension;name;wert;quelle
 2026;land;Paraguay;348;powerbi-tag
 2026;land;Perú;923;powerbi-tag
 2026;land;Polonia;10646;powerbi-tag
-2026;land;Portugal;24616;powerbi-tag
+2026;land;Portugal;24625;powerbi-tag
 2026;land;Puerto Rico;1438;powerbi-tag
-2026;land;Reino Unido;15446;powerbi-tag
+2026;land;Reino Unido;15447;powerbi-tag
 2026;land;Rep. Centroafricana;1;powerbi-tag
 2026;land;Rep. Dominicana;422;powerbi-tag
 2026;land;República Checa;4423;powerbi-tag
 2026;land;Rumania;2157;powerbi-tag
-2026;land;Rusia;2380;powerbi-tag
+2026;land;Rusia;2381;powerbi-tag
 2026;land;Rwanda;2;powerbi-tag
 2026;land;Samoa Occidental;6;powerbi-tag
 2026;land;San Cristóbal y Nevis;5;powerbi-tag
@@ -9842,25 +9842,25 @@ jahr;dimension;name;wert;quelle
 2026;land;Zaire;4;powerbi-tag
 2026;land;Zambia;6;powerbi-tag
 2026;land;Zimbabwe;15;powerbi-tag
-2026;motiv;Desconocido;41131;powerbi-tag
-2026;motiv;No Religioso;102890;powerbi-tag
-2026;motiv;Otros;175066;powerbi-tag
-2026;motiv;Religioso;253034;powerbi-tag
-2026;region;Andalucia;50472;powerbi-tag
-2026;region;Aragon;4174;powerbi-tag
-2026;region;Asturias;3018;powerbi-tag
-2026;region;Baleares;4007;powerbi-tag
-2026;region;Canarias;11099;powerbi-tag
+2026;motiv;Desconocido;41135;powerbi-tag
+2026;motiv;No Religioso;102904;powerbi-tag
+2026;motiv;Otros;175125;powerbi-tag
+2026;motiv;Religioso;253075;powerbi-tag
+2026;region;Andalucia;50480;powerbi-tag
+2026;region;Aragon;4177;powerbi-tag
+2026;region;Asturias;3020;powerbi-tag
+2026;region;Baleares;4008;powerbi-tag
+2026;region;Canarias;11103;powerbi-tag
 2026;region;Cantabria;1458;powerbi-tag
-2026;region;Castilla La Mancha;13423;powerbi-tag
-2026;region;Castilla León;9478;powerbi-tag
-2026;region;Cataluña;21044;powerbi-tag
+2026;region;Castilla La Mancha;13426;powerbi-tag
+2026;region;Castilla León;9480;powerbi-tag
+2026;region;Cataluña;21048;powerbi-tag
 2026;region;Ceuta;324;powerbi-tag
-2026;region;Comunidad Valenciana;26458;powerbi-tag
+2026;region;Comunidad Valenciana;26469;powerbi-tag
 2026;region;Extremadura;6806;powerbi-tag
-2026;region;Galicia;12490;powerbi-tag
+2026;region;Galicia;12510;powerbi-tag
 2026;region;La Rioja;858;powerbi-tag
-2026;region;Madrid;39137;powerbi-tag
+2026;region;Madrid;39141;powerbi-tag
 2026;region;Melilla;264;powerbi-tag
 2026;region;Murcia;7745;powerbi-tag
 2026;region;Navarra;1364;powerbi-tag
@@ -9900,7 +9900,7 @@ jahr;dimension;name;wert;quelle
 2026;startort;Alicante;93;powerbi-tag
 2026;startort;Allariz;206;powerbi-tag
 2026;startort;Almadén de la Plata;1;powerbi-tag
-2026;startort;Almería;126;powerbi-tag
+2026;startort;Almería;127;powerbi-tag
 2026;startort;Alto do Acevo (por Pobra de Burón);16;powerbi-tag
 2026;startort;Alto do Acevo (por San Xoán de Padrón );37;powerbi-tag
 2026;startort;Ambasmestas;35;powerbi-tag
@@ -9924,7 +9924,7 @@ jahr;dimension;name;wert;quelle
 2026;startort;Baamonde;1096;powerbi-tag
 2026;startort;Badajoz;2;powerbi-tag
 2026;startort;Baena;1;powerbi-tag
-2026;startort;Baiona;12266;powerbi-tag
+2026;startort;Baiona;12267;powerbi-tag
 2026;startort;Barbadelo;811;powerbi-tag
 2026;startort;Barcelona;167;powerbi-tag
 2026;startort;Barcelos;1527;powerbi-tag
@@ -9934,7 +9934,7 @@ jahr;dimension;name;wert;quelle
 2026;startort;Baños de Montemayor;5;powerbi-tag
 2026;startort;Belesar;3;powerbi-tag
 2026;startort;Belorado;30;powerbi-tag
-2026;startort;Benavente;27;powerbi-tag
+2026;startort;Benavente;28;powerbi-tag
 2026;startort;Bercianos del Real Camino;5;powerbi-tag
 2026;startort;Berducedo;66;powerbi-tag
 2026;startort;Berán C.G.A;17;powerbi-tag
@@ -9948,13 +9948,13 @@ jahr;dimension;name;wert;quelle
 2026;startort;Boadilla del Camino;7;powerbi-tag
 2026;startort;Boiro;4;powerbi-tag
 2026;startort;Borres;33;powerbi-tag
-2026;startort;Braga;488;powerbi-tag
-2026;startort;Braga C.G.A.;809;powerbi-tag
+2026;startort;Braga;490;powerbi-tag
+2026;startort;Braga C.G.A.;810;powerbi-tag
 2026;startort;Brea;590;powerbi-tag
 2026;startort;Brujas;6;powerbi-tag
 2026;startort;Bulgaria;7;powerbi-tag
 2026;startort;Burdeos;44;powerbi-tag
-2026;startort;Burgos;2059;powerbi-tag
+2026;startort;Burgos;2060;powerbi-tag
 2026;startort;Burguete;6;powerbi-tag
 2026;startort;Burlada;2;powerbi-tag
 2026;startort;Bustio;2;powerbi-tag
@@ -9969,7 +9969,7 @@ jahr;dimension;name;wert;quelle
 2026;startort;Calzada de Béjar;6;powerbi-tag
 2026;startort;Calzada de Valdunciel;1;powerbi-tag
 2026;startort;Calzadilla de la Cueza;3;powerbi-tag
-2026;startort;Caminha;2876;powerbi-tag
+2026;startort;Caminha;2877;powerbi-tag
 2026;startort;Campo;1;powerbi-tag
 2026;startort;Campo do Gerês C.G.A;25;powerbi-tag
 2026;startort;Campobecerros;3;powerbi-tag
@@ -9989,15 +9989,15 @@ jahr;dimension;name;wert;quelle
 2026;startort;Castiñeiras;1;powerbi-tag
 2026;startort;Castro Leboreiro C.G.A;21;powerbi-tag
 2026;startort;Castro Urdiales;63;powerbi-tag
-2026;startort;Castrojeriz;32;powerbi-tag
+2026;startort;Castrojeriz;33;powerbi-tag
 2026;startort;Castroverde;328;powerbi-tag
 2026;startort;Cataluña - C.F.;26;powerbi-tag
 2026;startort;Cataluña - O.C.;184;powerbi-tag
 2026;startort;Catedral de Palma;1;powerbi-tag
 2026;startort;Cathedral Basilica of St Augustine;28;powerbi-tag
 2026;startort;Cañaveral;5;powerbi-tag
-2026;startort;Cebreiro;4966;powerbi-tag
-2026;startort;Chantada;202;powerbi-tag
+2026;startort;Cebreiro;4968;powerbi-tag
+2026;startort;Chantada;204;powerbi-tag
 2026;startort;Chaves-Portugal;190;powerbi-tag
 2026;startort;Citierna;3;powerbi-tag
 2026;startort;Coimbra;212;powerbi-tag
@@ -10048,14 +10048,14 @@ jahr;dimension;name;wert;quelle
 2026;startort;Fene;16;powerbi-tag
 2026;startort;Ferreira;3;powerbi-tag
 2026;startort;Ferreiros;598;powerbi-tag
-2026;startort;Ferrol;30797;powerbi-tag
+2026;startort;Ferrol;30810;powerbi-tag
 2026;startort;Finisterra;933;powerbi-tag
 2026;startort;Finlandia;2;powerbi-tag
 2026;startort;Foncebadón;114;powerbi-tag
 2026;startort;Fonfría;198;powerbi-tag
 2026;startort;Fonfría (por Pobra de Burón);3;powerbi-tag
 2026;startort;Fonfría (por San Xoán de Padrón );3;powerbi-tag
-2026;startort;Fonsagrada - C.P.;744;powerbi-tag
+2026;startort;Fonsagrada - C.P.;746;powerbi-tag
 2026;startort;Francia - C.F.;1096;powerbi-tag
 2026;startort;Francia - C.N;232;powerbi-tag
 2026;startort;Frómista;103;powerbi-tag
@@ -10099,7 +10099,7 @@ jahr;dimension;name;wert;quelle
 2026;startort;Inglaterra C.F.;1;powerbi-tag
 2026;startort;Irlanda C. Ing;120;powerbi-tag
 2026;startort;Irlanda C.F.;19;powerbi-tag
-2026;startort;Irún;5296;powerbi-tag
+2026;startort;Irún;5299;powerbi-tag
 2026;startort;Italia;186;powerbi-tag
 2026;startort;Jaca;63;powerbi-tag
 2026;startort;Jaén;14;powerbi-tag
@@ -10122,14 +10122,14 @@ jahr;dimension;name;wert;quelle
 2026;startort;Las Herrerías de Valcarce;214;powerbi-tag
 2026;startort;Las Médulas;22;powerbi-tag
 2026;startort;Laza;89;powerbi-tag
-2026;startort;Le Puy;2896;powerbi-tag
+2026;startort;Le Puy;2902;powerbi-tag
 2026;startort;Leiria;4;powerbi-tag
 2026;startort;Leyre;1;powerbi-tag
 2026;startort;Lezama;2;powerbi-tag
 2026;startort;León;8233;powerbi-tag
 2026;startort;Lires;33;powerbi-tag
-2026;startort;Lisboa;2632;powerbi-tag
-2026;startort;Lisboa Costa;1118;powerbi-tag
+2026;startort;Lisboa;2633;powerbi-tag
+2026;startort;Lisboa Costa;1119;powerbi-tag
 2026;startort;Liñares (por Samos);9;powerbi-tag
 2026;startort;Liñares (por San XII);11;powerbi-tag
 2026;startort;Llanes;172;powerbi-tag
@@ -10145,7 +10145,7 @@ jahr;dimension;name;wert;quelle
 2026;startort;Luarca;417;powerbi-tag
 2026;startort;Lubián;23;powerbi-tag
 2026;startort;Lucena;1;powerbi-tag
-2026;startort;Lugo - C.P.;8455;powerbi-tag
+2026;startort;Lugo - C.P.;8457;powerbi-tag
 2026;startort;Luxemburgo;3;powerbi-tag
 2026;startort;Lédigos;2;powerbi-tag
 2026;startort;MELGAÇO.;3;powerbi-tag
@@ -10153,7 +10153,7 @@ jahr;dimension;name;wert;quelle
 2026;startort;Madrid;343;powerbi-tag
 2026;startort;Madrid - C.F.;429;powerbi-tag
 2026;startort;Madrid - V.P.;38;powerbi-tag
-2026;startort;Malaga;66;powerbi-tag
+2026;startort;Malaga;67;powerbi-tag
 2026;startort;Malpica;4;powerbi-tag
 2026;startort;Manjarín;16;powerbi-tag
 2026;startort;Mansilla de las Mulas;91;powerbi-tag
@@ -10196,8 +10196,8 @@ jahr;dimension;name;wert;quelle
 2026;startort;O burgo;1;powerbi-tag
 2026;startort;Oia;1619;powerbi-tag
 2026;startort;Oostkapelle;4;powerbi-tag
-2026;startort;Oporto;30141;powerbi-tag
-2026;startort;Oporto Costa;29125;powerbi-tag
+2026;startort;Oporto;30148;powerbi-tag
+2026;startort;Oporto Costa;29128;powerbi-tag
 2026;startort;Orbaneja-Ríopico;1;powerbi-tag
 2026;startort;Orisson;8;powerbi-tag
 2026;startort;Ortigueira;1;powerbi-tag
@@ -10213,7 +10213,7 @@ jahr;dimension;name;wert;quelle
 2026;startort;Pajares;1;powerbi-tag
 2026;startort;Palacios de Sanabria;1;powerbi-tag
 2026;startort;Palmeira;57;powerbi-tag
-2026;startort;Pamplona;2300;powerbi-tag
+2026;startort;Pamplona;2301;powerbi-tag
 2026;startort;Pandorado;1;powerbi-tag
 2026;startort;Paradanova (por Pobra de Burón);1;powerbi-tag
 2026;startort;Paradavella;26;powerbi-tag
@@ -10226,10 +10226,10 @@ jahr;dimension;name;wert;quelle
 2026;startort;Pola de Allande;82;powerbi-tag
 2026;startort;Pola de siero;27;powerbi-tag
 2026;startort;Polonia;87;powerbi-tag
-2026;startort;Ponferrada;5275;powerbi-tag
-2026;startort;Ponferrada. C.Inv.;1758;powerbi-tag
+2026;startort;Ponferrada;5277;powerbi-tag
+2026;startort;Ponferrada. C.Inv.;1760;powerbi-tag
 2026;startort;Ponte das Febres;75;powerbi-tag
-2026;startort;Ponte de Lima;2329;powerbi-tag
+2026;startort;Ponte de Lima;2330;powerbi-tag
 2026;startort;Ponte de sa;3;powerbi-tag
 2026;startort;Ponte do Porto;3;powerbi-tag
 2026;startort;Ponte do Porto (Mañón);3;powerbi-tag
@@ -10281,13 +10281,13 @@ jahr;dimension;name;wert;quelle
 2026;startort;Resto País Vasco - C.N.;7;powerbi-tag
 2026;startort;Resto Portugal;495;powerbi-tag
 2026;startort;Resto de Andalucia;36;powerbi-tag
-2026;startort;Resto de Europa;84;powerbi-tag
+2026;startort;Resto de Europa;85;powerbi-tag
 2026;startort;Resto de Extremadura;3;powerbi-tag
 2026;startort;Resto de Galicia;932;powerbi-tag
 2026;startort;Resto de Portugal;380;powerbi-tag
 2026;startort;Resto de Portugal C.M.R.;1;powerbi-tag
 2026;startort;Ribadavia C.G.A;8;powerbi-tag
-2026;startort;Ribadeo;1854;powerbi-tag
+2026;startort;Ribadeo;1857;powerbi-tag
 2026;startort;Ribadeo C. del Mar;172;powerbi-tag
 2026;startort;Ribadesella;97;powerbi-tag
 2026;startort;Ribeira;283;powerbi-tag
@@ -10296,13 +10296,13 @@ jahr;dimension;name;wert;quelle
 2026;startort;Rionegro del Puente;2;powerbi-tag
 2026;startort;Roermond;19;powerbi-tag
 2026;startort;Roma;20;powerbi-tag
-2026;startort;Roncesvalles;3637;powerbi-tag
+2026;startort;Roncesvalles;3639;powerbi-tag
 2026;startort;Rubiães;318;powerbi-tag
 2026;startort;Ruesta;1;powerbi-tag
 2026;startort;Ruitelán;11;powerbi-tag
 2026;startort;Rusia;2;powerbi-tag
 2026;startort;Rábade;3;powerbi-tag
-2026;startort;S. Jean P. Port;30239;powerbi-tag
+2026;startort;S. Jean P. Port;30247;powerbi-tag
 2026;startort;SISTELO.;1;powerbi-tag
 2026;startort;Sahagún;175;powerbi-tag
 2026;startort;Saint Palais;29;powerbi-tag
@@ -10331,7 +10331,7 @@ jahr;dimension;name;wert;quelle
 2026;startort;Santillana del mar;158;powerbi-tag
 2026;startort;Santiponce;3;powerbi-tag
 2026;startort;Sarandos;2;powerbi-tag
-2026;startort;Sarria;167909;powerbi-tag
+2026;startort;Sarria;167940;powerbi-tag
 2026;startort;Setúbal;2;powerbi-tag
 2026;startort;Sevilla;1684;powerbi-tag
 2026;startort;Sigueiro;1;powerbi-tag
@@ -10350,7 +10350,7 @@ jahr;dimension;name;wert;quelle
 2026;startort;Terradillos de los Templarios;4;powerbi-tag
 2026;startort;Terras de Bouro C.G.A;1;powerbi-tag
 2026;startort;Tineo - C.P.;256;powerbi-tag
-2026;startort;Tomar;97;powerbi-tag
+2026;startort;Tomar;98;powerbi-tag
 2026;startort;Tosantos;3;powerbi-tag
 2026;startort;Toulouse;46;powerbi-tag
 2026;startort;Tours;61;powerbi-tag
@@ -10358,14 +10358,14 @@ jahr;dimension;name;wert;quelle
 2026;startort;Trabadelo;43;powerbi-tag
 2026;startort;Triacastela;2363;powerbi-tag
 2026;startort;Trobajo del Camino;3;powerbi-tag
-2026;startort;Tui;46484;powerbi-tag
+2026;startort;Tui;46489;powerbi-tag
 2026;startort;Tábara;28;powerbi-tag
 2026;startort;Unquera;21;powerbi-tag
 2026;startort;Uterga;3;powerbi-tag
 2026;startort;Valcarlos;21;powerbi-tag
 2026;startort;Valencia;171;powerbi-tag
 2026;startort;Valencia O.C.;39;powerbi-tag
-2026;startort;Valença do Minho;22837;powerbi-tag
+2026;startort;Valença do Minho;22841;powerbi-tag
 2026;startort;Valladolid;38;powerbi-tag
 2026;startort;Valverde de Valdelacasa;1;powerbi-tag
 2026;startort;Valverde de la Virgen;5;powerbi-tag
@@ -10374,9 +10374,9 @@ jahr;dimension;name;wert;quelle
 2026;startort;Verín;77;powerbi-tag
 2026;startort;Vezelay;129;powerbi-tag
 2026;startort;Viana;14;powerbi-tag
-2026;startort;Viana do Castelo;3125;powerbi-tag
+2026;startort;Viana do Castelo;3128;powerbi-tag
 2026;startort;Viena;4;powerbi-tag
-2026;startort;Vigo;27169;powerbi-tag
+2026;startort;Vigo;27171;powerbi-tag
 2026;startort;Vila Nova Famalicão;56;powerbi-tag
 2026;startort;Vila do Conde;785;powerbi-tag
 2026;startort;Vila real;65;powerbi-tag
@@ -10416,17 +10416,17 @@ jahr;dimension;name;wert;quelle
 2026;startort;Águeda;92;powerbi-tag
 2026;startort;Óbanos;2;powerbi-tag
 2026;weg;(ohne Angabe);30;powerbi-tag
-2026;weg;Camino Francés;246138;powerbi-tag
-2026;weg;Camino Inglés;31805;powerbi-tag
+2026;weg;Camino Francés;246192;powerbi-tag
+2026;weg;Camino Inglés;31818;powerbi-tag
 2026;weg;Camino Levante;171;powerbi-tag
-2026;weg;Camino Mozárabe;261;powerbi-tag
+2026;weg;Camino Mozárabe;263;powerbi-tag
 2026;weg;Camino Olvidado;151;powerbi-tag
-2026;weg;Camino Portugués;114646;powerbi-tag
-2026;weg;Camino Portugués por la Costa;111413;powerbi-tag
-2026;weg;Camino Primitivo;25757;powerbi-tag
+2026;weg;Camino Portugués;114667;powerbi-tag
+2026;weg;Camino Portugués por la Costa;111424;powerbi-tag
+2026;weg;Camino Primitivo;25761;powerbi-tag
 2026;weg;Camino Sureste - Alicante;93;powerbi-tag
-2026;weg;Camino de Geira - Arrieros;927;powerbi-tag
-2026;weg;Camino de Invierno;3026;powerbi-tag
+2026;weg;Camino de Geira - Arrieros;928;powerbi-tag
+2026;weg;Camino de Invierno;3030;powerbi-tag
 2026;weg;Camino de Las Américas;32;powerbi-tag
 2026;weg;Camino de Lluc;7;powerbi-tag
 2026;weg;Camino de Muros - Noia;845;powerbi-tag
@@ -10436,11 +10436,11 @@ jahr;dimension;name;wert;quelle
 2026;weg;Camino de Tenerife Sur;2;powerbi-tag
 2026;weg;Camino del Barbanza;1169;powerbi-tag
 2026;weg;Camino del Mar;222;powerbi-tag
-2026;weg;Camino del Norte;21170;powerbi-tag
+2026;weg;Camino del Norte;21177;powerbi-tag
 2026;weg;Miñoto Ribeiro;39;powerbi-tag
 2026;weg;Muxía - Finisterre;2683;powerbi-tag
 2026;weg;O Vello Camino de Santiago (A Coruña-Santiago);121;powerbi-tag
 2026;weg;O Vello Camino de Santiago (Betanzos-Santiago);26;powerbi-tag
 2026;weg;Otros Caminos;1762;powerbi-tag
 2026;weg;Vía Céltica;13;powerbi-tag
-2026;weg;Vía de la Plata;9376;powerbi-tag
+2026;weg;Vía de la Plata;9377;powerbi-tag

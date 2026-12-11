@@ -1,36 +1,36 @@
 camino;motivo;pilger
-Camino Francés;Desconocido;17504
-Camino Francés;No Religioso;40807
-Camino Francés;Otros;74275
-Camino Francés;Religioso;113552
+Camino Francés;Desconocido;17505
+Camino Francés;No Religioso;40814
+Camino Francés;Otros;74305
+Camino Francés;Religioso;113568
 Camino Inglés;Desconocido;1726
-Camino Inglés;No Religioso;5918
-Camino Inglés;Otros;10202
-Camino Inglés;Religioso;13959
+Camino Inglés;No Religioso;5920
+Camino Inglés;Otros;10210
+Camino Inglés;Religioso;13962
 Camino Levante;Desconocido;9
 Camino Levante;No Religioso;19
 Camino Levante;Otros;54
 Camino Levante;Religioso;89
-Camino Mozárabe;Desconocido;13
+Camino Mozárabe;Desconocido;14
 Camino Mozárabe;No Religioso;19
-Camino Mozárabe;Otros;107
+Camino Mozárabe;Otros;108
 Camino Mozárabe;Religioso;122
 Camino Olvidado;Desconocido;9
 Camino Olvidado;No Religioso;8
 Camino Olvidado;Otros;67
 Camino Olvidado;Religioso;67
-Camino Portugués;Desconocido;9124
-Camino Portugués;No Religioso;21698
-Camino Portugués;Otros;33892
-Camino Portugués;Religioso;49932
-Camino Portugués por la Costa;Desconocido;8453
-Camino Portugués por la Costa;No Religioso;22936
-Camino Portugués por la Costa;Otros;35068
-Camino Portugués por la Costa;Religioso;44956
+Camino Portugués;Desconocido;9125
+Camino Portugués;No Religioso;21701
+Camino Portugués;Otros;33899
+Camino Portugués;Religioso;49942
+Camino Portugués por la Costa;Desconocido;8454
+Camino Portugués por la Costa;No Religioso;22938
+Camino Portugués por la Costa;Otros;35073
+Camino Portugués por la Costa;Religioso;44959
 Camino Primitivo;Desconocido;1665
 Camino Primitivo;No Religioso;4540
-Camino Primitivo;Otros;8403
-Camino Primitivo;Religioso;11149
+Camino Primitivo;Otros;8404
+Camino Primitivo;Religioso;11152
 Camino Sureste - Alicante;Desconocido;3
 Camino Sureste - Alicante;No Religioso;14
 Camino Sureste - Alicante;Otros;45
@@ -38,11 +38,11 @@ Camino Sureste - Alicante;Religioso;31
 Camino de Geira - Arrieros;Desconocido;72
 Camino de Geira - Arrieros;No Religioso;150
 Camino de Geira - Arrieros;Otros;282
-Camino de Geira - Arrieros;Religioso;423
+Camino de Geira - Arrieros;Religioso;424
 Camino de Invierno;Desconocido;203
 Camino de Invierno;No Religioso;368
-Camino de Invierno;Otros;904
-Camino de Invierno;Religioso;1551
+Camino de Invierno;Otros;907
+Camino de Invierno;Religioso;1552
 Camino de Las Américas;Desconocido;2
 Camino de Las Américas;No Religioso;3
 Camino de Las Américas;Otros;12
@@ -78,8 +78,8 @@ Camino del Mar;Otros;66
 Camino del Mar;Religioso;95
 Camino del Norte;Desconocido;1429
 Camino del Norte;No Religioso;3982
-Camino del Norte;Otros;7222
-Camino del Norte;Religioso;8537
+Camino del Norte;Otros;7226
+Camino del Norte;Religioso;8540
 Miñoto Ribeiro;Desconocido;3
 Miñoto Ribeiro;No Religioso;6
 Miñoto Ribeiro;Otros;9
@@ -110,4 +110,4 @@ Vía Céltica;Religioso;5
 Vía de la Plata;Desconocido;520
 Vía de la Plata;No Religioso;1331
 Vía de la Plata;Otros;2546
-Vía de la Plata;Religioso;4979
+Vía de la Plata;Religioso;4980
