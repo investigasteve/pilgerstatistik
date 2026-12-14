@@ -1,24 +1,24 @@
 {
- "stand": "2026-12-13",
+ "stand": "2026-12-14",
  "ok": {
-  "tage_gesamt_2026": 345,
-  "tage_camino_2026": 4345,
-  "tage_medio_2026": 1386,
+  "tage_gesamt_2026": 346,
+  "tage_camino_2026": 4356,
+  "tage_medio_2026": 1389,
   "kreuz_camino_medio": 115,
-  "tage_edad_2026": 1371,
+  "tage_edad_2026": 1374,
   "kreuz_camino_edad": 102,
-  "tage_sexo_2026": 690,
+  "tage_sexo_2026": 692,
   "kreuz_camino_sexo": 57,
-  "tage_motivo_2026": 1380,
+  "tage_motivo_2026": 1384,
   "kreuz_camino_motivo": 112,
-  "tage_nacional_2026": 690,
+  "tage_nacional_2026": 692,
   "kreuz_camino_nacional": 57,
-  "kreuz_startort_camino": 579,
+  "kreuz_startort_camino": 580,
   "jahr_camino_medio_2026": 115,
   "jahr_camino_edad_2026": 102,
   "jahr_camino_sexo_2026": 57,
   "jahr_camino_motivo_2026": 112,
-  "jahr_startort_camino_2026": 579
+  "jahr_startort_camino_2026": 580
  },
  "fehler": {}
 }
