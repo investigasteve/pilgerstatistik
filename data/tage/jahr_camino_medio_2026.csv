@@ -1,8 +1,8 @@
 camino;medio;pilger
 Camino Francés;A Caballo;461
-Camino Francés;A Pie;226593
-Camino Francés;Bicicleta;8339
-Camino Francés;Desconocido;10832
+Camino Francés;A Pie;226727
+Camino Francés;Bicicleta;8340
+Camino Francés;Desconocido;10833
 Camino Francés;Silla de Ruedas;92
 Camino Francés;Vela;41
 Camino Inglés;A Caballo;19
@@ -11,11 +11,11 @@ Camino Inglés;Bicicleta;23
 Camino Inglés;Desconocido;1036
 Camino Inglés;Silla de Ruedas;7
 Camino Inglés;Vela;18
-Camino Levante;A Pie;113
+Camino Levante;A Pie;114
 Camino Levante;Bicicleta;49
 Camino Levante;Desconocido;9
 Camino Mozárabe;A Caballo;1
-Camino Mozárabe;A Pie;190
+Camino Mozárabe;A Pie;191
 Camino Mozárabe;Bicicleta;67
 Camino Mozárabe;Desconocido;5
 Camino Olvidado;A Caballo;6
@@ -23,19 +23,19 @@ Camino Olvidado;A Pie;133
 Camino Olvidado;Bicicleta;9
 Camino Olvidado;Desconocido;4
 Camino Portugués;A Caballo;169
-Camino Portugués;A Pie;105035
-Camino Portugués;Bicicleta;3215
+Camino Portugués;A Pie;105053
+Camino Portugués;Bicicleta;3218
 Camino Portugués;Desconocido;6309
 Camino Portugués;Silla de Ruedas;30
 Camino Portugués;Vela;88
 Camino Portugués por la Costa;A Caballo;86
-Camino Portugués por la Costa;A Pie;101787
+Camino Portugués por la Costa;A Pie;101798
 Camino Portugués por la Costa;Bicicleta;4542
 Camino Portugués por la Costa;Desconocido;4990
 Camino Portugués por la Costa;Silla de Ruedas;21
 Camino Portugués por la Costa;Vela;46
 Camino Primitivo;A Caballo;50
-Camino Primitivo;A Pie;24160
+Camino Primitivo;A Pie;24164
 Camino Primitivo;Bicicleta;607
 Camino Primitivo;Desconocido;942
 Camino Primitivo;Silla de Ruedas;7
@@ -49,9 +49,9 @@ Camino de Geira - Arrieros;Bicicleta;135
 Camino de Geira - Arrieros;Desconocido;36
 Camino de Geira - Arrieros;Silla de Ruedas;1
 Camino de Invierno;A Caballo;2
-Camino de Invierno;A Pie;2763
+Camino de Invierno;A Pie;2765
 Camino de Invierno;Bicicleta;114
-Camino de Invierno;Desconocido;159
+Camino de Invierno;Desconocido;160
 Camino de Invierno;Silla de Ruedas;2
 Camino de Invierno;Vela;1
 Camino de Las Américas;A Caballo;1
@@ -81,7 +81,7 @@ Camino del Mar;Bicicleta;29
 Camino del Mar;Desconocido;26
 Camino del Mar;Vela;11
 Camino del Norte;A Caballo;16
-Camino del Norte;A Pie;18112
+Camino del Norte;A Pie;18114
 Camino del Norte;Bicicleta;2078
 Camino del Norte;Desconocido;932
 Camino del Norte;Silla de Ruedas;15
@@ -109,7 +109,7 @@ Otros Caminos;Silla de Ruedas;4
 Otros Caminos;Vela;49
 Vía Céltica;A Pie;13
 Vía de la Plata;A Caballo;7
-Vía de la Plata;A Pie;8022
+Vía de la Plata;A Pie;8027
 Vía de la Plata;Bicicleta;975
 Vía de la Plata;Desconocido;379
 Vía de la Plata;Silla de Ruedas;2
