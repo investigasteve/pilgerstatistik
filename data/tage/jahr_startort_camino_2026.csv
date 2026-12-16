@@ -1,35 +1,35 @@
 startort;camino;pilger
-Sarria;Camino Francés;168117
-Tui;Camino Portugués;46617
-Ferrol;Camino Inglés;30823
-S. Jean P. Port;Camino Francés;30278
-Oporto;Camino Portugués;30183
-Oporto Costa;Camino Portugués por la Costa;29131
+Sarria;Camino Francés;168129
+Tui;Camino Portugués;46620
+Ferrol;Camino Inglés;30827
+S. Jean P. Port;Camino Francés;30284
+Oporto;Camino Portugués;30193
+Oporto Costa;Camino Portugués por la Costa;29132
 Vigo;Camino Portugués por la Costa;27201
-Porto (por Tui);Camino Portugués por la Costa;25045
-Valença do Minho;Camino Portugués;22865
+Porto (por Tui);Camino Portugués por la Costa;25049
+Valença do Minho;Camino Portugués;22867
 Oviedo - C.P.;Camino Primitivo;14865
 Baiona;Camino Portugués por la Costa;12268
-Lugo - C.P.;Camino Primitivo;8463
-León;Camino Francés;8073
-Irún;Camino del Norte;5303
+Lugo - C.P.;Camino Primitivo;8464
+León;Camino Francés;8074
+Irún;Camino del Norte;5306
 Ponferrada;Camino Francés;5283
 Ourense;Vía de la Plata;5121
 Cebreiro;Camino Francés;4980
 Porriño;Camino Portugués;4489
 A Guarda;Camino Portugués por la Costa;3738
-Roncesvalles;Camino Francés;3641
-Astorga;Camino Francés;3360
+Roncesvalles;Camino Francés;3642
+Astorga;Camino Francés;3361
 Viana do Castelo;Camino Portugués por la Costa;3129
-Le Puy;Camino Francés;2902
+Le Puy;Camino Francés;2903
 Caminha;Camino Portugués por la Costa;2878
-Lisboa;Camino Portugués;2636
+Lisboa;Camino Portugués;2638
 Vilalba;Camino del Norte;2405
 Triacastela;Camino Francés;2365
 Ponte de Lima;Camino Portugués;2334
-Pamplona;Camino Francés;2310
+Pamplona;Camino Francés;2311
 Burgos;Camino Francés;2063
-Ribadeo;Camino del Norte;1858
+Ribadeo;Camino del Norte;1859
 Ponferrada. C.Inv.;Camino de Invierno;1766
 Muxia;Muxía - Finisterre;1717
 Sevilla;Vía de la Plata;1635
@@ -39,8 +39,8 @@ Villafranca del Bierzo;Camino Francés;1444
 Povoa de Varzim;Camino Portugués por la Costa;1324
 Samos;Camino Francés;1310
 Bilbao;Camino del Norte;1242
-Lisboa Costa;Camino Portugués por la Costa;1121
-Francia - C.F.;Camino Francés;1100
+Lisboa Costa;Camino Portugués por la Costa;1122
+Francia - C.F.;Camino Francés;1101
 Baamonde;Camino del Norte;1097
 Gijón;Camino del Norte;1021
 Esposende;Camino Portugués por la Costa;991
@@ -91,8 +91,8 @@ Salamanca;Vía de la Plata;230
 Bélgica;Camino Francés;221
 Fatima;Camino Portugués;220
 La caridad;Camino del Norte;217
+Coimbra;Camino Portugués;214
 Las Herrerías de Valcarce;Camino Francés;214
-Coimbra;Camino Portugués;213
 Puebla de Sanabria;Vía de la Plata;209
 Allariz;Vía de la Plata;206
 Chantada;Camino de Invierno;204
@@ -101,7 +101,7 @@ Marinhas;Camino Portugués por la Costa;195
 Somport;Camino Francés;193
 Chaves-Portugal;Vía de la Plata;190
 Lourdes;Camino Francés;188
-Italia;Camino Francés;186
+Italia;Camino Francés;187
 Guimaraes;Camino Portugués;185
 Cataluña - O.C.;Otros Caminos;184
 Sahagún;Camino Francés;175
@@ -111,8 +111,8 @@ Llanes;Camino del Norte;172
 Ribadeo C. del Mar;Camino del Mar;172
 Valencia;Camino Levante;172
 León;Camino de San Salvador;170
+Barcelona;Camino Francés;168
 Vegadeo;Camino del Norte;168
-Barcelona;Camino Francés;167
 Granja de Moreruela;Vía de la Plata;165
 Rabanal del Camino;Camino Francés;161
 Santillana del mar;Camino del Norte;158
@@ -242,9 +242,9 @@ A Rúa;Camino de Invierno;28
 Benavente;Vía de la Plata;28
 Cathedral Basilica of St Augustine;Camino de Las Américas;28
 Tábara;Vía de la Plata;28
+Granada;Camino Mozárabe;27
 Cataluña - C.F.;Camino Francés;26
 Comillas;Camino del Norte;26
-Granada;Camino Mozárabe;26
 Paradavella;Camino Primitivo;26
 Resto C. León;Camino de Invierno;26
 Campo do Gerês C.G.A;Camino de Geira - Arrieros;25
@@ -312,10 +312,10 @@ Otur;Camino del Norte;12
 A Fontaneira;Camino Primitivo;11
 Castilla La Mancha VP;Vía de la Plata;11
 Dinamarca;Camino Francés;11
+Lagos;Camino Portugués por la Costa;11
 Liñares (por San XII);Camino Francés;11
 Ruitelán;Camino Francés;11
 Huelva;Vía de la Plata;10
-Lagos;Camino Portugués por la Costa;10
 Mombuey;Vía de la Plata;10
 Oviedo;Camino de San Salvador;10
 Resto Asturias - C.P.;Camino Primitivo;10

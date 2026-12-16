@@ -1,10 +1,10 @@
 camino;edad;pilger
-Camino Francés;Entre 18 y 45;98219
-Camino Francés;Entre 46 y 65;89335
-Camino Francés;Mayor a 65;26540
-Camino Francés;Menor de 18;32400
-Camino Inglés;Entre 18 y 45;12419
-Camino Inglés;Entre 46 y 65;13344
+Camino Francés;Entre 18 y 45;98233
+Camino Francés;Entre 46 y 65;89344
+Camino Francés;Mayor a 65;26542
+Camino Francés;Menor de 18;32401
+Camino Inglés;Entre 18 y 45;12421
+Camino Inglés;Entre 46 y 65;13346
 Camino Inglés;Mayor a 65;3847
 Camino Inglés;Menor de 18;2221
 Camino Levante;Entre 18 y 45;24
@@ -13,22 +13,22 @@ Camino Levante;Mayor a 65;63
 Camino Levante;Menor de 18;1
 Camino Mozárabe;Entre 18 y 45;46
 Camino Mozárabe;Entre 46 y 65;137
-Camino Mozárabe;Mayor a 65;81
+Camino Mozárabe;Mayor a 65;82
 Camino Olvidado;Entre 18 y 45;23
 Camino Olvidado;Entre 46 y 65;77
 Camino Olvidado;Mayor a 65;49
 Camino Olvidado;Menor de 18;3
-Camino Portugués;Entre 18 y 45;47636
-Camino Portugués;Entre 46 y 65;43503
-Camino Portugués;Mayor a 65;12234
+Camino Portugués;Entre 18 y 45;47649
+Camino Portugués;Entre 46 y 65;43506
+Camino Portugués;Mayor a 65;12236
 Camino Portugués;Menor de 18;11494
-Camino Portugués por la Costa;Entre 18 y 45;49573
-Camino Portugués por la Costa;Entre 46 y 65;42466
+Camino Portugués por la Costa;Entre 18 y 45;49576
+Camino Portugués por la Costa;Entre 46 y 65;42470
 Camino Portugués por la Costa;Mayor a 65;13330
 Camino Portugués por la Costa;Menor de 18;6114
 Camino Primitivo;Entre 18 y 45;11490
 Camino Primitivo;Entre 46 y 65;10252
-Camino Primitivo;Mayor a 65;2820
+Camino Primitivo;Mayor a 65;2821
 Camino Primitivo;Menor de 18;1210
 Camino Sureste - Alicante;Entre 18 y 45;21
 Camino Sureste - Alicante;Entre 46 y 65;46
@@ -70,8 +70,8 @@ Camino del Mar;Entre 18 y 45;45
 Camino del Mar;Entre 46 y 65;131
 Camino del Mar;Mayor a 65;45
 Camino del Mar;Menor de 18;1
-Camino del Norte;Entre 18 y 45;8488
-Camino del Norte;Entre 46 y 65;7832
+Camino del Norte;Entre 18 y 45;8490
+Camino del Norte;Entre 46 y 65;7834
 Camino del Norte;Mayor a 65;3076
 Camino del Norte;Menor de 18;1788
 Miñoto Ribeiro;Entre 18 y 45;14
