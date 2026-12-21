@@ -1,10 +1,10 @@
 camino;edad;pilger
-Camino Francés;Entre 18 y 45;98312
-Camino Francés;Entre 46 y 65;89387
-Camino Francés;Mayor a 65;26559
+Camino Francés;Entre 18 y 45;98334
+Camino Francés;Entre 46 y 65;89396
+Camino Francés;Mayor a 65;26560
 Camino Francés;Menor de 18;32404
-Camino Inglés;Entre 18 y 45;12428
-Camino Inglés;Entre 46 y 65;13352
+Camino Inglés;Entre 18 y 45;12432
+Camino Inglés;Entre 46 y 65;13355
 Camino Inglés;Mayor a 65;3848
 Camino Inglés;Menor de 18;2221
 Camino Levante;Entre 18 y 45;24
@@ -15,19 +15,19 @@ Camino Mozárabe;Entre 18 y 45;46
 Camino Mozárabe;Entre 46 y 65;137
 Camino Mozárabe;Mayor a 65;82
 Camino Olvidado;Entre 18 y 45;23
-Camino Olvidado;Entre 46 y 65;77
+Camino Olvidado;Entre 46 y 65;78
 Camino Olvidado;Mayor a 65;49
 Camino Olvidado;Menor de 18;3
-Camino Portugués;Entre 18 y 45;47684
-Camino Portugués;Entre 46 y 65;43523
-Camino Portugués;Mayor a 65;12238
+Camino Portugués;Entre 18 y 45;47695
+Camino Portugués;Entre 46 y 65;43536
+Camino Portugués;Mayor a 65;12240
 Camino Portugués;Menor de 18;11498
-Camino Portugués por la Costa;Entre 18 y 45;49595
-Camino Portugués por la Costa;Entre 46 y 65;42480
-Camino Portugués por la Costa;Mayor a 65;13334
+Camino Portugués por la Costa;Entre 18 y 45;49605
+Camino Portugués por la Costa;Entre 46 y 65;42488
+Camino Portugués por la Costa;Mayor a 65;13335
 Camino Portugués por la Costa;Menor de 18;6114
 Camino Primitivo;Entre 18 y 45;11491
-Camino Primitivo;Entre 46 y 65;10257
+Camino Primitivo;Entre 46 y 65;10259
 Camino Primitivo;Mayor a 65;2823
 Camino Primitivo;Menor de 18;1210
 Camino Sureste - Alicante;Entre 18 y 45;21
@@ -39,7 +39,7 @@ Camino de Geira - Arrieros;Entre 46 y 65;535
 Camino de Geira - Arrieros;Mayor a 65;121
 Camino de Geira - Arrieros;Menor de 18;37
 Camino de Invierno;Entre 18 y 45;691
-Camino de Invierno;Entre 46 y 65;1328
+Camino de Invierno;Entre 46 y 65;1329
 Camino de Invierno;Mayor a 65;569
 Camino de Invierno;Menor de 18;462
 Camino de Las Américas;Entre 18 y 45;4
@@ -63,7 +63,7 @@ Camino de Tenerife Norte;Entre 46 y 65;15
 Camino de Tenerife Norte;Mayor a 65;14
 Camino de Tenerife Sur;Entre 18 y 45;2
 Camino del Barbanza;Entre 18 y 45;445
-Camino del Barbanza;Entre 46 y 65;277
+Camino del Barbanza;Entre 46 y 65;278
 Camino del Barbanza;Mayor a 65;192
 Camino del Barbanza;Menor de 18;255
 Camino del Mar;Entre 18 y 45;45
@@ -77,8 +77,8 @@ Camino del Norte;Menor de 18;1788
 Miñoto Ribeiro;Entre 18 y 45;14
 Miñoto Ribeiro;Entre 46 y 65;19
 Miñoto Ribeiro;Mayor a 65;6
-Muxía - Finisterre;Entre 18 y 45;774
-Muxía - Finisterre;Entre 46 y 65;1251
+Muxía - Finisterre;Entre 18 y 45;775
+Muxía - Finisterre;Entre 46 y 65;1252
 Muxía - Finisterre;Mayor a 65;373
 Muxía - Finisterre;Menor de 18;289
 ;Entre 18 y 45;10
