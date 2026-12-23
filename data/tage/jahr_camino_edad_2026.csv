@@ -1,14 +1,14 @@
 camino;edad;pilger
-Camino Francés;Entre 18 y 45;98344
-Camino Francés;Entre 46 y 65;89402
-Camino Francés;Mayor a 65;26565
-Camino Francés;Menor de 18;32404
+Camino Francés;Entre 18 y 45;98364
+Camino Francés;Entre 46 y 65;89413
+Camino Francés;Mayor a 65;26569
+Camino Francés;Menor de 18;32407
 Camino Inglés;Entre 18 y 45;12434
-Camino Inglés;Entre 46 y 65;13356
-Camino Inglés;Mayor a 65;3849
+Camino Inglés;Entre 46 y 65;13359
+Camino Inglés;Mayor a 65;3850
 Camino Inglés;Menor de 18;2221
 Camino Levante;Entre 18 y 45;24
-Camino Levante;Entre 46 y 65;84
+Camino Levante;Entre 46 y 65;85
 Camino Levante;Mayor a 65;63
 Camino Levante;Menor de 18;1
 Camino Mozárabe;Entre 18 y 45;46
@@ -18,15 +18,15 @@ Camino Olvidado;Entre 18 y 45;23
 Camino Olvidado;Entre 46 y 65;78
 Camino Olvidado;Mayor a 65;49
 Camino Olvidado;Menor de 18;3
-Camino Portugués;Entre 18 y 45;47710
-Camino Portugués;Entre 46 y 65;43539
-Camino Portugués;Mayor a 65;12241
+Camino Portugués;Entre 18 y 45;47732
+Camino Portugués;Entre 46 y 65;43543
+Camino Portugués;Mayor a 65;12242
 Camino Portugués;Menor de 18;11498
-Camino Portugués por la Costa;Entre 18 y 45;49614
-Camino Portugués por la Costa;Entre 46 y 65;42495
+Camino Portugués por la Costa;Entre 18 y 45;49625
+Camino Portugués por la Costa;Entre 46 y 65;42496
 Camino Portugués por la Costa;Mayor a 65;13336
 Camino Portugués por la Costa;Menor de 18;6114
-Camino Primitivo;Entre 18 y 45;11496
+Camino Primitivo;Entre 18 y 45;11497
 Camino Primitivo;Entre 46 y 65;10260
 Camino Primitivo;Mayor a 65;2824
 Camino Primitivo;Menor de 18;1210
@@ -71,7 +71,7 @@ Camino del Mar;Entre 46 y 65;131
 Camino del Mar;Mayor a 65;45
 Camino del Mar;Menor de 18;1
 Camino del Norte;Entre 18 y 45;8492
-Camino del Norte;Entre 46 y 65;7837
+Camino del Norte;Entre 46 y 65;7839
 Camino del Norte;Mayor a 65;3078
 Camino del Norte;Menor de 18;1788
 Miñoto Ribeiro;Entre 18 y 45;14
@@ -97,7 +97,7 @@ Otros Caminos;Mayor a 65;312
 Otros Caminos;Menor de 18;107
 Vía Céltica;Entre 46 y 65;9
 Vía Céltica;Mayor a 65;4
-Vía de la Plata;Entre 18 y 45;2780
-Vía de la Plata;Entre 46 y 65;3784
+Vía de la Plata;Entre 18 y 45;2781
+Vía de la Plata;Entre 46 y 65;3785
 Vía de la Plata;Mayor a 65;1652
 Vía de la Plata;Menor de 18;1185
