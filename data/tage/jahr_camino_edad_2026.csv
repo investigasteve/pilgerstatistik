@@ -1,32 +1,32 @@
 camino;edad;pilger
-Camino Francés;Entre 18 y 45;98395
-Camino Francés;Entre 46 y 65;89431
-Camino Francés;Mayor a 65;26578
-Camino Francés;Menor de 18;32411
-Camino Inglés;Entre 18 y 45;12439
-Camino Inglés;Entre 46 y 65;13364
+Camino Francés;Entre 18 y 45;98426
+Camino Francés;Entre 46 y 65;89450
+Camino Francés;Mayor a 65;26580
+Camino Francés;Menor de 18;32417
+Camino Inglés;Entre 18 y 45;12440
+Camino Inglés;Entre 46 y 65;13372
 Camino Inglés;Mayor a 65;3851
-Camino Inglés;Menor de 18;2221
+Camino Inglés;Menor de 18;2223
 Camino Levante;Entre 18 y 45;24
 Camino Levante;Entre 46 y 65;85
 Camino Levante;Mayor a 65;63
 Camino Levante;Menor de 18;1
 Camino Mozárabe;Entre 18 y 45;47
 Camino Mozárabe;Entre 46 y 65;137
-Camino Mozárabe;Mayor a 65;84
+Camino Mozárabe;Mayor a 65;85
 Camino Olvidado;Entre 18 y 45;23
 Camino Olvidado;Entre 46 y 65;78
 Camino Olvidado;Mayor a 65;49
 Camino Olvidado;Menor de 18;3
-Camino Portugués;Entre 18 y 45;47766
-Camino Portugués;Entre 46 y 65;43571
-Camino Portugués;Mayor a 65;12247
-Camino Portugués;Menor de 18;11506
-Camino Portugués por la Costa;Entre 18 y 45;49641
-Camino Portugués por la Costa;Entre 46 y 65;42501
-Camino Portugués por la Costa;Mayor a 65;13336
+Camino Portugués;Entre 18 y 45;47790
+Camino Portugués;Entre 46 y 65;43578
+Camino Portugués;Mayor a 65;12249
+Camino Portugués;Menor de 18;11510
+Camino Portugués por la Costa;Entre 18 y 45;49646
+Camino Portugués por la Costa;Entre 46 y 65;42506
+Camino Portugués por la Costa;Mayor a 65;13337
 Camino Portugués por la Costa;Menor de 18;6116
-Camino Primitivo;Entre 18 y 45;11501
+Camino Primitivo;Entre 18 y 45;11505
 Camino Primitivo;Entre 46 y 65;10261
 Camino Primitivo;Mayor a 65;2824
 Camino Primitivo;Menor de 18;1211
@@ -62,9 +62,9 @@ Camino de Tenerife Norte;Entre 18 y 45;16
 Camino de Tenerife Norte;Entre 46 y 65;15
 Camino de Tenerife Norte;Mayor a 65;14
 Camino de Tenerife Sur;Entre 18 y 45;2
-Camino del Barbanza;Entre 18 y 45;445
-Camino del Barbanza;Entre 46 y 65;278
-Camino del Barbanza;Mayor a 65;192
+Camino del Barbanza;Entre 18 y 45;446
+Camino del Barbanza;Entre 46 y 65;282
+Camino del Barbanza;Mayor a 65;194
 Camino del Barbanza;Menor de 18;255
 Camino del Mar;Entre 18 y 45;45
 Camino del Mar;Entre 46 y 65;131
@@ -97,7 +97,7 @@ Otros Caminos;Mayor a 65;312
 Otros Caminos;Menor de 18;107
 Vía Céltica;Entre 46 y 65;9
 Vía Céltica;Mayor a 65;4
-Vía de la Plata;Entre 18 y 45;2784
-Vía de la Plata;Entre 46 y 65;3786
+Vía de la Plata;Entre 18 y 45;2785
+Vía de la Plata;Entre 46 y 65;3787
 Vía de la Plata;Mayor a 65;1653
 Vía de la Plata;Menor de 18;1185
