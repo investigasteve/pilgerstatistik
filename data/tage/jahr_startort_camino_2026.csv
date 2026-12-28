@@ -1,20 +1,20 @@
 startort;camino;pilger
-Sarria;Camino Francés;168311
-Tui;Camino Portugués;46714
-Ferrol;Camino Inglés;30876
-S. Jean P. Port;Camino Francés;30351
-Oporto;Camino Portugués;30266
-Oporto Costa;Camino Portugués por la Costa;29150
-Vigo;Camino Portugués por la Costa;27253
-Porto (por Tui);Camino Portugués por la Costa;25068
-Valença do Minho;Camino Portugués;22923
+Sarria;Camino Francés;168329
+Tui;Camino Portugués;46720
+Ferrol;Camino Inglés;30879
+S. Jean P. Port;Camino Francés;30353
+Oporto;Camino Portugués;30267
+Oporto Costa;Camino Portugués por la Costa;29151
+Vigo;Camino Portugués por la Costa;27262
+Porto (por Tui);Camino Portugués por la Costa;25071
+Valença do Minho;Camino Portugués;22924
 Oviedo - C.P.;Camino Primitivo;14880
 Baiona;Camino Portugués por la Costa;12277
 Lugo - C.P.;Camino Primitivo;8475
-León;Camino Francés;8084
-Irún;Camino del Norte;5313
+León;Camino Francés;8087
+Irún;Camino del Norte;5317
 Ponferrada;Camino Francés;5293
-Ourense;Vía de la Plata;5130
+Ourense;Vía de la Plata;5132
 Cebreiro;Camino Francés;4985
 Porriño;Camino Portugués;4489
 A Guarda;Camino Portugués por la Costa;3738
@@ -46,7 +46,7 @@ Gijón;Camino del Norte;1021
 Esposende;Camino Portugués por la Costa;991
 San Sebastián;Camino del Norte;965
 Finisterra;Muxía - Finisterre;936
-Resto de Galicia;Camino Portugués;932
+Resto de Galicia;Camino Portugués;933
 Santander;Camino del Norte;878
 Monforte de Lemos;Camino de Invierno;872
 Barbadelo;Camino Francés;811
@@ -57,8 +57,8 @@ Avilés;Camino del Norte;754
 Resto Galicia;Otros Caminos;753
 Fonsagrada - C.P.;Camino Primitivo;748
 Bayonne;Camino del Norte;738
+Muros;Camino de Muros - Noia;672
 Mondoñedo;Camino del Norte;671
-Muros;Camino de Muros - Noia;671
 A Coruña;Camino Inglés;619
 Hendaya;Camino del Norte;600
 Ferreiros;Camino Francés;598
@@ -128,9 +128,9 @@ Holanda;Camino Francés;133
 Biarritz;Camino del Norte;132
 París;Camino Francés;132
 Vezelay;Camino Francés;130
+Almería;Camino Mozárabe;128
 C.G.A resto de Portugal;Otros Caminos;128
 Laguna de Castilla;Camino Francés;128
-Almería;Camino Mozárabe;127
 Irlanda C. Ing;Camino Inglés;121
 Foncebadón;Camino Francés;114
 Vilarinho;Camino Portugués;114

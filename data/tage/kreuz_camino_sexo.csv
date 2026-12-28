@@ -1,18 +1,18 @@
 camino;sexo;pilger
-Camino Francés;Hombre;115503
-Camino Francés;Mujer;131370
-Camino Inglés;Hombre;15345
-Camino Inglés;Mujer;16541
+Camino Francés;Hombre;115517
+Camino Francés;Mujer;131379
+Camino Inglés;Hombre;15347
+Camino Inglés;Mujer;16542
 Camino Levante;Hombre;130
 Camino Levante;Mujer;43
-Camino Mozárabe;Hombre;209
+Camino Mozárabe;Hombre;210
 Camino Mozárabe;Mujer;60
 Camino Olvidado;Hombre;105
 Camino Olvidado;Mujer;48
-Camino Portugués;Hombre;50898
-Camino Portugués;Mujer;64229
-Camino Portugués por la Costa;Hombre;42622
-Camino Portugués por la Costa;Mujer;68983
+Camino Portugués;Hombre;50902
+Camino Portugués;Mujer;64234
+Camino Portugués por la Costa;Hombre;42630
+Camino Portugués por la Costa;Mujer;68988
 Camino Primitivo;Hombre;14461
 Camino Primitivo;Mujer;11340
 Camino Sureste - Alicante;Hombre;83
@@ -25,7 +25,7 @@ Camino de Las Américas;Hombre;10
 Camino de Las Américas;Mujer;22
 Camino de Lluc;Hombre;5
 Camino de Lluc;Mujer;2
-Camino de Muros - Noia;Hombre;382
+Camino de Muros - Noia;Hombre;383
 Camino de Muros - Noia;Mujer;463
 Camino de San Rosendo;Hombre;3
 Camino de San Rosendo;Mujer;7
@@ -38,8 +38,8 @@ Camino del Barbanza;Hombre;445
 Camino del Barbanza;Mujer;732
 Camino del Mar;Hombre;118
 Camino del Mar;Mujer;104
-Camino del Norte;Hombre;11806
-Camino del Norte;Mujer;9394
+Camino del Norte;Hombre;11808
+Camino del Norte;Mujer;9396
 Miñoto Ribeiro;Hombre;30
 Miñoto Ribeiro;Mujer;9
 Muxía - Finisterre;Hombre;1331
@@ -55,4 +55,4 @@ Otros Caminos;Mujer;662
 Vía Céltica;Hombre;10
 Vía Céltica;Mujer;3
 Vía de la Plata;Hombre;5458
-Vía de la Plata;Mujer;3952
+Vía de la Plata;Mujer;3954

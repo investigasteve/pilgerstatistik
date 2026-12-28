@@ -1,12 +1,12 @@
 camino;motivo;pilger
-Camino Francés;Desconocido;17543
-Camino Francés;No Religioso;41004
-Camino Francés;Otros;74511
-Camino Francés;Religioso;113815
+Camino Francés;Desconocido;17544
+Camino Francés;No Religioso;41005
+Camino Francés;Otros;74515
+Camino Francés;Religioso;113832
 Camino Inglés;Desconocido;1729
-Camino Inglés;No Religioso;5928
+Camino Inglés;No Religioso;5929
 Camino Inglés;Otros;10235
-Camino Inglés;Religioso;13994
+Camino Inglés;Religioso;13996
 Camino Levante;Desconocido;9
 Camino Levante;No Religioso;19
 Camino Levante;Otros;54
@@ -14,19 +14,19 @@ Camino Levante;Religioso;91
 Camino Mozárabe;Desconocido;14
 Camino Mozárabe;No Religioso;19
 Camino Mozárabe;Otros;109
-Camino Mozárabe;Religioso;127
+Camino Mozárabe;Religioso;128
 Camino Olvidado;Desconocido;9
 Camino Olvidado;No Religioso;8
 Camino Olvidado;Otros;67
 Camino Olvidado;Religioso;69
 Camino Portugués;Desconocido;9152
-Camino Portugués;No Religioso;21767
-Camino Portugués;Otros;34018
-Camino Portugués;Religioso;50190
-Camino Portugués por la Costa;Desconocido;8466
-Camino Portugués por la Costa;No Religioso;22976
-Camino Portugués por la Costa;Otros;35137
-Camino Portugués por la Costa;Religioso;45026
+Camino Portugués;No Religioso;21768
+Camino Portugués;Otros;34023
+Camino Portugués;Religioso;50193
+Camino Portugués por la Costa;Desconocido;8467
+Camino Portugués por la Costa;No Religioso;22980
+Camino Portugués por la Costa;Otros;35139
+Camino Portugués por la Costa;Religioso;45032
 Camino Primitivo;Desconocido;1667
 Camino Primitivo;No Religioso;4548
 Camino Primitivo;Otros;8417
@@ -54,7 +54,7 @@ Camino de Lluc;Religioso;1
 Camino de Muros - Noia;Desconocido;40
 Camino de Muros - Noia;No Religioso;90
 Camino de Muros - Noia;Otros;280
-Camino de Muros - Noia;Religioso;435
+Camino de Muros - Noia;Religioso;436
 Camino de San Rosendo;No Religioso;1
 Camino de San Rosendo;Otros;1
 Camino de San Rosendo;Religioso;8
@@ -78,8 +78,8 @@ Camino del Mar;Otros;66
 Camino del Mar;Religioso;95
 Camino del Norte;Desconocido;1430
 Camino del Norte;No Religioso;3984
-Camino del Norte;Otros;7239
-Camino del Norte;Religioso;8547
+Camino del Norte;Otros;7241
+Camino del Norte;Religioso;8549
 Miñoto Ribeiro;Desconocido;3
 Miñoto Ribeiro;No Religioso;6
 Miñoto Ribeiro;Otros;9
@@ -110,4 +110,4 @@ Vía Céltica;Religioso;5
 Vía de la Plata;Desconocido;522
 Vía de la Plata;No Religioso;1333
 Vía de la Plata;Otros;2556
-Vía de la Plata;Religioso;4999
+Vía de la Plata;Religioso;5001
