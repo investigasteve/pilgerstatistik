@@ -1,25 +1,25 @@
 camino;sexo;pilger
-Camino Francés;Hombre;115517
-Camino Francés;Mujer;131379
-Camino Inglés;Hombre;15347
+Camino Francés;Hombre;115520
+Camino Francés;Mujer;131385
+Camino Inglés;Hombre;15349
 Camino Inglés;Mujer;16542
-Camino Levante;Hombre;130
+Camino Levante;Hombre;131
 Camino Levante;Mujer;43
-Camino Mozárabe;Hombre;210
+Camino Mozárabe;Hombre;211
 Camino Mozárabe;Mujer;60
 Camino Olvidado;Hombre;105
 Camino Olvidado;Mujer;48
-Camino Portugués;Hombre;50902
-Camino Portugués;Mujer;64234
-Camino Portugués por la Costa;Hombre;42630
-Camino Portugués por la Costa;Mujer;68988
-Camino Primitivo;Hombre;14461
+Camino Portugués;Hombre;50918
+Camino Portugués;Mujer;64243
+Camino Portugués por la Costa;Hombre;42637
+Camino Portugués por la Costa;Mujer;68998
+Camino Primitivo;Hombre;14464
 Camino Primitivo;Mujer;11340
 Camino Sureste - Alicante;Hombre;83
 Camino Sureste - Alicante;Mujer;10
 Camino de Geira - Arrieros;Hombre;607
 Camino de Geira - Arrieros;Mujer;323
-Camino de Invierno;Hombre;1796
+Camino de Invierno;Hombre;1799
 Camino de Invierno;Mujer;1255
 Camino de Las Américas;Hombre;10
 Camino de Las Américas;Mujer;22
@@ -38,7 +38,7 @@ Camino del Barbanza;Hombre;445
 Camino del Barbanza;Mujer;732
 Camino del Mar;Hombre;118
 Camino del Mar;Mujer;104
-Camino del Norte;Hombre;11808
+Camino del Norte;Hombre;11810
 Camino del Norte;Mujer;9396
 Miñoto Ribeiro;Hombre;30
 Miñoto Ribeiro;Mujer;9
@@ -54,5 +54,5 @@ Otros Caminos;Hombre;1104
 Otros Caminos;Mujer;662
 Vía Céltica;Hombre;10
 Vía Céltica;Mujer;3
-Vía de la Plata;Hombre;5458
+Vía de la Plata;Hombre;5459
 Vía de la Plata;Mujer;3954

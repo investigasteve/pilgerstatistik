@@ -1281,7 +1281,7 @@ datum;medio;pilger
 2026-11-09;Bicicleta;2
 2026-11-09;Desconocido;10
 2026-11-09;Vela;1
-2026-11-10;A Pie;367
+2026-11-10;A Pie;366
 2026-11-10;Bicicleta;3
 2026-11-10;Desconocido;10
 2026-11-11;A Caballo;1
@@ -1309,7 +1309,7 @@ datum;medio;pilger
 2026-11-17;A Pie;218
 2026-11-17;Bicicleta;3
 2026-11-17;Desconocido;24
-2026-11-18;A Pie;261
+2026-11-18;A Pie;260
 2026-11-18;Bicicleta;4
 2026-11-18;Desconocido;9
 2026-11-19;A Caballo;2
@@ -1420,3 +1420,5 @@ datum;medio;pilger
 2026-12-26;Bicicleta;3
 2026-12-26;Desconocido;3
 2026-12-27;A Pie;57
+2026-12-28;A Pie;64
+2026-12-28;Desconocido;2

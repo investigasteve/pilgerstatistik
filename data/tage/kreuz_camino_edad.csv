@@ -1,34 +1,34 @@
 camino;edad;pilger
-Camino Francés;Entre 18 y 45;98436
-Camino Francés;Entre 46 y 65;89460
+Camino Francés;Entre 18 y 45;98443
+Camino Francés;Entre 46 y 65;89462
 Camino Francés;Mayor a 65;26581
 Camino Francés;Menor de 18;32419
-Camino Inglés;Entre 18 y 45;12441
+Camino Inglés;Entre 18 y 45;12443
 Camino Inglés;Entre 46 y 65;13374
 Camino Inglés;Mayor a 65;3851
 Camino Inglés;Menor de 18;2223
 Camino Levante;Entre 18 y 45;24
-Camino Levante;Entre 46 y 65;85
+Camino Levante;Entre 46 y 65;86
 Camino Levante;Mayor a 65;63
 Camino Levante;Menor de 18;1
 Camino Mozárabe;Entre 18 y 45;47
-Camino Mozárabe;Entre 46 y 65;138
+Camino Mozárabe;Entre 46 y 65;139
 Camino Mozárabe;Mayor a 65;85
 Camino Olvidado;Entre 18 y 45;23
 Camino Olvidado;Entre 46 y 65;78
 Camino Olvidado;Mayor a 65;49
 Camino Olvidado;Menor de 18;3
-Camino Portugués;Entre 18 y 45;47795
-Camino Portugués;Entre 46 y 65;43582
-Camino Portugués;Mayor a 65;12249
-Camino Portugués;Menor de 18;11510
-Camino Portugués por la Costa;Entre 18 y 45;49655
-Camino Portugués por la Costa;Entre 46 y 65;42510
-Camino Portugués por la Costa;Mayor a 65;13337
-Camino Portugués por la Costa;Menor de 18;6116
-Camino Primitivo;Entre 18 y 45;11505
-Camino Primitivo;Entre 46 y 65;10261
-Camino Primitivo;Mayor a 65;2824
+Camino Portugués;Entre 18 y 45;47809
+Camino Portugués;Entre 46 y 65;43586
+Camino Portugués;Mayor a 65;12252
+Camino Portugués;Menor de 18;11514
+Camino Portugués por la Costa;Entre 18 y 45;49665
+Camino Portugués por la Costa;Entre 46 y 65;42514
+Camino Portugués por la Costa;Mayor a 65;13339
+Camino Portugués por la Costa;Menor de 18;6117
+Camino Primitivo;Entre 18 y 45;11506
+Camino Primitivo;Entre 46 y 65;10262
+Camino Primitivo;Mayor a 65;2825
 Camino Primitivo;Menor de 18;1211
 Camino Sureste - Alicante;Entre 18 y 45;21
 Camino Sureste - Alicante;Entre 46 y 65;46
@@ -38,8 +38,8 @@ Camino de Geira - Arrieros;Entre 18 y 45;237
 Camino de Geira - Arrieros;Entre 46 y 65;535
 Camino de Geira - Arrieros;Mayor a 65;121
 Camino de Geira - Arrieros;Menor de 18;37
-Camino de Invierno;Entre 18 y 45;691
-Camino de Invierno;Entre 46 y 65;1329
+Camino de Invierno;Entre 18 y 45;692
+Camino de Invierno;Entre 46 y 65;1331
 Camino de Invierno;Mayor a 65;569
 Camino de Invierno;Menor de 18;462
 Camino de Las Américas;Entre 18 y 45;4
@@ -71,8 +71,8 @@ Camino del Mar;Entre 46 y 65;131
 Camino del Mar;Mayor a 65;45
 Camino del Mar;Menor de 18;1
 Camino del Norte;Entre 18 y 45;8493
-Camino del Norte;Entre 46 y 65;7844
-Camino del Norte;Mayor a 65;3079
+Camino del Norte;Entre 46 y 65;7845
+Camino del Norte;Mayor a 65;3080
 Camino del Norte;Menor de 18;1788
 Miñoto Ribeiro;Entre 18 y 45;14
 Miñoto Ribeiro;Entre 46 y 65;19
@@ -97,7 +97,7 @@ Otros Caminos;Mayor a 65;312
 Otros Caminos;Menor de 18;107
 Vía Céltica;Entre 46 y 65;9
 Vía Céltica;Mayor a 65;4
-Vía de la Plata;Entre 18 y 45;2785
+Vía de la Plata;Entre 18 y 45;2786
 Vía de la Plata;Entre 46 y 65;3789
 Vía de la Plata;Mayor a 65;1653
 Vía de la Plata;Menor de 18;1185
