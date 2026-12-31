@@ -1,60 +1,60 @@
 startort;camino;pilger
-Sarria;Camino Francés;168355
-Tui;Camino Portugués;46745
-Ferrol;Camino Inglés;30895
-S. Jean P. Port;Camino Francés;30357
-Oporto;Camino Portugués;30281
-Oporto Costa;Camino Portugués por la Costa;29161
-Vigo;Camino Portugués por la Costa;27267
-Porto (por Tui);Camino Portugués por la Costa;25081
-Valença do Minho;Camino Portugués;22942
-Oviedo - C.P.;Camino Primitivo;14882
+Sarria;Camino Francés;168443
+Tui;Camino Portugués;46757
+Ferrol;Camino Inglés;30921
+S. Jean P. Port;Camino Francés;30361
+Oporto;Camino Portugués;30308
+Oporto Costa;Camino Portugués por la Costa;29172
+Vigo;Camino Portugués por la Costa;27281
+Porto (por Tui);Camino Portugués por la Costa;25085
+Valença do Minho;Camino Portugués;22955
+Oviedo - C.P.;Camino Primitivo;14886
 Baiona;Camino Portugués por la Costa;12280
-Lugo - C.P.;Camino Primitivo;8481
-León;Camino Francés;8099
-Irún;Camino del Norte;5317
-Ponferrada;Camino Francés;5295
-Ourense;Vía de la Plata;5132
-Cebreiro;Camino Francés;4987
+Lugo - C.P.;Camino Primitivo;8491
+León;Camino Francés;8100
+Irún;Camino del Norte;5319
+Ponferrada;Camino Francés;5299
+Ourense;Vía de la Plata;5139
+Cebreiro;Camino Francés;4991
 Porriño;Camino Portugués;4489
-A Guarda;Camino Portugués por la Costa;3741
-Roncesvalles;Camino Francés;3653
-Astorga;Camino Francés;3368
+A Guarda;Camino Portugués por la Costa;3745
+Roncesvalles;Camino Francés;3654
+Astorga;Camino Francés;3372
 Viana do Castelo;Camino Portugués por la Costa;3133
-Le Puy;Camino Francés;2931
+Le Puy;Camino Francés;2935
 Caminha;Camino Portugués por la Costa;2878
-Lisboa;Camino Portugués;2649
+Lisboa;Camino Portugués;2652
 Vilalba;Camino del Norte;2405
 Triacastela;Camino Francés;2365
 Ponte de Lima;Camino Portugués;2337
-Pamplona;Camino Francés;2324
-Burgos;Camino Francés;2071
+Pamplona;Camino Francés;2326
+Burgos;Camino Francés;2072
 Ribadeo;Camino del Norte;1861
-Ponferrada. C.Inv.;Camino de Invierno;1777
+Ponferrada. C.Inv.;Camino de Invierno;1780
 Muxia;Muxía - Finisterre;1720
 Sevilla;Vía de la Plata;1637
 Oia;Camino Portugués por la Costa;1622
 Barcelos;Camino Portugués;1529
-Villafranca del Bierzo;Camino Francés;1446
+Villafranca del Bierzo;Camino Francés;1448
 Povoa de Varzim;Camino Portugués por la Costa;1328
 Samos;Camino Francés;1313
 Bilbao;Camino del Norte;1242
-Lisboa Costa;Camino Portugués por la Costa;1131
+Lisboa Costa;Camino Portugués por la Costa;1132
 Francia - C.F.;Camino Francés;1107
 Baamonde;Camino del Norte;1097
-Gijón;Camino del Norte;1021
-Esposende;Camino Portugués por la Costa;991
+Gijón;Camino del Norte;1022
+Esposende;Camino Portugués por la Costa;993
 San Sebastián;Camino del Norte;965
 Finisterra;Muxía - Finisterre;936
 Resto de Galicia;Camino Portugués;933
 Santander;Camino del Norte;878
 Monforte de Lemos;Camino de Invierno;873
 Barbadelo;Camino Francés;811
-Braga C.G.A.;Camino de Geira - Arrieros;791
-Vila do Conde;Camino Portugués por la Costa;785
+Braga C.G.A.;Camino de Geira - Arrieros;792
+Vila do Conde;Camino Portugués por la Costa;786
 Corrubedo;Camino del Barbanza;779
 Avilés;Camino del Norte;754
-Resto Galicia;Otros Caminos;753
+Resto Galicia;Otros Caminos;754
 Fonsagrada - C.P.;Camino Primitivo;748
 Bayonne;Camino del Norte;738
 Mondoñedo;Camino del Norte;672
@@ -67,7 +67,7 @@ Nigrán;Camino Portugués por la Costa;560
 Resto Portugal;Camino Portugués;496
 Logroño;Camino Francés;481
 Braga;Camino Portugués;464
-Madrid - C.F.;Camino Francés;432
+Madrid - C.F.;Camino Francés;434
 Luarca;Camino del Norte;418
 Abadin;Camino del Norte;410
 Ramallosa;Camino Portugués por la Costa;400
@@ -77,14 +77,14 @@ Castroverde;Camino Primitivo;328
 Labruge;Camino Portugués por la Costa;319
 Rubiães;Camino Portugués;318
 Ribeira;Camino del Barbanza;284
-Zamora;Vía de la Plata;283
+Zamora;Vía de la Plata;284
 Grandas de Salime - C.P.;Camino Primitivo;273
 Cadavo;Camino Primitivo;265
 Rates;Camino Portugués;262
 Lourenzá;Camino del Norte;256
 Tineo - C.P.;Camino Primitivo;256
 Oviedo - C.N.;Camino del Norte;251
-Alemania;Camino Francés;241
+Alemania;Camino Francés;242
 Gudiña;Vía de la Plata;241
 Francia - C.N;Camino del Norte;232
 Salamanca;Vía de la Plata;232
@@ -103,7 +103,7 @@ Chaves-Portugal;Vía de la Plata;190
 Lourdes;Camino Francés;189
 Italia;Camino Francés;187
 Guimaraes;Camino Portugués;186
-Cataluña - O.C.;Otros Caminos;184
+Cataluña - O.C.;Otros Caminos;185
 Vilanova de Cerveira;Camino Portugués;176
 Sahagún;Camino Francés;175
 Porto do Son;Camino de Muros - Noia;174
@@ -119,8 +119,8 @@ Santillana del mar;Camino del Norte;158
 Xunqueira de Ambia;Vía de la Plata;156
 Muros de nalon;Camino del Norte;152
 Viseu;Camino Portugués;151
-Arles;Camino Francés;148
-Coimbra Costa;Camino Portugués por la Costa;140
+Arles;Camino Francés;150
+Coimbra Costa;Camino Portugués por la Costa;141
 Morgade;Camino Francés;140
 Cádiz;Vía de la Plata;138
 Cruz de Ferro;Camino Francés;137
@@ -162,7 +162,7 @@ Pola de Allande;Camino Primitivo;82
 Carrión de los Condes;Camino Francés;79
 Hospital de Orbigo;Camino Francés;79
 Soto de Luiña;Camino del Norte;79
-Suiza;Camino Francés;77
+Suiza;Camino Francés;78
 Verín;Vía de la Plata;77
 Ponte das Febres;Camino Portugués;75
 Haarlem;Camino Francés;72
@@ -172,8 +172,8 @@ San Juan de Ortega;Camino Francés;70
 San Vicente de la Barquera;Camino del Norte;70
 Australia;Camino Francés;69
 Faro;Camino Portugués;69
+Puente la Reina;Camino Francés;69
 Cadavelo;Camino del Norte;68
-Puente la Reina;Camino Francés;68
 Aragón;Camino Francés;66
 Berducedo;Camino Primitivo;66
 Mérida;Vía de la Plata;65
@@ -348,6 +348,7 @@ Markina-Xemein;Camino del Norte;7
 Pontedeume;Camino Inglés;7
 Puente Villarente;Camino Francés;7
 RIBADAVIA.;Miñoto Ribeiro;7
+Resto Cantabria;Camino del Norte;7
 Resto País Vasco - C.N.;Camino del Norte;7
 Resto de Portugal;Vía de la Plata;7
 Sandiás;Vía de la Plata;7
@@ -384,7 +385,6 @@ Padornelo (por Samos);Camino Francés;5
 Pereje;Camino Francés;5
 Puente de Domingo Flórez;Camino de Invierno;5
 Reliegos;Camino Francés;5
-Resto Cantabria;Camino del Norte;5
 Valverde de la Virgen;Camino Francés;5
 Vilalle;Camino Primitivo;5
 Villares de Órbigo;Camino Francés;5
