@@ -1,24 +1,24 @@
 {
- "stand": "2026-12-31",
- "ok": {
-  "tage_gesamt_2026": 363,
-  "tage_camino_2026": 4492,
-  "tage_medio_2026": 1430,
-  "kreuz_camino_medio": 115,
-  "tage_edad_2026": 1436,
-  "kreuz_camino_edad": 102,
-  "tage_sexo_2026": 726,
-  "kreuz_camino_sexo": 57,
-  "tage_motivo_2026": 1449,
-  "kreuz_camino_motivo": 112,
-  "tage_nacional_2026": 725,
-  "kreuz_camino_nacional": 57,
-  "kreuz_startort_camino": 581,
-  "jahr_camino_medio_2026": 115,
-  "jahr_camino_edad_2026": 102,
-  "jahr_camino_sexo_2026": 57,
-  "jahr_camino_motivo_2026": 112,
-  "jahr_startort_camino_2026": 581
- },
- "fehler": {}
+ "stand": "2027-01-01",
+ "ok": {},
+ "fehler": {
+  "tage_gesamt_2027": "RuntimeError('leere Antwort: {\"jobIds\": [\"ba3b59bb-f960-4d47-a9c3-3943d460dca9\"], \"results\": [{\"jobId\": \"ba3b59bb-f960-4d47-a9c3-3943d460dca9\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:12:58.25Z\", \"rootActivityId\": \"83997ebc-11f5-4e1b-b782-79ab2eaf5f5a\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,0')",
+  "tage_camino_2027": "RuntimeError('leere Antwort: {\"jobIds\": [\"02d17f35-edfc-4180-91c6-d3978b459901\"], \"results\": [{\"jobId\": \"02d17f35-edfc-4180-91c6-d3978b459901\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:12:58.75Z\", \"rootActivityId\": \"e25179cd-1253-4590-b6a7-142785607465\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,0')",
+  "tage_medio_2027": "RuntimeError('leere Antwort: {\"jobIds\": [\"6ca90519-20bb-42a7-97d7-57f3fddd8277\"], \"results\": [{\"jobId\": \"6ca90519-20bb-42a7-97d7-57f3fddd8277\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:12:59.235Z\", \"rootActivityId\": \"085ddf55-d0fc-4f49-b7eb-a9b3b485ad1c\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,')",
+  "kreuz_camino_medio": "RuntimeError('leere Antwort: {\"jobIds\": [\"08cf05cb-33c2-42d3-8f2a-53cb86e2f55e\"], \"results\": [{\"jobId\": \"08cf05cb-33c2-42d3-8f2a-53cb86e2f55e\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:12:59.703Z\", \"rootActivityId\": \"c358103c-3b9b-4391-b5d7-b49a52e3932f\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,')",
+  "tage_edad_2027": "RuntimeError('leere Antwort: {\"jobIds\": [\"812c3883-872b-486a-819e-f54a8a2ae86c\"], \"results\": [{\"jobId\": \"812c3883-872b-486a-819e-f54a8a2ae86c\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:13:00.204Z\", \"rootActivityId\": \"5519154c-2d55-4183-a931-df1bff58e843\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,')",
+  "kreuz_camino_edad": "RuntimeError('leere Antwort: {\"jobIds\": [\"c5673b58-9e82-4ca4-9cd2-78fada835f8d\"], \"results\": [{\"jobId\": \"c5673b58-9e82-4ca4-9cd2-78fada835f8d\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:13:00.611Z\", \"rootActivityId\": \"a105c2b6-5c01-46c1-8f16-84ab0274938a\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,')",
+  "tage_sexo_2027": "RuntimeError('leere Antwort: {\"jobIds\": [\"37a47520-c4d2-4ce1-81d0-2af1d2d58628\"], \"results\": [{\"jobId\": \"37a47520-c4d2-4ce1-81d0-2af1d2d58628\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:13:01.095Z\", \"rootActivityId\": \"b343c5bb-429f-4b86-8de6-43e6fc11a08c\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,')",
+  "kreuz_camino_sexo": "RuntimeError('leere Antwort: {\"jobIds\": [\"764d5043-8023-4b26-a302-1175730a1eaa\"], \"results\": [{\"jobId\": \"764d5043-8023-4b26-a302-1175730a1eaa\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:13:01.548Z\", \"rootActivityId\": \"148afee1-5c0f-4247-bc55-3e1b3c313a75\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,')",
+  "tage_motivo_2027": "RuntimeError('leere Antwort: {\"jobIds\": [\"b944b151-76bf-4863-8b5b-eae559378296\"], \"results\": [{\"jobId\": \"b944b151-76bf-4863-8b5b-eae559378296\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:13:01.986Z\", \"rootActivityId\": \"85896483-732e-48dc-9287-587ea83341ab\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,')",
+  "kreuz_camino_motivo": "RuntimeError('leere Antwort: {\"jobIds\": [\"7da0ef3f-add9-42b4-b222-7acd50eda3be\"], \"results\": [{\"jobId\": \"7da0ef3f-add9-42b4-b222-7acd50eda3be\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:13:02.455Z\", \"rootActivityId\": \"c1b28cf0-d52f-4a9f-93c4-4c42304e0ad1\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,')",
+  "tage_nacional_2027": "RuntimeError('leere Antwort: {\"jobIds\": [\"5240e6ce-6872-43ad-ab5e-cdae8a1fc3af\"], \"results\": [{\"jobId\": \"5240e6ce-6872-43ad-ab5e-cdae8a1fc3af\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:13:02.909Z\", \"rootActivityId\": \"8f853627-f856-4f54-95ae-5de056f766c5\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,')",
+  "kreuz_camino_nacional": "RuntimeError('leere Antwort: {\"jobIds\": [\"087c86e4-ee37-4058-80e5-95272b7b48c5\"], \"results\": [{\"jobId\": \"087c86e4-ee37-4058-80e5-95272b7b48c5\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:13:03.331Z\", \"rootActivityId\": \"e0c27feb-e069-49c8-b883-117c4f490a53\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,')",
+  "kreuz_startort_camino": "RuntimeError('leere Antwort: {\"jobIds\": [\"08f4382c-a7b5-496f-9c89-e760a8f7589d\"], \"results\": [{\"jobId\": \"08f4382c-a7b5-496f-9c89-e760a8f7589d\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:13:03.768Z\", \"rootActivityId\": \"210c090c-5024-4f8e-a189-4cc02652a722\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,')",
+  "jahr_camino_medio_2027": "RuntimeError('leere Antwort: {\"jobIds\": [\"08cf05cb-33c2-42d3-8f2a-53cb86e2f55e\"], \"results\": [{\"jobId\": \"08cf05cb-33c2-42d3-8f2a-53cb86e2f55e\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:12:59.703Z\", \"rootActivityId\": \"c358103c-3b9b-4391-b5d7-b49a52e3932f\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,')",
+  "jahr_camino_edad_2027": "RuntimeError('leere Antwort: {\"jobIds\": [\"c5673b58-9e82-4ca4-9cd2-78fada835f8d\"], \"results\": [{\"jobId\": \"c5673b58-9e82-4ca4-9cd2-78fada835f8d\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:13:00.611Z\", \"rootActivityId\": \"a105c2b6-5c01-46c1-8f16-84ab0274938a\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,')",
+  "jahr_camino_sexo_2027": "RuntimeError('leere Antwort: {\"jobIds\": [\"764d5043-8023-4b26-a302-1175730a1eaa\"], \"results\": [{\"jobId\": \"764d5043-8023-4b26-a302-1175730a1eaa\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:13:01.548Z\", \"rootActivityId\": \"148afee1-5c0f-4247-bc55-3e1b3c313a75\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,')",
+  "jahr_camino_motivo_2027": "RuntimeError('leere Antwort: {\"jobIds\": [\"7da0ef3f-add9-42b4-b222-7acd50eda3be\"], \"results\": [{\"jobId\": \"7da0ef3f-add9-42b4-b222-7acd50eda3be\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:13:02.455Z\", \"rootActivityId\": \"c1b28cf0-d52f-4a9f-93c4-4c42304e0ad1\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,')",
+  "jahr_startort_camino_2027": "RuntimeError('leere Antwort: {\"jobIds\": [\"08f4382c-a7b5-496f-9c89-e760a8f7589d\"], \"results\": [{\"jobId\": \"08f4382c-a7b5-496f-9c89-e760a8f7589d\", \"result\": {\"data\": {\"timestamp\": \"2027-01-01T11:13:03.768Z\", \"rootActivityId\": \"210c090c-5024-4f8e-a189-4cc02652a722\", \"descriptor\": {\"Select\": [{\"Kind\": 2, \"Value\": \"M0\", \"Format\": \"#,')"
+ }
 }
